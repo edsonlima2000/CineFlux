@@ -14,9 +14,9 @@ O arquivo `scripts/locks/windows-runtime-python.txt` fixa o runtime integrado, i
 
 ## Preparar o ambiente
 
-Caminho recomendado: instale o [app ChatGPT para Windows](https://chatgpt.com/pt-BR/download/), abra Codex no modo Local e selecione a raiz extraída. Copie o pedido guiado do [manual ilustrado v4 aprovado](manual-cineflux.html); deixe o agente verificar os pré-requisitos, executar setup/env/doctor e mostrar o resultado real. O manual mostra também a rota VS Code (mesma elegibilidade de conta), a raiz correta, o cartão de doctor e como agir diante de aprovações do Codex, UAC ou bloqueios corporativos. Os comandos abaixo são alternativa técnica, não uma segunda instalação.
+Caminho recomendado: instale o [app ChatGPT para Windows](https://chatgpt.com/pt-BR/download/), no menu do aplicativo escolha Codex, adicione a pasta extraída como projeto (Ctrl+O) e inicie uma conversa em Este computador / Local. Copie o pedido guiado do [manual ilustrado](manual-cineflux.pdf); deixe o agente verificar os pré-requisitos, executar setup/env/doctor e mostrar o resultado real. O manual mostra também a rota VS Code (mesma elegibilidade de conta), a raiz correta, o cartão de doctor e como agir diante de aprovações do Codex, UAC ou bloqueios corporativos. Os comandos abaixo são alternativa técnica, não uma segunda instalação.
 
-Siga o [manual ilustrado v4 aprovado](manual-cineflux.html) para instalar pré-requisitos, garantir a pasta raiz e verificar o doctor. Se o Windows bloquear o script, procure orientação compatível com a política da máquina; não enfraqueça proteções.
+Siga o [manual ilustrado](manual-cineflux.pdf) para instalar pré-requisitos, garantir a pasta raiz e verificar o doctor. Se o Windows bloquear o script, procure orientação compatível com a política da máquina; não enfraqueça proteções.
 
 Extraia o ZIP em uma pasta local. Abra PowerShell nessa pasta e execute:
 

@@ -1,43 +1,53 @@
 # CineFlux
 
-**Edição audiovisual local por linguagem natural, com projeto editável.** Organize, edite, revise e exporte vídeos com ajuda do Codex.
+Edite vídeos conversando com o ChatGPT no seu computador. O CineFlux organiza os arquivos, automatiza cortes, gera legendas e efeitos, permite revisar o projeto e exportar o resultado.
 
-## Instalação
+## Comece aqui
 
-Abra o [Manual de referência ilustrado](docs/manual-cineflux.pdf) em PDF.
+Você vai precisar de Windows 10 ou 11 (64 bits), uma conta no ChatGPT com acesso ao trabalho local e internet para a configuração inicial.
 
-1. Baixe o ZIP completo do CineFlux na [página de releases](https://github.com/edsonlima2000/CineFlux/releases) e extraia em uma pasta nova no Windows x64.
-2. Instale o [ChatGPT para Windows](https://chatgpt.com/pt-BR/download/) e entre na sua conta. No menu de produto, onde aparece ChatGPT, escolha **Codex**: é a área do app que trabalha com arquivos e executa comandos no computador. Na barra lateral, abra **Projetos** ou pressione **Ctrl+O** para adicionar a pasta extraída. Inicie uma conversa nesse projeto e escolha **Este computador (This computer)** ou **Local** no seletor de execução. O [manual ilustrado](docs/manual-cineflux.pdf) detalha esses passos e a alternativa VS Code.
-3. Na conversa do projeto, copie o pedido de instalação guiada do manual. O agente verifica Python 3.12 x64, FFmpeg e FFprobe e prepara o ambiente.
-4. Se preferir instalar pelo PowerShell, execute na raiz:
+1. Baixe o ZIP completo na [página de releases](https://github.com/edsonlima2000/CineFlux/releases).
+2. No Explorador de Arquivos, clique com o botão direito no ZIP e escolha **Extrair tudo**. Abra a pasta que contém `AGENTS.md`, `README.md`, `scripts/` e `assets/`.
+3. Instale o [ChatGPT para Windows](https://chatgpt.com/pt-BR/download/) e entre na sua conta.
+4. No menu de produto do aplicativo, onde aparece ChatGPT, escolha **Codex**. É a área do aplicativo que trabalha com arquivos e executa comandos.
+5. Abra **Projetos** ou pressione **Ctrl+O** e adicione a pasta extraída do CineFlux. Inicie uma nova conversa no projeto e selecione **Este computador (This computer)** ou **Local**.
+6. Copie o pedido abaixo na conversa:
 
-~~~powershell
-.\scripts\setup-cineflux.ps1
-. .\scripts\cineflux-env.ps1
-.\scripts\cineflux-doctor.ps1
-~~~
+> Quero instalar o CineFlux nesta pasta. Leia AGENTS.md e docs/instalacao-windows.md, verifique o que falta, prepare o ambiente e execute a checagem final. Informe se já posso editar meu primeiro vídeo.
 
-O setup utiliza Node 22.23.5 local e precisa de internet para instalar as dependências. Confira o resultado do doctor. Consulte [instalação no Windows](docs/instalacao-windows.md).
+O agente verifica Python, FFmpeg e FFprobe e prepara as dependências. Acompanhe e autorize as etapas que forem necessárias. Quando a checagem final confirmar o ambiente pronto, siga para o primeiro vídeo.
+
+Para acompanhar cada etapa com ilustrações, consulte o [manual em PDF](docs/manual-cineflux.pdf). Ele também explica o caminho pelo VS Code e como resolver problemas de instalação. A [instalação pelo PowerShell](docs/instalacao-windows.md) é uma alternativa.
 
 ## Primeiro vídeo
 
-1. Copie um vídeo para `inbox/` ou indique seu caminho local. Para experimentar, utilize o vídeo em `assets/test-fixture/`.
-2. Peça ao Codex: "Edite este vídeo em 9:16 para Reel; preserve a voz e o sentido, proponha cortes, use legendas legíveis e mostre a prévia."
-3. Revise os cortes e a prévia. Solicite ajustes ou abra o Studio para editar a timeline.
-4. Aprove o resultado e exporte o MP4.
+1. Copie um vídeo para a pasta `inbox/` ou informe o caminho do arquivo ao ChatGPT. Para experimentar, use o arquivo `assets/test-fixture/cineflux-speech-fixture-en-v1.mp4`, um vídeo de teste com fala em inglês.
+2. Na mesma conversa, peça: "Edite este vídeo em formato vertical 9:16. Preserve a voz e o sentido, sugira cortes, acrescente legendas legíveis e mostre uma prévia."
+3. Confira os cortes, as legendas e o áudio da prévia. Peça os ajustes desejados.
+4. Quando estiver satisfeito, peça para exportar o MP4. O resultado fica em `outbox/`.
 
-## Componentes
+## O que compõe o CineFlux
 
-| Componente | Função |
-|---|---|
-| Codex + skills | Interpretar pedidos, coordenar a edição e validar resultados |
-| OBS Studio | Gravar tela, janela, câmera e microfone |
-| FFmpeg + FFprobe | Cortar, converter, combinar e inspecionar mídia |
-| Faster Whisper | Transcrever fala com marcações de tempo |
-| HyperFrames 0.9.13 + GSAP 3.14.2 | Compor, animar, revisar e renderizar vídeo |
-| Piper 1.9.2 | Gerar locução local em português com a voz Cadu |
-| Openverse / Wikimedia Commons | Pesquisar imagens, efeitos sonoros e trilhas |
-| HeyGen (opcional) | Gerar avatares e vídeos |
+| Componente | Função | Como é disponibilizado |
+|---|---|---|
+| AGENTS.md e skills | Orientações, fluxo de edição e validação | Incluídos no kit |
+| Scripts, modelos de composição e efeitos | Executar e personalizar a edição | Incluídos no kit |
+| Node.js | Ambiente de execução JavaScript | Runtime incluído; preparado pelo setup |
+| Faster Whisper | Transcrição e marcação de tempo | Instalado pelo setup; modelo incluído |
+| HyperFrames + GSAP | Composição, animação, revisão e renderização | Instalados pelo setup |
+| Piper | Locução em português | Instalado pelo setup; voz Cadu incluída |
+| ChatGPT para Windows (Codex) | Agente que interpreta os pedidos e usa o CineFlux | Instale o aplicativo |
+| Python 3.12, FFmpeg e FFprobe | Ambiente Python, edição e inspeção de mídia | Instale no Windows quando necessário |
+| OBS Studio | Gravar tela, câmera e microfone | Instalação separada, apenas para gravação |
+| Openverse / Wikimedia Commons | Pesquisa de imagens, efeitos sonoros e trilhas | Serviços online consultados pelo CineFlux |
+
+### Integração opcional: HeyGen
+
+Para gerar vídeos com avatares e utilizar o resultado no CineFlux:
+
+1. Abra a área de plugins do ChatGPT, procure **HeyGen** e instale o plugin.
+2. Conecte sua conta HeyGen. A geração de vídeos usa os recursos e créditos da sua conta.
+3. Gere o vídeo pelo HeyGen, salve-o no computador e indique o arquivo ao CineFlux para editar.
 
 ## Organização
 
@@ -50,25 +60,16 @@ O setup utiliza Node 22.23.5 local e precisa de internet para instalar as depend
 
 ## Edição e revisão visual
 
-Peça "abra uma revisão editável no Studio" para trabalhar na timeline. Depois, peça "preserve meus cortes manuais" para continuar a edição a partir da revisão salva.
-
-Para operar pelo terminal:
-
-~~~powershell
-python scripts/cineflux-studio.py snapshot --source work/cineflux-flow/MEU-JOB/versions/v01/composition --revision work/studio-v02
-python scripts/cineflux-studio.py preview --project work/studio-v02 --port 3917
-python scripts/cineflux-studio.py render --project work/studio-v02 --output work/studio-preview.mp4 --start 0 --end 5
-~~~
-
-O render produz uma prévia. Aprove a revisão antes da exportação final. Quando terminar, encerre o servidor Studio com `stop --project ...`.
+O Studio permite revisar e ajustar o projeto visualmente. Na conversa, peça "abra uma revisão editável no Studio". Depois de fazer alterações, peça "continue a partir da minha revisão salva" para preservar suas mudanças.
 
 ## Roteiro, locução e recursos
 
-- **Roteiro:** use a skill `cineflux-roteiro`.
-- **Locução:** `python scripts/cineflux-tts.py --input work/roteiro.txt --output work/locucao.wav`. Confira a pronúncia e o ritmo do áudio.
-- **Referências:** coloque os vídeos em `referencias/` e peça uma proposta de estilo.
-- **Imagens e efeitos:** `python scripts/cineflux-assets.py search image "bicycle" --limit 6`.
-- **Trilhas:** pesquise pelo Openverse e confira os direitos da composição e da gravação na origem antes de importar. O [catálogo musical](.agents/skills/cineflux-recursos/references/catalogo-musical-modelo.json) registra as faixas utilizadas e suas licenças.
+- **Roteiro:** descreva o objetivo e o público do vídeo; peça que o CineFlux prepare a fala.
+- **Locução:** peça uma nova narração ou preserve a voz original.
+- **Referências:** coloque exemplos em `referencias/` e solicite uma proposta de estilo.
+- **Imagens, trilhas e efeitos sonoros:** informe o tipo de recurso que procura. O CineFlux pesquisa, verifica direitos de uso e integra o material à edição.
+
+O [procedimento de uso](docs/uso.md) mostra como controlar a edição também pelo terminal.
 
 ## Documentação
 
