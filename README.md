@@ -21,10 +21,10 @@ Se preferir a interface técnica, escolha **Codex** no seletor de produto do mes
 
 ## Primeiro vídeo
 
-1. Copie um vídeo para a pasta `inbox/` ou informe o caminho do arquivo ao ChatGPT. Para experimentar, use o arquivo `assets/test-fixture/cineflux-speech-fixture-en-v1.mp4`, um vídeo de teste com fala em inglês.
+1. Envie o material da forma que preferir: copie para `inbox/`, informe um caminho local, indique um link acessível do Google Drive ou de outra fonte autorizada, ou anexe o arquivo ao chat. Para experimentar, use o arquivo `assets/test-fixture/cineflux-speech-fixture-en-v1.mp4`, um vídeo de teste com fala em inglês.
 2. Na mesma conversa, peça: "Edite este vídeo em formato vertical 9:16. Preserve a voz e o sentido, sugira cortes, acrescente legendas legíveis e mostre uma prévia."
-3. Confira os cortes, as legendas e o áudio da prévia. Peça os ajustes desejados.
-4. Quando estiver satisfeito, peça para exportar o MP4. O resultado fica em `outbox/`.
+3. Abra a prévia pelo link ou arquivo entregue na conversa. Confira os cortes, as legendas e o áudio e peça os ajustes desejados.
+4. Quando estiver satisfeito, peça para exportar o MP4. O CineFlux salva o resultado em `outbox/` e o agente informa o caminho ou entrega um link/arquivo acessível na conversa.
 
 ## O que compõe o CineFlux
 

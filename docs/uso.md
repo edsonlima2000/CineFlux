@@ -1,6 +1,6 @@
 # Usar o CineFlux
 
-Abra a raiz do projeto CineFlux no Codex/VS Code e peça a edição em linguagem natural. Se o aplicativo aceitar anexos de vídeo locais, anexe o arquivo; caso contrário, informe um caminho local ou coloque uma cópia em `inbox/`.
+Abra o projeto local CineFlux no ChatGPT ou no Codex e peça a edição em linguagem natural. Você pode colocar uma cópia em `inbox/`, informar um caminho local completo, enviar a URL de um arquivo autorizado no Google Drive ou em outra fonte acessível, ou anexar ao chat quando o aplicativo aceitar o formato. O agente localiza ou importa o material com o acesso disponível e prepara uma cópia local para edição, preservando a origem. Se o link ou anexo não estiver acessível, peça o arquivo ou acesso necessário.
 
 Exemplo de pedido:
 
@@ -12,7 +12,7 @@ O fluxo CineFlux mantém o trabalho em `work/cineflux-flow/<trabalho>/`:
 2. Quando o pedido envolver cortes de pausas, cria uma EDL proposta e mostra os intervalos e motivos. A proposta não altera nem renderiza a fonte.
 3. Você revisa os cortes. O agente registra cada candidato como `cut` ou `keep`; só então o CineFlux aplica a EDL a uma cópia derivada. A narração preservada segue junto com o vídeo; legendas e janelas de efeitos usam o novo relógio. É possível reverter a configuração sem apagar a origem ou as evidências.
 4. O agente monta a composição com os adaptadores disponíveis, gera uma prévia versionada e incorpora os ajustes pedidos.
-5. `finalize` exporta um novo MP4 e copia uma segunda via para `outbox/`. A fonte, os projetos e os relatórios permanecem em `work/`.
+5. `finalize` exporta um novo MP4 e copia uma segunda via para `outbox/`. A fonte, os projetos e os relatórios permanecem em `work/`. Entregue a prévia e o vídeo final na conversa por link clicável para o arquivo ou anexo, conforme os recursos do aplicativo; informe também o caminho local. Para acesso em outro dispositivo, use a entrega de arquivo pelo chat quando disponível ou o destino de nuvem autorizado pelo usuário. Confirme que a entrega é acessível.
 
 Musica e adicionada apenas quando adequada ao briefing e autorizada: original CC0/PD verificado na origem, arquivo fornecido ou composicao original permitida. O CineFlux gera nova locução local com Piper quando solicitada e pesquisa metadados de imagens e efeitos sonoros não musicais; verifique a licença na fonte e registre o manifesto antes do uso. Docker e WSL2 não fazem parte do ambiente-base.
 
