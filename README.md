@@ -7,8 +7,8 @@
 Abra o [Manual de referência ilustrado](docs/manual-cineflux.pdf) em PDF.
 
 1. Baixe o ZIP completo do CineFlux na [página de releases](https://github.com/edsonlima2000/CineFlux/releases) e extraia em uma pasta nova no Windows x64.
-2. Instale o [ChatGPT para Windows](https://chatgpt.com/pt-BR/download/), entre na sua conta e abra a pasta do CineFlux no Codex em modo Local. O manual também descreve a opção VS Code.
-3. Copie o pedido de instalação guiada do manual. O Codex verifica Python 3.12 x64, FFmpeg e FFprobe e prepara o ambiente.
+2. Instale o [ChatGPT para Windows](https://chatgpt.com/pt-BR/download/) e entre na sua conta. No menu de produto, onde aparece ChatGPT, escolha **Codex**: é a área do app que trabalha com arquivos e executa comandos no computador. Na barra lateral, abra **Projetos** ou pressione **Ctrl+O** para adicionar a pasta extraída. Inicie uma conversa nesse projeto e escolha **Este computador (This computer)** ou **Local** no seletor de execução. O [manual ilustrado](docs/manual-cineflux.pdf) detalha esses passos e a alternativa VS Code.
+3. Na conversa do projeto, copie o pedido de instalação guiada do manual. O agente verifica Python 3.12 x64, FFmpeg e FFprobe e prepara o ambiente.
 4. Se preferir instalar pelo PowerShell, execute na raiz:
 
 ~~~powershell
