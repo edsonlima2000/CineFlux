@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "manchete",
+  "taskId": "ST27",
+  "name": "Manchete (headline inset on top)",
+  "family": "fixed-style",
+  "bestFor": "reacting to news, a viral clip, a post or a result; commentary where the viewer must see the subject and the speaker at the same time",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/manchete.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#FFFFFF",
+      "#0B0B0F",
+      "#000000",
+      "#E7E9EA",
+      "#71767B",
+      "#FF3B30"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Banner",
+        "colors": [
+          "#FFFFFF",
+          "#0B0B0F"
+        ]
+      },
+      {
+        "role": "Inset frame",
+        "colors": [
+          "#0B0B0F"
+        ]
+      },
+      {
+        "role": "Post card",
+        "colors": [
+          "#000000",
+          "#E7E9EA",
+          "#71767B"
+        ]
+      },
+      {
+        "role": "Accent",
+        "colors": [
+          "#FF3B30"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#0B0B0F",
+      "accent": "#FF3B30",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (kit): Geist 900 for the banner and captions; Inter for post cards; Bebas Neue for title cards inside the inset; Playfair Display italic for a second line (\"in action.\") on title cards."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Banner | #ffffff, text #0b0b0f, shadow 0 12px 30px rgba(0,0,0,.35) | | Inset frame | 2 px rgba(255,255,255,.18), background #0b0b0f | | Post card | #000000 with #e7e9ea text, #71767b meta | | Accent | red #ff3b30 for BREAKING-like tags (only if the speech frames it as news) | Fonts (kit): Geist 900 for the banner and captions; Inter for post cards; Bebas Neue for title cards inside the inset; Playfair Display italic for a second line (\"in action.\") on title cards.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Georgia"
+  },
+  "visualTreatment": "editorial",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Headline banner",
+    "Persistent top inset",
+    "Content swaps in the inset",
+    "Strongest footage first",
+    "Full-bleed cutaway",
+    "Band splits",
+    "Hard punch-in",
+    "Inset title behind the inset's person",
+    "Question sticker"
+  ],
+  "candidateEffects": [
+    "digital-punch-in",
+    "title-zoom",
+    "animated-cards",
+    "newspaper-headline",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

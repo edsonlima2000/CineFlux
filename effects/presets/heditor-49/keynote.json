@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "keynote",
+  "taskId": "ST23",
+  "name": "Keynote (launch stage)",
+  "family": "fixed-style",
+  "bestFor": "paid-traffic ads with a \"Learn more\" CTA that announce something (an offer opening, a programme, a launch) and list what the viewer gets; the speaker presents on a dark stage in front of a giant LED screen",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/keynote.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#060403",
+      "#120C05",
+      "#0B0804",
+      "#030201",
+      "#FFCF7A",
+      "#FFCF6E",
+      "#FFF3CF",
+      "#FFC54D",
+      "#C8871A",
+      "#E2B04C",
+      "#FFD479",
+      "#B97A17",
+      "#FFE2A8",
+      "#FFD84D",
+      "#FF3B30"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Stage black (warm)",
+        "colors": [
+          "#060403",
+          "#120C05",
+          "#0B0804",
+          "#030201"
+        ]
+      },
+      {
+        "role": "Spotlight cones (additive)",
+        "colors": [
+          "#FFCF7A",
+          "#FFCF6E"
+        ]
+      },
+      {
+        "role": "Gold gradient (keynote type)",
+        "colors": [
+          "#FFF3CF",
+          "#FFC54D",
+          "#C8871A"
+        ]
+      },
+      {
+        "role": "Gold UI lines / labels",
+        "colors": [
+          "#E2B04C",
+          "#FFD479",
+          "#B97A17"
+        ]
+      },
+      {
+        "role": "Dust particles",
+        "colors": [
+          "#FFE2A8"
+        ]
+      },
+      {
+        "role": "Active word",
+        "colors": [
+          "#FFD84D"
+        ]
+      },
+      {
+        "role": "Seal red (rare)",
+        "colors": [
+          "#FF3B30"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#060403",
+      "accent": "#FFF3CF",
+      "paper": "#FFCF7A",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): Geist 800/900 with tight tracking for every keynote title and caption; JetBrains Mono in gold for small labels and slide numbers. No Anton: condensed poster type breaks the keynote voice. Icons: Lucide (repeat, code, brain, trending-up, briefcase, play, circle-dot, check, chevron-down, pointer)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Stage black (warm) | #060403 → #120c05, floor #0b0804 → #030201 | | Spotlight cones (additive) | #ffcf7a / #ffcf6e at low alpha | | Gold gradient (keynote type) | #fff3cf → #ffc54d → #c8871a | | Gold UI lines / labels | #e2b04c, #ffd479, #b97a17 | | Dust particles | #ffe2a8 with blur(1px) | | Active word | black on #ffd84d | | Seal red (rare) | #ff3b30 | Fonts (OFL, in the kit): Geist 800/900 with tight tracking for every keynote title and caption; JetBrains Mono in gold for small labels and slide numbers. No Anton: condensed poster type breaks the keynote voice. Icons: Lucide (repeat, code, brain, trending-up, briefcase, play, circle-dot, check, chevron-down, pointer).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "stage",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Frame-0 announcement",
+    "Event badge on a lanyard",
+    "Product reveal",
+    "Giant phone on the LED screen",
+    "Topic slide",
+    "Giant word with strobe columns",
+    "Keynote chart that draws itself",
+    "Giant golden numeral",
+    "Deadline beat",
+    "CTA slide"
+  ],
+  "candidateEffects": [
+    "animated-cards"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

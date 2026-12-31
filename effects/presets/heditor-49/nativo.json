@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "nativo",
+  "taskId": "ST31",
+  "name": "Nativo (clean native edit)",
+  "family": "native",
+  "bestFor": "any talking head when the user wants a simple, clean edit; daily posts, quick tips, opinions, repurposed class or live excerpts, and as the neutral baseline before a creative version",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/nativo.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [],
+    "paletteRoles": [],
+    "paletteTokens": {
+      "surface": "#101214",
+      "accent": "#FFD84D",
+      "paper": "#FFFFFF",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [],
+    "identityExcerpt": "",
+    "sourceHasDedicatedIdentitySection": false,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "native",
+  "visualFamily": "native",
+  "signatureMoves": [
+    "cortes na fala",
+    "jump cuts com reenquadramento",
+    "legendas animadas por palavra"
+  ],
+  "candidateEffects": [
+    "kinetic-captions"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

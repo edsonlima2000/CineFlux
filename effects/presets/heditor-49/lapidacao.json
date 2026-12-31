@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "lapidacao",
+  "taskId": "ST24",
+  "name": "Lapidação (luxury jewellery commercial)",
+  "family": "fixed-style",
+  "bestFor": "paid-traffic ads and launch invitations whose speech turns something raw into something valuable (a raw idea, draft or prompt refined into a precise result, \"the first thing I do is not X\", a process in named steps), followed by an offer revealed on a date to a private group; works with a \"Learn more\" CTA",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/lapidacao.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#0B0C10",
+      "#050506",
+      "#020203",
+      "#03090E",
+      "#EDC580",
+      "#B8935A",
+      "#FFF7E4",
+      "#F3D79B",
+      "#EEF3F7"
+    ],
+    "paletteRoles": [],
+    "paletteTokens": {
+      "surface": "#0B0C10",
+      "accent": "#F3D79B",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [],
+    "identityExcerpt": "- Void: radial #0b0c10 → #050506 → #020203; spot: cool white rgba(220,232,255,.2); ink #03090E; champagne #EDC580 (engraving gradient #b8935a → #EDC580 → #fff7e4), light champagne #F3D79B for the caption pill, cold white #EEF3F7. - No yellow cast on the speaker: neutral-cool grade (lapidacaokit.GRADE); the gold lives only in graphics and objects. Compare 3–4 grades by vision on a new source; the black t-shirt must stay black. - Geist (OFL) only: engraved caps with wide tracking (0.32–0.5 em) and a slow sheen sweep; JetBrains Mono in the editor. No serif gold plates.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Cambria"
+  },
+  "visualTreatment": "archive",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Frame 0 already busy",
+    "The tool is closed",
+    "Blackout",
+    "Two plaques",
+    "Live raw sheet",
+    "Compaction",
+    "The cut",
+    "Facet sections",
+    "Only then the machine",
+    "\"Just a summary\"",
+    "Certificate",
+    "The case",
+    "Sealed tag",
+    "Velvet rope",
+    "Floor words"
+  ],
+  "candidateEffects": [
+    "svg-motion"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

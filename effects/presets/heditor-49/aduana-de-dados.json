@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "aduana-de-dados",
+  "taskId": "ST01",
+  "name": "Aduana de dados (night border checkpoint for your data)",
+  "family": "fixed-style",
+  "bestFor": "authority family (serious tone, the speaker as the expert); talks about what leaves your machine, privacy, sensitive data, cloud providers and what \"local\" really means, terms of use, compliance and permissions; organic Reels with a comment question and Follow",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/aduana-de-dados.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#061418",
+      "#0A1F25",
+      "#0F2A31",
+      "#1B3B44",
+      "#3F7F8C",
+      "#8FB3BA",
+      "#ECE6D6",
+      "#10262C",
+      "#C8102E",
+      "#A50E24",
+      "#CFE6E8",
+      "#031014"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Night / panels / surfaces / borders",
+        "colors": [
+          "#061418",
+          "#0A1F25",
+          "#0F2A31",
+          "#1B3B44"
+        ]
+      },
+      {
+        "role": "Live lines / secondary text",
+        "colors": [
+          "#3F7F8C",
+          "#8FB3BA"
+        ]
+      },
+      {
+        "role": "Paper / ink on paper",
+        "colors": [
+          "#ECE6D6",
+          "#10262C"
+        ]
+      },
+      {
+        "role": "Single accent: stamp red",
+        "colors": [
+          "#C8102E",
+          "#A50E24"
+        ]
+      },
+      {
+        "role": "X-ray monitor",
+        "colors": [
+          "#CFE6E8",
+          "#031014"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#061418",
+      "accent": "#3F7F8C",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Red appears only on what is a stamp, a cut or an alert: no amber, no green, no coloured gradients. Fonts (OFL, google/fonts, not in the kit: ship each OFL.txt): Big Shoulders Display variable (signage, titles, captions: condensed public signage, firm without looking military), Courier Prime Regular/Bold (form fields, labels, name plate), Source Serif 4 variable (the regulations text). Icons: Lucide (laptop, server, cpu, download, scissors, lock, check, file-text, message-circle)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Night / panels / surfaces / borders | #061418 / #0a1f25 / #0f2a31 / #1b3b44 | | Live lines / secondary text | #3f7f8c / #8fb3ba | | Paper / ink on paper | #ece6d6 / #10262c | | Single accent: stamp red | #c8102e; caption cell #a50e24 | | X-ray monitor | stroke #cfe6e8 on #031014 | Red appears only on what is a stamp, a cut or an alert: no amber, no green, no coloured gradients. Fonts (OFL, google/fonts, not in the kit: ship each OFL.txt): Big Shoulders Display variable (signage, titles, captions: condensed public signage, firm without looking military), Courier Prime Regular/Bold (form fields, labels, name plate), Source Serif 4 variable (the regulations text). Icons: Lucide (laptop, server, cpu, download, scissors, lock, check, file-text, message-circle).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "checkpoint",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Frame 0 declaration",
+    "Hook stamp",
+    "Inspection",
+    "Route",
+    "Echo stamp",
+    "Alternative route",
+    "Border rule",
+    "Regulations",
+    "Payoff stamp"
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

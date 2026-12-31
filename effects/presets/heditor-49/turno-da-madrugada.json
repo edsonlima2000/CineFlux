@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "turno-da-madrugada",
+  "taskId": "ST47",
+  "name": "Turno da madrugada (night shift in a control room)",
+  "family": "fixed-style",
+  "bestFor": "authority family (serious tone, the speaker as the expert); talks about long-running processes, reliability, automation that must not stop, monitoring, on-call work or \"leave it running overnight\"; organic Reels with a comment question and Follow",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/turno-da-madrugada.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#07090C",
+      "#0E1216",
+      "#151A1F",
+      "#232A31",
+      "#E8ECEF",
+      "#8B949C",
+      "#FFB21C",
+      "#FFCF4A",
+      "#5FB8C6",
+      "#39D98A",
+      "#FF4D3D"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Room greys",
+        "colors": [
+          "#07090C",
+          "#0E1216",
+          "#151A1F",
+          "#232A31"
+        ]
+      },
+      {
+        "role": "Text / secondary",
+        "colors": [
+          "#E8ECEF",
+          "#8B949C"
+        ]
+      },
+      {
+        "role": "Attention (single accent)",
+        "colors": [
+          "#FFB21C",
+          "#FFCF4A"
+        ]
+      },
+      {
+        "role": "Live data (flow only)",
+        "colors": [
+          "#5FB8C6"
+        ]
+      },
+      {
+        "role": "Done",
+        "colors": [
+          "#39D98A"
+        ]
+      },
+      {
+        "role": "Outside the protocol",
+        "colors": [
+          "#FF4D3D"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#07090C",
+      "accent": "#FFB21C",
+      "paper": "#E8ECEF",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "No decorative gradients, no 3D, no gratuitous motion; state is never conveyed by colour alone (always text + shape). Fonts (OFL): Barlow Condensed ExtraBold/Bold/SemiBold/Medium and Barlow Medium (DIN-like industrial signage; google/fonts, not in the kit: ship the OFL.txt), IBM Plex Mono Bold only for commands. Icons: Lucide (moon, sun, smartphone, lock, zap-off, wifi-off, check, pointer, message-circle, rotate-cw, power)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Room greys | #07090c (background), #0e1216 (wall), #151a1f (surfaces), #232a31 (borders) | | Text / secondary | #e8ecef / #8b949c | | Attention (single accent) | amber #ffb21c; active word block #ffcf4a | | Live data (flow only) | desaturated cyan #5fb8c6 | | Done | green #39d98a | | Outside the protocol | red #ff4d3d | No decorative gradients, no 3D, no gratuitous motion; state is never conveyed by colour alone (always text + shape). Fonts (OFL): Barlow Condensed ExtraBold/Bold/SemiBold/Medium and Barlow Medium (DIN-like industrial signage; google/fonts, not in the kit: ship the OFL.txt), IBM Plex Mono Bold only for commands. Icons: Lucide (moon, sun, smartphone, lock, zap-off, wifi-off, check, pointer, message-circle, rotate-cw, power).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "monitor",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Frame-0 hook on the panel",
+    "Elapsed-time arc",
+    "Process interrupted",
+    "Console page",
+    "Continuous mode",
+    "Automatic resume",
+    "Night mode",
+    "Time-lapse to dawn",
+    "Flashback",
+    "Payoff at dawn",
+    "The only red"
+  ],
+  "candidateEffects": [
+    "time-lapse-dawn"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

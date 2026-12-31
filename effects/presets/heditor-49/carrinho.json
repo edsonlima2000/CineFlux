@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "carrinho",
+  "taskId": "ST09",
+  "name": "Carrinho (forgotten cart, shopping app)",
+  "family": "fixed-style",
+  "bestFor": "remarketing ads with a \"Learn more\" CTA for people who visited a page and did not sign up (\"you looked at the page and did not finish?\", \"there is still time\", \"you still take…\", bonuses, limited time); the offer becomes a shopping app with an abandoned cart, gifts and a checkout",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/carrinho.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#2A1030",
+      "#12070F",
+      "#FF6A4D",
+      "#FFC94D",
+      "#FFF4EA",
+      "#3DDC97",
+      "#1D0D18",
+      "#FFD84D"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Background",
+        "colors": [
+          "#2A1030",
+          "#12070F"
+        ]
+      },
+      {
+        "role": "Action / cart",
+        "colors": [
+          "#FF6A4D"
+        ]
+      },
+      {
+        "role": "Gifts / seal",
+        "colors": [
+          "#FFC94D"
+        ]
+      },
+      {
+        "role": "Cards",
+        "colors": [
+          "#FFF4EA"
+        ]
+      },
+      {
+        "role": "Check / \"24 h\" style live state",
+        "colors": [
+          "#3DDC97"
+        ]
+      },
+      {
+        "role": "Text on cards",
+        "colors": [
+          "#1D0D18"
+        ]
+      },
+      {
+        "role": "Active word",
+        "colors": [
+          "#FFD84D"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#2A1030",
+      "accent": "#3DDC97",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): Anton (titles, captions), Geist (app UI), JetBrains Mono (window title bars). Icons: Lucide (shopping-cart, eye, hourglass, gift, check, book-open, file-text, code, package, pointer, chevron-down, bell). Third-party logos (frameworks, tools) only with a licence and the owner's permission; otherwise a typographic label."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Background | aubergine #2a1030 → #12070f | | Action / cart | coral #ff6a4d | | Gifts / seal | gold #ffc94d | | Cards | cream #fff4ea | | Check / \"24 h\" style live state | mint #3ddc97 | | Text on cards | #1d0d18 | | Active word | black on #ffd84d | Fonts (OFL, in the kit): Anton (titles, captions), Geist (app UI), JetBrains Mono (window title bars). Icons: Lucide (shopping-cart, eye, hourglass, gift, check, book-open, file-text, code, package, pointer, chevron-down, bell). Third-party logos (frameworks, tools) only with a licence and the owner's permission; otherwise a typographic label.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "commerce",
+  "visualFamily": "card",
+  "signatureMoves": [
+    "Push notification at frame 0",
+    "The question as status",
+    "Notification flip",
+    "Items fall into the cart",
+    "Product spotlight",
+    "Three gifts",
+    "Limited-time seal",
+    "Checkout"
+  ],
+  "candidateEffects": [
+    "floating-notification"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

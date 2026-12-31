@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "bilheteria",
+  "taskId": "ST07",
+  "name": "Bilheteria (retro box office, numbered tickets)",
+  "family": "fixed-style",
+  "bestFor": "paid-traffic ads with a \"Learn more\" CTA whose speech is about order of arrival or an extra granted to the first sign-ups (\"the first N get…\", \"instead of X you get Y\", a spoken deadline); the offer becomes a retro box office with numbered tickets",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/bilheteria.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#E0452B",
+      "#9C1C12",
+      "#F7E8C9",
+      "#F2B53A",
+      "#FFD45C",
+      "#2B160E",
+      "#FFF2C2",
+      "#120608",
+      "#25D366"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Façade tomato / deep red",
+        "colors": [
+          "#E0452B",
+          "#9C1C12"
+        ]
+      },
+      {
+        "role": "Ticket cream",
+        "colors": [
+          "#F7E8C9"
+        ]
+      },
+      {
+        "role": "Gold / bright gold",
+        "colors": [
+          "#F2B53A",
+          "#FFD45C"
+        ]
+      },
+      {
+        "role": "Ink",
+        "colors": [
+          "#2B160E"
+        ]
+      },
+      {
+        "role": "Bulb",
+        "colors": [
+          "#FFF2C2"
+        ]
+      },
+      {
+        "role": "Velvet arch",
+        "colors": [
+          "#120608"
+        ]
+      },
+      {
+        "role": "Group/community stamp (only if spoken)",
+        "colors": [
+          "#25D366"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#E0452B",
+      "accent": "#E0452B",
+      "paper": "#F7E8C9",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, OFL; Bungee and Alfa Slab One are not in the kit: download them with their OFL.txt into composition/assets):"
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Façade tomato / deep red | #E0452B / #9C1C12 | | Ticket cream | #F7E8C9 | | Gold / bright gold | #F2B53A / #FFD45C | | Ink | #2B160E | | Bulb | #FFF2C2 with glow | | Velvet arch | #120608 | | Group/community stamp (only if spoken) | green #25D366 | Fonts (google/fonts, OFL; Bungee and Alfa Slab One are not in the kit: download them with their OFL.txt into composition/assets): - Bungee — marquee letters. - Alfa Slab One — tickets, numbers, stamps (it has the \"Nº\" glyph). - Anton (kit) — captions. - JetBrains Mono (kit) — perforation labels and ticket footers. Icons: Lucide (ticket, stamp, calendar, rotate-cw, lock, check, pointer, chevron-down). A messaging-group glyph only with permission; otherwise text.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "ticket",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Frame 0 at full power",
+    "The clerk's window is the camera",
+    "Unit ruler",
+    "Punch holes",
+    "Attraction tickets",
+    "Turnstile",
+    "Golden ticket",
+    "Deadline sign",
+    "Your ticket comes out of the slot"
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

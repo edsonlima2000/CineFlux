@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "album",
+  "taskId": "ST03",
+  "name": "Álbum (sticker album)",
+  "family": "fixed-style",
+  "bestFor": "remarketing ads with a \"Learn more\" CTA that answer \"what do you use / what is inside?\" with a long list of named items (tools, technologies, ingredients, modules); every named item becomes a sticker pasted into an album on its exact word",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/album.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#392E58",
+      "#E8DDF1",
+      "#FFF5EF",
+      "#A597B3",
+      "#FFFAF3",
+      "#1D1530",
+      "#FFD6F2",
+      "#BCEAD2",
+      "#CDBBE6",
+      "#30233F",
+      "#5B4A6E",
+      "#FFAD65",
+      "#21182F",
+      "#E1D5EC",
+      "#FFD84D"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Background grape",
+        "colors": [
+          "#392E58"
+        ]
+      },
+      {
+        "role": "Album page",
+        "colors": [
+          "#E8DDF1",
+          "#FFF5EF"
+        ]
+      },
+      {
+        "role": "Empty slots",
+        "colors": [
+          "#A597B3"
+        ]
+      },
+      {
+        "role": "Sticker body",
+        "colors": [
+          "#FFFAF3"
+        ]
+      },
+      {
+        "role": "Holographic special",
+        "colors": [
+          "#1D1530",
+          "#FFD6F2",
+          "#BCEAD2",
+          "#CDBBE6"
+        ]
+      },
+      {
+        "role": "Ink",
+        "colors": [
+          "#30233F",
+          "#5B4A6E"
+        ]
+      },
+      {
+        "role": "Stamps",
+        "colors": [
+          "#FFAD65"
+        ]
+      },
+      {
+        "role": "Camera card",
+        "colors": [
+          "#FFFAF3"
+        ]
+      },
+      {
+        "role": "Caption box",
+        "colors": [
+          "#21182F",
+          "#E1D5EC"
+        ]
+      },
+      {
+        "role": "Active word",
+        "colors": [
+          "#FFD84D"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#392E58",
+      "accent": "#FFAD65",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): Fredoka 700 (page titles, sticker labels), Anton (captions, stamps), Inter (eyebrows, small text). Icons: Lucide (package, star, camera, layers, server, cloud, database, file-text, list-checks, pointer)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Background grape | #392e58 with a dot pattern and a dashed stitch seam | | Album page | #e8ddf1, 8 px border #fff5ef, radius 12px 26px 26px 12px (spine on the left) | | Empty slots | 3 px dashed #a597b3 on rgba(255,255,255,.28), radius 14 | | Sticker body | #fffaf3, 7 px white border, hard shadow 4px 6px 0 rgba(33,24,47,.35) | | Holographic special | 9 px white border, shadow 8px 11px 0 #1d1530, iridescent sweep (pink #ffd6f2, mint #bcead2, lilac #cdbbe6) | | Ink | #30233f, secondary #5b4a6e | | Stamps | orange #ffad65 with a 6 px white border | | Camera card | 12 px border #fffaf3, radius 28 | | Caption box | #21182f, border #e1d5ec | | Active word | black on #ffd84d | Fonts (OFL, in the kit): Fredoka 700 (page titles, sticker labels), Anton (captions, stamps), Inter (eyebrows, small text). Icons: Lucide (package, star, camera, layers, server, cloud, database, file-text, list-checks, pointer).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Georgia"
+  },
+  "visualTreatment": "collage",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Sealed pack at frame 0",
+    "Sticker on the word",
+    "Slots wobble",
+    "Choice stamp",
+    "Special holographic sticker",
+    "Taped photos as proof",
+    "Collection tray",
+    "\"MISSING ONE!\""
+  ],
+  "candidateEffects": [
+    "animated-cards"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

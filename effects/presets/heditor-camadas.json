@@ -1,0 +1,37 @@
+{
+  "id": "heditor-camadas",
+  "name": "Heditor · Camadas (adaptação inicial)",
+  "status": "experimental",
+  "source": {
+    "project": "Heditor",
+    "revision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8",
+    "reference": "vendor/heditor/skills/heditor/references/styles/camadas.md",
+    "license": "MIT"
+  },
+  "scope": "Demonstrar uma palavra falada atrás da pessoa com o matte CineFlux já disponível.",
+  "effects": ["text-behind-subject"],
+  "palette": {
+    "accent": "#ff7a59",
+    "secondary": "#b9a6ff",
+    "bracket": "#6ef0ff",
+    "text": "#ffffff",
+    "shadow": "#07060c"
+  },
+  "typography": {
+    "headline": "Impact, Arial Black, sans-serif",
+    "label": "Consolas, monospace",
+    "note": "Famílias disponíveis no Windows; não baixar fontes nesta prova."
+  },
+  "timing": {
+    "anchor": "prompt",
+    "sourceStartSeconds": 18.5,
+    "headlineStartInClipSeconds": 2.45,
+    "durationSeconds": 4.5
+  },
+  "layers": ["camera-hd.mp4", "PROMPT (behind speaker)", "camera-alpha.webm", "CAMADAS · TEXTO ATRÁS DA PESSOA"],
+  "constraints": [
+    "Não requer mapa de profundidade; o piloto cobre apenas o matte alpha já validado.",
+    "Sem mudanças na gravação, trilha, logos, recorte ou composição final.",
+    "Não representa a adaptação integral do estilo Camadas nem grava preferência do usuário."
+  ]
+}

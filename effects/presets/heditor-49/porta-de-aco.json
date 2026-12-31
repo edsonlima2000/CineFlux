@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "porta-de-aco",
+  "taskId": "ST34",
+  "name": "Porta de aço (steel shutter at midnight)",
+  "family": "fixed-style",
+  "bestFor": "paid-traffic ads with a \"Learn more\" CTA for last-day or closing-time messages (\"today is the last day\", \"it closes tonight at…\", \"if you get in before that, you take…\") with a list of what the viewer takes; the offer is a shop front whose steel roller shutter is coming down",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/porta-de-aco.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#07060C",
+      "#140B1C",
+      "#FF2BD6",
+      "#FFD6F4",
+      "#29F0FF",
+      "#E6FDFF",
+      "#FFF1D6",
+      "#F2B878",
+      "#23272F",
+      "#3A404B",
+      "#555D6B",
+      "#BFF9FF"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Wet night",
+        "colors": [
+          "#07060C",
+          "#140B1C"
+        ]
+      },
+      {
+        "role": "Neon magenta (core)",
+        "colors": [
+          "#FF2BD6",
+          "#FFD6F4"
+        ]
+      },
+      {
+        "role": "Neon cyan (core)",
+        "colors": [
+          "#29F0FF",
+          "#E6FDFF"
+        ]
+      },
+      {
+        "role": "Warm shop light",
+        "colors": [
+          "#FFF1D6",
+          "#F2B878"
+        ]
+      },
+      {
+        "role": "Brushed steel",
+        "colors": [
+          "#23272F",
+          "#3A404B",
+          "#555D6B"
+        ]
+      },
+      {
+        "role": "Active word",
+        "colors": [
+          "#BFF9FF"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#07060C",
+      "accent": "#FF2BD6",
+      "paper": "#FFF1D6",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL): Tilt Neon (google/fonts, not in the kit: download with its OFL.txt) for tube signs; Anton for captions and the button; Geist for plaque text. Icons: Lucide (clock, lock, key, ticket, play, message-circle, pointer, chevron-down)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Wet night | #07060c → #140b1c | | Neon magenta (core) | #ff2bd6 (#ffd6f4) | | Neon cyan (core) | #29f0ff (#e6fdff) | | Warm shop light | #fff1d6 → #f2b878 | | Brushed steel | #23272f / #3a404b / #555d6b, cyan reflections | | Active word | black on light cyan #bff9ff | No flat navy, no amber (that is an elevator), gold only on the brand emblem. Fonts (OFL): Tilt Neon (google/fonts, not in the kit: download with its OFL.txt) for tube signs; Anton for captions and the button; Geist for plaque text. Icons: Lucide (clock, lock, key, ticket, play, message-circle, pointer, chevron-down).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "industrial",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Frame 0 in motion",
+    "Shutter as a timeline",
+    "Sign swap",
+    "Shutter goes up",
+    "\"You take\" window",
+    "Hanging enamel sign",
+    "Closing CTA"
+  ],
+  "candidateEffects": [
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

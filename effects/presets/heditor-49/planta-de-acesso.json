@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "planta-de-acesso",
+  "taskId": "ST32",
+  "name": "Planta de acesso (access floor plan, blueprint drawn live)",
+  "family": "fixed-style",
+  "bestFor": "explanations about who may use what — permissions, roles, access levels, modules per team, data a department must not see, multi-tenant or multi-department systems, a proposal for how a tool should be distributed inside a company; the company becomes a floor plan drawn live behind the speaker, every area a room with a door, badges per role open or lock the doors",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/planta-de-acesso.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#123A72",
+      "#0A2A55",
+      "#061A38",
+      "#E8F3FF",
+      "#BFE0FF",
+      "#7DFFB0",
+      "#FFD84D",
+      "#FF5468",
+      "#EDC580"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Paper",
+        "colors": [
+          "#123A72",
+          "#0A2A55",
+          "#061A38"
+        ]
+      },
+      {
+        "role": "Walls, doors, line work",
+        "colors": [
+          "#E8F3FF"
+        ]
+      },
+      {
+        "role": "\"To be built\" (proposal)",
+        "colors": [
+          "#BFE0FF"
+        ]
+      },
+      {
+        "role": "Allowed (route, check, hatch)",
+        "colors": [
+          "#7DFFB0",
+          "#FFD84D"
+        ]
+      },
+      {
+        "role": "Forbidden (route, padlock, hatch)",
+        "colors": [
+          "#FF5468"
+        ]
+      },
+      {
+        "role": "Stamps",
+        "colors": [
+          "#EDC580"
+        ]
+      },
+      {
+        "role": "Highlighter (active word)",
+        "colors": [
+          "#FFD84D"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#111418",
+      "accent": "#E8F3FF",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): B612 Mono for every plan label, stamp and annotation, Geist 800 for captions and the CTA question, Bebas Neue for the giant words behind the head, Caveat 700 for the handwritten notes. Icons: Lucide (palette, scan-search, wallet, briefcase, headset, package, lock, lock-open, check, user-round, bot, message-circle, message-square, pointer)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Paper | radial #123a72 → #0a2a55 → #061a38 | | Grid | rgba(140,190,255,.075) every 180 px, .035 every 36 px | | Walls, doors, line work | #e8f3ff (7 px walls, 6 px leaves) | | Swing arcs, thin lines | rgba(200,225,255,.55) dashed 8/8 | | \"To be built\" (proposal) | #bfe0ff dashed 22/12 | | Allowed (route, check, hatch) | #7dffb0 / route #ffd84d dashed | | Forbidden (route, padlock, hatch) | #ff5468 | | Stamps | gold #edc580 | | Highlighter (active word) | #ffd84d | Fonts (OFL, in the kit): B612 Mono for every plan label, stamp and annotation, Geist 800 for captions and the CTA question, Bebas Neue for the giant words behind the head, Caveat 700 for the handwritten notes. Icons: Lucide (palette, scan-search, wallet, briefcase, headset, package, lock, lock-open, check, user-round, bot, message-circle, message-square, pointer).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "diagram",
+  "visualFamily": "diagram",
+  "signatureMoves": [
+    "Word behind the head at frame 0",
+    "Preliminary study stamp",
+    "Walls drawn on the verb",
+    "Badges on lanyards",
+    "Doors as the verdict",
+    "The right people unlock it",
+    "Sheet turn for the proposal",
+    "Plan legend",
+    "Pull back to the company",
+    "Payoff behind the head"
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "text-behind-subject",
+    "svg-motion"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    },
+    {
+      "stage": "E3",
+      "need": "pacote/plugin opcional"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

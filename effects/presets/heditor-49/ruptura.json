@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "ruptura",
+  "taskId": "ST41",
+  "name": "Ruptura",
+  "family": "fixed-style",
+  "bestFor": "thesis-driven talking heads with one punchline sentence, a \"you vs. everyone else\" contrast, or a two-to-three-word conclusion",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/ruptura.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#050A14",
+      "#081626",
+      "#5B6B7D",
+      "#1B2A3B",
+      "#2B3C52",
+      "#EDC580",
+      "#9A7A3C",
+      "#7DD3FC",
+      "#FF3D57",
+      "#FF8FA3",
+      "#7DFFB0",
+      "#FFD84D",
+      "#000000"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Deep navy (stage)",
+        "colors": [
+          "#050A14"
+        ]
+      },
+      {
+        "role": "Navy (panels, button text)",
+        "colors": [
+          "#081626"
+        ]
+      },
+      {
+        "role": "Slate / muted icons",
+        "colors": [
+          "#5B6B7D",
+          "#1B2A3B",
+          "#2B3C52"
+        ]
+      },
+      {
+        "role": "Gold (borders, titles, key word)",
+        "colors": [
+          "#EDC580",
+          "#9A7A3C"
+        ]
+      },
+      {
+        "role": "Cyan (secondary, connectors)",
+        "colors": [
+          "#7DD3FC"
+        ]
+      },
+      {
+        "role": "Alarm red (FLOP, errors)",
+        "colors": [
+          "#FF3D57",
+          "#FF8FA3"
+        ]
+      },
+      {
+        "role": "Mint (done, YES)",
+        "colors": [
+          "#7DFFB0"
+        ]
+      },
+      {
+        "role": "Caption pill",
+        "colors": [
+          "#FFD84D",
+          "#000000"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#081626",
+      "accent": "#EDC580",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, OFL): Anton for every display word (hook, panel titles, stamps, giant type, captions) and Geist 300/700 for UI text (handle, follow button, comment line). Icons: Lucide, stroke width 1.5–2, often with a 25 % gold fill on the hero object."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Deep navy (stage) | #050a14 | | Navy (panels, button text) | #081626, panel fill rgba(6,14,24,.9) | | Slate / muted icons | #5b6b7d, #1b2a3b, #2b3c52 | | Gold (borders, titles, key word) | #edc580, gold shadow #9a7a3c | | Cyan (secondary, connectors) | #7dd3fc | | Alarm red (FLOP, errors) | #ff3d57, soft pink \"?\" #ff8fa3 | | Mint (done, YES) | #7dffb0 | | Caption pill | #ffd84d with text #000000 | Fonts (google/fonts, OFL): Anton for every display word (hook, panel titles, stamps, giant type, captions) and Geist 300/700 for UI text (handle, follow button, comment line). Icons: Lucide, stroke width 1.5–2, often with a 25 % gold fill on the hero object.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "cinematic",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Cold open with the strongest line (2–5 s).",
+    "The camera becomes the metaphor.",
+    "Live background made from the camera itself.",
+    "Pill captions.",
+    "Panels as chapters.",
+    "Stamps on the punch words.",
+    "Typographic close.",
+    "Jump-cut zoom.",
+    "The CTA reuses the metaphor."
+  ],
+  "candidateEffects": [
+    "kinetic-captions",
+    "digital-punch-in",
+    "title-zoom"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

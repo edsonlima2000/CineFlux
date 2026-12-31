@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "revelacao-ia",
+  "taskId": "ST39",
+  "name": "Revelação IA (the fantasy and the reveal)",
+  "family": "fixed-style",
+  "bestFor": "showing what AI video tools can do with the speaker himself: an opening that looks real (a luxury car, a stage, a famous place, people around him) and then the reveal of the real recording and how it was made; creator and AI-education content; 20–45 s",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/revelacao-ia.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#FFFFFF"
+    ],
+    "paletteRoles": [],
+    "paletteTokens": {
+      "surface": "#0A0A0A",
+      "accent": "#FFFFFF",
+      "paper": "#FFFFFF",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [],
+    "identityExcerpt": "Native vlog look in the fantasy (no graphics except captions), clean editorial in the reveal (split line #ffffff 3 px, labels in Geist 800 caps on dark pills). Sound: the fantasy has its world ambience (generated clips' own sound, low) and a confident beat; a recordscratch or tapestop on the reveal, then voice only with a soft bed.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "reveal",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Frame 0 in the fantasy",
+    "Escalation",
+    "The tell",
+    "The reveal",
+    "The method in one sentence"
+  ],
+  "candidateEffects": [
+    "ai-reveal-split"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

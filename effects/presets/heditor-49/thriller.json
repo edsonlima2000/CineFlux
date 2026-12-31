@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "thriller",
+  "taskId": "ST44",
+  "name": "Thriller (security-camera disaster tape)",
+  "family": "fixed-style",
+  "bestFor": "cautionary talks about risk, failure and recovery (backups, security, outages, \"what if it breaks\") told as found footage of a disaster",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/thriller.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#000000",
+      "#030806",
+      "#07130D",
+      "#39FF88",
+      "#F5F7F5",
+      "#FF3D57",
+      "#FFD84D",
+      "#0F7A3C",
+      "#C9D2CC",
+      "#9FF3FF",
+      "#E9FFF2",
+      "#FFF4DC"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Black / deep green-black",
+        "colors": [
+          "#000000",
+          "#030806",
+          "#07130D"
+        ]
+      },
+      {
+        "role": "Phosphor green (terminal, OK, ECG calm)",
+        "colors": [
+          "#39FF88"
+        ]
+      },
+      {
+        "role": "Off-white text",
+        "colors": [
+          "#F5F7F5"
+        ]
+      },
+      {
+        "role": "Alert red (REC dot, threat keyword, ≠, flatline)",
+        "colors": [
+          "#FF3D57"
+        ]
+      },
+      {
+        "role": "Recovery amber (hope keyword, recovery status)",
+        "colors": [
+          "#FFD84D"
+        ]
+      },
+      {
+        "role": "OK badge background",
+        "colors": [
+          "#0F7A3C"
+        ]
+      },
+      {
+        "role": "Slate grey (CTA slate)",
+        "colors": [
+          "#C9D2CC"
+        ]
+      },
+      {
+        "role": "Water tint / water flash",
+        "colors": [
+          "#9FF3FF"
+        ]
+      },
+      {
+        "role": "Spark / warm return flash",
+        "colors": [
+          "#E9FFF2",
+          "#FFF4DC"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#000000",
+      "accent": "#000000",
+      "paper": "#F5F7F5",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, OFL):"
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Black / deep green-black | #000000, #030806, #07130d | | Phosphor green (terminal, OK, ECG calm) | #39ff88 | | Off-white text | #f5f7f5 | | Alert red (REC dot, threat keyword, ≠, flatline) | #ff3d57 | | Recovery amber (hope keyword, recovery status) | #ffd84d | | OK badge background | #0f7a3c | | Slate grey (CTA slate) | #c9d2cc | | Water tint / water flash | rgba(40,160,200,.15→.45), #9ff3ff | | Spark / warm return flash | #e9fff2, #fff4dc | Fonts (google/fonts, OFL): - Inter (variable, ofl/inter/Inter-VF.ttf): captions 600, hook 700/800, CTA question 300/700, credit 500. - JetBrains Mono (variable, ofl/jetbrainsmono/JetBrainsMono-VF.ttf): HUD, status labels, NO SIGNAL, terminal, panel. - HUD text gets an RGB-split shadow: text-shadow:-2px 0 rgba(255,61,87,.6), 2px 0 rgba(57,255,200,.5), 0 2px 6px #000. Icons (Lucide, ISC): triangle-alert, check, circle-check via rk.ensureicons([...]).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "surveillance",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Edge-to-edge CCTV monitor on black.",
+    "Diegetic HUD.",
+    "The disaster happens to the image.",
+    "Hard cut to total black + true silence (0.4 s)",
+    "Terminal boot as recovery.",
+    "ECG heartbeat line",
+    "Film subtitles.",
+    "Threat flashback.",
+    "End-of-tape film card CTA."
+  ],
+  "candidateEffects": [
+    "kinetic-captions",
+    "animated-cards"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

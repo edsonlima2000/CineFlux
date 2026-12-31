@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "status": "approved-sample",
+  "sceneId": "multibody-9-body",
+  "description": "Heditor/Rapier baked nine-body collision scene; fixed-duration overlay sample.",
+  "runtime": {
+    "fps": 30,
+    "durationSeconds": 4.5,
+    "frames": 136,
+    "substeps": 8,
+    "bodyCount": 9,
+    "rapier": "0.21.0",
+    "three": "0.181.2"
+  },
+  "deterministicTracksMatch": true,
+  "assets": {
+    "physics-multibody.js": {
+      "sha256": "465ebce67c249e846519aaa34a55f046f331f9ee7f85de1e9bd5f813bebe0234",
+      "bytes": 64019
+    },
+    "physics_player.js": {
+      "sha256": "184b00c274b9d22e65a6422759246a0f7ee67d4653e7cfcbf4852ad0a517582c",
+      "bytes": 2098
+    },
+    "three.module.min.js": {
+      "sha256": "979c1ae4b0579c9901eacf797602c0b46df129d87102c6443d14be4a1f790b70",
+      "bytes": 355035
+    },
+    "three.core.min.js": {
+      "sha256": "295a28f4a9786dd24a2a357a4ce90921eb041127e53a508335b9a0556c1e0875",
+      "bytes": 380264
+    },
+    "three-LICENSE.txt": {
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "bytes": 1081
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ide",
+  "taskId": "ST21",
+  "name": "IDE (code editor screencast)",
+  "family": "fixed-style",
+  "bestFor": "technical explanations (code, automation, AI agents, tools) told as a live screencast inside a dark code editor",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/ide.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#0D0F17",
+      "#090B10",
+      "#1E1E1E",
+      "#252526",
+      "#333333",
+      "#858585",
+      "#181818",
+      "#202020",
+      "#3A3A3A",
+      "#37373D",
+      "#007ACC",
+      "#CC6633",
+      "#FFD84D",
+      "#C586C0",
+      "#569CD6",
+      "#DCDCAA",
+      "#CE9178",
+      "#9CDCFE",
+      "#4EC9B0",
+      "#D4D4D4",
+      "#6E7681",
+      "#6A9955",
+      "#8CC47A",
+      "#264F78",
+      "#2A2D2E",
+      "#A8E08F",
+      "#F14C4C",
+      "#FF6B6B",
+      "#F4A7A0",
+      "#3FB950",
+      "#4FC1FF"
+    ],
+    "paletteRoles": [],
+    "paletteTokens": {
+      "surface": "#0D0F17",
+      "accent": "#4FC1FF",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts from google/fonts (OFL): JetBrains Mono variable (ofl/jetbrainsmono, wght 100–800) for code, captions, terminal, tabs and explorer. Geist (ofl/geist) for UI labels, status bar, tooltips and notification text. Turn ligatures off (font-variant-ligatures:none; font-feature-settings:\"liga\" 0,\"calt\" 0) so every glyph is exactly 0.6 em wide."
+    ],
+    "identityExcerpt": "Dark+-like palette. Evoke a generic dark editor: never show a real editor's logo, icon set or product name. - Wallpaper: linear-gradient(180deg,#0d0f17,#090b10) + radial glows rgba(64,48,120,.45) (top-left) and rgba(20,90,110,.4) (bottom-right). - Chrome: editor #1e1e1e, sidebar/tab bar #252526, activity bar #333333 (icons #858585), terminal #181818 (focused #202020), divider #3a3a3a, list selection #37373d. - Status bar: #007acc; running #cc6633; status highlight #ffd84d with black text. - Syntax: keyword #c586c0, def/storage #569cd6, function #dcdcaa, string #ce9178, variable #9cdcfe, class/module #4ec9b0, operator #d4d4d4, line numbers #6e7681. - Captions: hash #6a9955, spoken/past words #8cc47a (brighter than the stock comment green so it reads on a phone), active word white on #264f78, current-line band #2a2d2e. CTA comments: #a8e08f. - States: error #f14c4c (text #ff6b6b, peek detail #f4a7a0), success #3fb950, info cyan #4fc1ff. - Fonts from google/fonts (OFL): JetBrains Mono variable (ofl/jetbrainsmono, wght 100–800) for code, captions, terminal, tabs and explorer. Geist (ofl/geist) for UI labels, status bar, tooltips and notification text. Turn ligatures off (font-variant-ligatures:none; font-feature-settings:\"liga\" 0,\"calt\" 0) so every glyph is exactly 0.6 em wide. - Icons: Lucide files, search, git-branch, play, blocks, file-code, file-plus, circle-x, circle-check, check, bell, mouse-pointer-2.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "monitor",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Full-screen editor window with a floating circular webcam.",
+    "Captions typed as code comments",
+    "Native-space storytelling.",
+    "Mouse cursor as editor.",
+    "Ctrl + as the punch.",
+    "Run → progress → OK.",
+    "Flash-forward cold open.",
+    "Silence + real drop.",
+    "CTA as editor actions."
+  ],
+  "candidateEffects": [
+    "kinetic-captions",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "gravidade",
+  "taskId": "ST20",
+  "name": "Gravidade (the speech has weight)",
+  "family": "fixed-style",
+  "bestFor": "speeches about accumulation, fragility and recovery (too many tools or tasks piling up, a single copy that a mistake destroys, technical debt, a stack of dependencies, a method built piece by piece); a list of problems answered by a list of parts of the solution; organic Reels with a clear turn",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/gravidade.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#020308",
+      "#0A0E18",
+      "#0C1220",
+      "#1B2C4D",
+      "#111B30",
+      "#161C2C",
+      "#F5C66B",
+      "#2A0F14",
+      "#FF6B6B",
+      "#0D2A24",
+      "#7DFFB0",
+      "#BCD4FF",
+      "#0B0F1A",
+      "#7DD3FC"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Page and 3D background",
+        "colors": [
+          "#020308",
+          "#0A0E18"
+        ]
+      },
+      {
+        "role": "Floor / grid",
+        "colors": [
+          "#0C1220",
+          "#1B2C4D",
+          "#111B30"
+        ]
+      },
+      {
+        "role": "Problem block / lettering",
+        "colors": [
+          "#161C2C",
+          "#F5C66B"
+        ]
+      },
+      {
+        "role": "Impact block / lettering and flash",
+        "colors": [
+          "#2A0F14",
+          "#FF6B6B"
+        ]
+      },
+      {
+        "role": "Answer block / lettering",
+        "colors": [
+          "#0D2A24",
+          "#7DFFB0"
+        ]
+      },
+      {
+        "role": "Light",
+        "colors": [
+          "#BCD4FF",
+          "#0B0F1A",
+          "#7DD3FC"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#020308",
+      "accent": "#7DD3FC",
+      "paper": "#BCD4FF",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [],
+    "identityExcerpt": "| Role | Hex | |---|---| | Page and 3D background | #020308 (= #0a0e18 after ACES tone mapping; keep them equal or a seam appears) | | Floor / grid | #0c1220 / #1b2c4d, #111b30 | | Problem block / lettering | #161c2c / #f5c66b | | Impact block / lettering and flash | #2a0f14 / #ff6b6b | | Answer block / lettering | #0d2a24 / #7dffb0 | | Light | hemisphere #bcd4ff/#0b0f1a, white key with soft shadows, cyan rim #7dd3fc | Block lettering: Anton on a canvas texture per face (front and back only: a label on the top face shows as a mirrored duplicate), fitted to 86 % of the face width, slight emissive so bloom catches it. Captions: the kit's Anton band in pill mode (black on #ffd84d).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "impact",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Landing on the word",
+    "The heap",
+    "The weight",
+    "Silence before the weight",
+    "The tower",
+    "The lone block",
+    "CTA"
+  ],
+  "candidateEffects": [
+    "depthkit-3d-physics"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E5",
+      "need": "Three.js/Rapier ou física 3D"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "stories",
+  "taskId": "ST42",
+  "name": "Stories (behind the scenes, story by story)",
+  "family": "fixed-style",
+  "bestFor": "paid-traffic ads with a \"Learn more\" CTA that promise to show \"what it is like inside\" (a programme, a community, a routine, a team) and walk through daily rituals before an offer; native to Reels/Stories placements",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/stories.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#FF4D6D",
+      "#FF9F43",
+      "#5B2BFF",
+      "#C13CFF",
+      "#FF4FD8",
+      "#D7FF3A",
+      "#5DFFA0",
+      "#0C0C12",
+      "#FFFFFF",
+      "#111111",
+      "#FF3040"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Coral story",
+        "colors": [
+          "#FF4D6D",
+          "#FF9F43"
+        ]
+      },
+      {
+        "role": "Violet story",
+        "colors": [
+          "#5B2BFF",
+          "#C13CFF",
+          "#FF4FD8"
+        ]
+      },
+      {
+        "role": "Lime story",
+        "colors": [
+          "#D7FF3A",
+          "#5DFFA0"
+        ]
+      },
+      {
+        "role": "Offer chapter",
+        "colors": [
+          "#0C0C12",
+          "#D7FF3A"
+        ]
+      },
+      {
+        "role": "Sticker paper",
+        "colors": [
+          "#FFFFFF",
+          "#111111"
+        ]
+      },
+      {
+        "role": "Active word",
+        "colors": [
+          "#D7FF3A"
+        ]
+      },
+      {
+        "role": "Live dot",
+        "colors": [
+          "#FF3040"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#FF4D6D",
+      "accent": "#FF4D6D",
+      "paper": "#FFFFFF",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): Fredoka 700 for stickers (rounded, friendly), Geist 800/900 for header and captions, Anton only for big numerals (a spoken \"2×\", a spoken date). Icons: Lucide (eye, sun, calendar, circle-dot, message-circle, check, clock, bell, link, pointer, footprints, gauge)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Coral story | #ff4d6d → #ff9f43 | | Violet story | #5b2bff → #c13cff → #ff4fd8 | | Lime story | #d7ff3a → #5dffa0 | | Offer chapter | #0c0c12 with lime #d7ff3a / coral accents | | Sticker paper | #ffffff, ink #111111 | | Active word | black on lime #d7ff3a | | Live dot | #ff3040 | Fonts (OFL, in the kit): Fredoka 700 for stickers (rounded, friendly), Geist 800/900 for header and captions, Anton only for big numerals (a spoken \"2×\", a spoken date). Icons: Lucide (eye, sun, calendar, circle-dot, message-circle, check, clock, bell, link, pointer, footprints, gauge). Messaging-group glyphs or platform logos: only if the user owns them or has written permission and the trademark guidelines allow it; otherwise a generic message-circle sticker with the spoken group name in text.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "social",
+  "visualFamily": "card",
+  "signatureMoves": [
+    "Frame 0 opens from the avatar ring",
+    "Progress bars that fill in real time",
+    "Tap to advance",
+    "Cube swipe between chapters",
+    "Sticker vocabulary drawn in CSS",
+    "Shared-screen story",
+    "Highlights payoff",
+    "Colour by chapter, not by decoration"
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "svg-motion"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

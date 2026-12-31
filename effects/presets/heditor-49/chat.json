@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "chat",
+  "taskId": "ST11",
+  "name": "Chat (light messaging app)",
+  "family": "fixed-style",
+  "bestFor": "explainers about instructions, assistants, support, habits or any \"you said X, it answered Y\" idea told as a live conversation",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/chat.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#EFE6DA",
+      "#E1D3C0",
+      "#E8DCCC",
+      "#0F5A49",
+      "#0A4337",
+      "#FFFFFF",
+      "#C9EEDF",
+      "#9FF0C9",
+      "#D9FDD3",
+      "#111111",
+      "#1F9D6B",
+      "#FFE14D",
+      "#000000",
+      "#53BDEB",
+      "#FFF7D6",
+      "#3D3420",
+      "#FDE4E4",
+      "#8F1D1D",
+      "#DFF5EA",
+      "#F4F6F8",
+      "#E9EDF0",
+      "#8A949C"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Wallpaper / dots",
+        "colors": [
+          "#EFE6DA",
+          "#E1D3C0",
+          "#E8DCCC"
+        ]
+      },
+      {
+        "role": "App bar / bar text / status",
+        "colors": [
+          "#0F5A49",
+          "#0A4337",
+          "#FFFFFF",
+          "#C9EEDF",
+          "#9FF0C9"
+        ]
+      },
+      {
+        "role": "Sent bubble (captions)",
+        "colors": [
+          "#D9FDD3",
+          "#111111"
+        ]
+      },
+      {
+        "role": "Received bubble",
+        "colors": [
+          "#FFFFFF",
+          "#111111"
+        ]
+      },
+      {
+        "role": "Accent green (buttons, badges, field border)",
+        "colors": [
+          "#1F9D6B",
+          "#0F5A49"
+        ]
+      },
+      {
+        "role": "Highlighter (active word, active sticker, reaction)",
+        "colors": [
+          "#FFE14D",
+          "#000000"
+        ]
+      },
+      {
+        "role": "Read ticks",
+        "colors": [
+          "#53BDEB"
+        ]
+      },
+      {
+        "role": "Chips",
+        "colors": [
+          "#FFF7D6",
+          "#3D3420",
+          "#FDE4E4",
+          "#8F1D1D",
+          "#DFF5EA",
+          "#0F5A49"
+        ]
+      },
+      {
+        "role": "Secondary screen",
+        "colors": [
+          "#F4F6F8",
+          "#E9EDF0",
+          "#8A949C"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#111418",
+      "accent": "#1F9D6B",
+      "paper": "#EFE6DA",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, OFL): Inter variable (ofl/inter) for the whole UI and captions; Fredoka variable (ofl/fredoka) only for sticker labels. Copy each TTF plus its OFL text into assets/. Icons: Lucide (ISC) via rk.ensureicons."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Wallpaper / dots | #efe6da / #e1d3c0, #e8dccc | | App bar / bar text / status | #0f5a49 (top #0a4337) / #ffffff / #c9eedf, typing #9ff0c9 italic 600 | | Sent bubble (captions) | #d9fdd3, text #111111 | | Received bubble | #ffffff, text #111111 | | Accent green (buttons, badges, field border) | #1f9d6b, pressed #0f5a49 | | Highlighter (active word, active sticker, reaction) | #ffe14d with #000000 text | | Read ticks | #53bdeb | | Chips | info #fff7d6/#3d3420, warning #fde4e4/#8f1d1d, ok #dff5ea/#0f5a49 | | Secondary screen | #f4f6f8, tab #e9edf0, placeholder #8a949c | | Night tint | linear-gradient(180deg, rgba(38,56,125,.22), rgba(38,56,125,.12)) | Fonts (google/fonts, OFL): Inter variable (ofl/inter) for the whole UI and captions; Fredoka variable (ofl/fredoka) only for sticker labels. Copy each TTF plus its OFL text into assets/. Icons: Lucide (ISC) via rk.ensureicons.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "conversation",
+  "visualFamily": "card",
+  "signatureMoves": [
+    "Captions are sent messages.",
+    "Yellow highlighter on the active word.",
+    "A counterpart that replies in the pauses.",
+    "Floating video call with states.",
+    "Stickers for enumerations.",
+    "System chips as story beats.",
+    "A second app screen for the explanation.",
+    "Ambient state changes.",
+    "CTA is a new conversation."
+  ],
+  "candidateEffects": [
+    "kinetic-captions"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

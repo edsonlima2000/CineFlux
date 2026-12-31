@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "raio-x",
+  "taskId": "ST36",
+  "name": "Raio-X (the machine's view)",
+  "family": "fixed-style",
+  "bestFor": "explaining how an AI, an algorithm or a pipeline works step by step (what it sees, measures, recognises, decides); \"behind the scenes of the machine\" topics",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/raio-x.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#06050B",
+      "#3B2A6B",
+      "#B46CFF",
+      "#FF4FD8",
+      "#C9A8FF",
+      "#FF5FA2",
+      "#FF3B30",
+      "#34D27B",
+      "#E9E4FF"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Void / panels",
+        "colors": [
+          "#06050B",
+          "#3B2A6B"
+        ]
+      },
+      {
+        "role": "Scan lines (edges)",
+        "colors": [
+          "#B46CFF"
+        ]
+      },
+      {
+        "role": "Point cloud",
+        "colors": [
+          "#FF4FD8"
+        ]
+      },
+      {
+        "role": "Active word / accents",
+        "colors": [
+          "#C9A8FF",
+          "#FF5FA2"
+        ]
+      },
+      {
+        "role": "Live dot",
+        "colors": [
+          "#FF3B30",
+          "#34D27B"
+        ]
+      },
+      {
+        "role": "HUD text",
+        "colors": [
+          "#E9E4FF"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#06050B",
+      "accent": "#B46CFF",
+      "paper": "#E9E4FF",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (kit): Geist 800/900 for titles and captions; JetBrains Mono for HUD, counters, labels and the ruler; Anton only for the hook title behind the head. Icons: Lucide (scan-face, hand, layers, audio-waveform, film, sparkles, check)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Void / panels | #06050b, panels rgba(14,10,28,.82) with 1 px #3b2a6b border | | Scan lines (edges) | violet #b46cff | | Point cloud | magenta #ff4fd8 | | Active word / accents | lavender #c9a8ff, pink #ff5fa2 | | Live dot | red #ff3b30 → green #34d27b at the end | | HUD text | #e9e4ff | Fonts (kit): Geist 800/900 for titles and captions; JetBrains Mono for HUD, counters, labels and the ruler; Anton only for the hook title behind the head. Icons: Lucide (scan-face, hand, layers, audio-waveform, film, sparkles, check).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "monitor",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Hook title behind the head",
+    "Pipeline HUD",
+    "Depth scan",
+    "Exploded layers",
+    "Virtual stage orbit",
+    "Point cloud",
+    "Tracking overlay",
+    "Transcript panel",
+    "Generation and assembly",
+    "Kinetic conclusion"
+  ],
+  "candidateEffects": [
+    "orbit-animation",
+    "text-behind-subject"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E4",
+      "need": "modelo/mapa de profundidade"
+    },
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

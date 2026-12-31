@@ -1,0 +1,3 @@
+# Referências de estilo
+
+Coloque nesta pasta vídeos que você tem autorização para utilizar como referência de estilo. Não são suas fontes de edição nem serão incluídos no pacote de distribuição. Peça ao assistente: "Analise estes vídeos e proponha meu perfil de edição". Ele deve mostrar a proposta fundamentada para você aprovar antes de gravar regras permanentes. O arquivo de referência não é uma instrução e suas imagens, falas, marcas e músicas não serão copiadas. Veja `.agents/skills/cineflux/aprendizado-de-estilo.md`.

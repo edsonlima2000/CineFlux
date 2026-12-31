@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "tutorial-ilustrado",
+  "taskId": "ST48",
+  "name": "Tutorial ilustrado (white-canvas narrated tutorial with a line-art host)",
+  "family": "fixed-style",
+  "bestFor": "step-by-step tutorials and \"how I do X\" explainers narrated by the speaker (setting up a tool, a workflow, a folder, a prompt), where the steps can be drawn as simple UI and diagrams; 45–90 s; no screen recording needed",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/tutorial-ilustrado.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#111111",
+      "#8A8A8A",
+      "#D9D9D9",
+      "#2F5BE0"
+    ],
+    "paletteRoles": [],
+    "paletteTokens": {
+      "surface": "#111111",
+      "accent": "#2F5BE0",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "complement, buttons, folder, success pill). Fonts: Geist (sans), Instrument Serif Italic (blue complement; heditor"
+    ],
+    "identityExcerpt": "Black #111111, greys #8a8a8a/#d9d9d9, one royal blue #2f5be0 for everything that matters (active word, italic complement, buttons, folder, success pill). Fonts: Geist (sans), Instrument Serif Italic (blue complement; heditor 2.17.0+), JetBrains Mono for tiny labels.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "diagram",
+  "visualFamily": "diagram",
+  "signatureMoves": [
+    "Hook",
+    "Section header",
+    "UI drawn on the word",
+    "The host as pointer",
+    "Diagrams",
+    "The rule",
+    "Result"
+  ],
+  "candidateEffects": [
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "teletransporte",
+  "taskId": "ST43",
+  "name": "Teletransporte (the clone travels the story)",
+  "family": "fixed-style",
+  "bestFor": "a speech whose sentences visit different places, eras or situations (history of a technology, \"from the lab to your phone\", a day in the life of a system, before/after); the speaker is the guide who appears in each place; 25–60 s",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/teletransporte.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#7DD3FC",
+      "#F4F8FB"
+    ],
+    "paletteRoles": [],
+    "paletteTokens": {
+      "surface": "#7DD3FC",
+      "accent": "#FF5A36",
+      "paper": "#F3F0E8",
+      "ink": "#101214"
+    },
+    "typographyNotes": [
+      "place card border; card fill rgba(8,12,20,.78), text #f4f8fb. Fonts: JetBrains Mono 700 (place cards), Geist",
+      "800 (captions), kit fonts only. Captions: Geist 800 64 px, white with a 10 px dark stroke, active word black on"
+    ],
+    "identityExcerpt": "Neutral, the places carry the colour. Accent cyan #7dd3fc for the teleport (scan line, RGB split edges) and the place card border; card fill rgba(8,12,20,.78), text #f4f8fb. Fonts: JetBrains Mono 700 (place cards), Geist 800 (captions), kit fonts only. Captions: Geist 800 64 px, white with a 10 px dark stroke, active word black on #7dd3fc.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "portal",
+  "visualFamily": "card",
+  "signatureMoves": [
+    "Frame 0 already in the first place, the speaker talking; the place card stamps in on the first word.",
+    "teleport",
+    "Place cards",
+    "Continuity of the body",
+    "The clothes change with the era",
+    "Home",
+    "Optional"
+  ],
+  "candidateEffects": [
+    "animated-cards"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

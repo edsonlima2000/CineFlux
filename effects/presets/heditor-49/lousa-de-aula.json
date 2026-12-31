@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "lousa-de-aula",
+  "taskId": "ST26",
+  "name": "Lousa de aula (interactive chalkboard lesson)",
+  "family": "fixed-style",
+  "bestFor": "didactic family (the screen teaches what the speaker says, drawn live and synced to the words); conceptual explanations made of 3–6 pieces that connect (who calls whom, what feeds what, who pays whom), definitions, \"what is X vs Y\", architecture and flow talks; organic Reels with a homework question and Follow",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/lousa-de-aula.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#1D2F27",
+      "#23372E",
+      "#6B4A2C",
+      "#4A321D",
+      "#7A5634",
+      "#191A16",
+      "#10110F",
+      "#0B0B0A",
+      "#F1EEE3",
+      "#F4DC72",
+      "#9FD2EE",
+      "#F2A7BD",
+      "#13221B",
+      "#15241C"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Slate",
+        "colors": [
+          "#1D2F27",
+          "#23372E"
+        ]
+      },
+      {
+        "role": "Oak frame / tray",
+        "colors": [
+          "#6B4A2C",
+          "#4A321D",
+          "#7A5634"
+        ]
+      },
+      {
+        "role": "Wall / floor",
+        "colors": [
+          "#191A16",
+          "#10110F",
+          "#0B0B0A"
+        ]
+      },
+      {
+        "role": "White chalk (general text, \"us\")",
+        "colors": [
+          "#F1EEE3"
+        ]
+      },
+      {
+        "role": "Yellow chalk (emphasis, checks, SUMMARY, one category)",
+        "colors": [
+          "#F4DC72"
+        ]
+      },
+      {
+        "role": "Light-blue chalk (one category)",
+        "colors": [
+          "#9FD2EE"
+        ]
+      },
+      {
+        "role": "Pink chalk (one category)",
+        "colors": [
+          "#F2A7BD"
+        ]
+      },
+      {
+        "role": "Dark (text on the yellow fill)",
+        "colors": [
+          "#13221B",
+          "#15241C"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#191A16",
+      "accent": "#F4DC72",
+      "paper": "#F1EEE3",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Font: Kalam Regular and Bold (OFL, google/fonts; not in the kit: download the TTFs with OFL.txt into the cut and copy them to composition/assets/), a legible teacher's handwriting. No other typeface on screen; the logo is the one in brand.json. Icons are drawn by hand in SVG (terminal >, app window with three dots, chip with pins, server rack, card with a stripe, key, envelope), never Lucide or product logos."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Slate | #1d2f27 → #23372e, eraser marks up to +6 % light | | Oak frame / tray | #6b4a2c / #4a321d / #7a5634 | | Wall / floor | #191a16 / #10110f / #0b0b0a | | White chalk (general text, \"us\") | #f1eee3 | | Yellow chalk (emphasis, checks, SUMMARY, one category) | #f4dc72 | | Light-blue chalk (one category) | #9fd2ee | | Pink chalk (one category) | #f2a7bd | | Dark (text on the yellow fill) | #13221b / #15241c | One colour per category from start to end (for example blue = producer, yellow = queue, pink = consumer, white = the viewer and money). The colour never carries meaning alone: every piece also has a written label. Contrast on the slate: white 12:1, yellow 10:1, blue 8.7:1, pink 7.4:1. Font: Kalam Regular and Bold (OFL, google/fonts; not in the kit: download the TTFs with OFL.txt into the cut and copy them to composition/assets/), a legible teacher's handwriting. No other typeface on screen; the logo is the one in brand.json. Icons are drawn by hand in SVG (terminal >, app window with three dots, chip with pins, server rack, card with a stripe, key, envelope), never Lucide or product logos.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "diagram",
+  "visualFamily": "diagram",
+  "signatureMoves": [
+    "Frame 0 already teaching",
+    "The syllabus",
+    "The teacher steps back",
+    "Pieces drawn on their words",
+    "The ✓ moment",
+    "Arrows that speak",
+    "Emphasis",
+    "The eraser",
+    "SUMMARY board",
+    "The closing",
+    "Homework CTA"
+  ],
+  "candidateEffects": [
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

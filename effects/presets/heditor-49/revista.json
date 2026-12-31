@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "revista",
+  "taskId": "ST40",
+  "name": "Revista (editorial slides with the speaker inset)",
+  "family": "fixed-style",
+  "bestFor": "structured explanations, course or product modules, step lists and calendars; when the content is the star and the speaker is the guide",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/revista.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#17171B",
+      "#F3EFE6",
+      "#D9D4C7",
+      "#CDBCFF",
+      "#BFF5D8",
+      "#FFD2BD",
+      "#F6EDA6",
+      "#C6FF3D"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Page",
+        "colors": [
+          "#17171B"
+        ]
+      },
+      {
+        "role": "Keyword",
+        "colors": [
+          "#F3EFE6"
+        ]
+      },
+      {
+        "role": "Serif line",
+        "colors": [
+          "#D9D4C7"
+        ]
+      },
+      {
+        "role": "Chips",
+        "colors": [
+          "#CDBCFF",
+          "#BFF5D8",
+          "#FFD2BD"
+        ]
+      },
+      {
+        "role": "Date page",
+        "colors": [
+          "#F6EDA6"
+        ]
+      },
+      {
+        "role": "Sparkle / accent",
+        "colors": [
+          "#C6FF3D"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#17171B",
+      "accent": "#D9D4C7",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (kit): Bebas Neue or Anton for keywords; Playfair Display italic (or DM Serif Display) for the serif line; Geist 700/800 for chips and captions. Icons: Lucide (scissors, palette, type, sparkles, calendar, infinity, repeat, book-open)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Page | charcoal #17171b, page grain 4 % | | Keyword | off-white #f3efe6 | | Serif line | #d9d4c7 italic | | Chips | pastel lilac #cdbcff, mint #bff5d8, peach #ffd2bd, black text | | Date page | pale yellow #f6eda6, black figure | | Sparkle / accent | lime #c6ff3d | Fonts (kit): Bebas Neue or Anton for keywords; Playfair Display italic (or DM Serif Display) for the serif line; Geist 700/800 for chips and captions. Icons: Lucide (scissors, palette, type, sparkles, calendar, infinity, repeat, book-open).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Georgia"
+  },
+  "visualTreatment": "editorial",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Hook headline",
+    "Editorial spread",
+    "Icon chips per spoken item",
+    "Inset morph",
+    "Giant title over the full-frame speaker",
+    "Self-drawing curve",
+    "Pale-yellow date page",
+    "Breather",
+    "Learn / create / repeat",
+    "Documentary insert"
+  ],
+  "candidateEffects": [
+    "newspaper-headline",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

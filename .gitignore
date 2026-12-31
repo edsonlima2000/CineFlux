@@ -1,0 +1,37 @@
+# Ambiente de trabalho e dados privados
+/work/
+/.venv/
+/node_modules/
+/__pycache__/
+**/__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+/inbox/*
+!/inbox/README.md
+/outbox/*
+!/outbox/README.md
+/referencias/*
+!/referencias/README.md
+/dist/
+/analysis/
+/specs/
+/packaging/
+*.wav
+*.mp3
+*.ogg
+*.mp4
+!/assets/test-fixture/cineflux-speech-fixture-en-v1.mp4
+*.mov
+*.mkv
+*.ckpt
+*.pth
+*.pt
+# Binarios do kit: disponiveis na release ZIP, nao no Git.
+/assets/asr/faster-whisper-small/model.bin
+/assets/heditor-data/assets/models/depth_anything_v2_small.onnx
+/assets/heditor-data/assets/models/hand_landmarker.task
+/assets/heditor-data/assets/models/selfie_multiclass_256x256.tflite
+/assets/tts/pt_BR-cadu-medium/pt_BR-cadu-medium.onnx
+/runtime/node-v22.23.5-win-x64.zip

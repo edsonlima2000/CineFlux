@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "cassino-de-precisao",
+  "taskId": "ST10",
+  "name": "Cassino de precisão (noir casino → precision bench)",
+  "family": "fixed-style",
+  "bestFor": "authority family (serious tone, the speaker as the expert); talks that contrast luck/variation with method/pattern (\"AI is a casino\", \"same input, different result\", \"use a reference and it stops being a gamble\"); organic Reels with a comment question and Follow",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/cassino-de-precisao.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#060807",
+      "#050605",
+      "#16120D",
+      "#145440",
+      "#0C3528",
+      "#061A13",
+      "#B8964F",
+      "#D4B26A",
+      "#D9B56A",
+      "#E2C487",
+      "#EFE6D2",
+      "#F1EAD9",
+      "#7A1717",
+      "#3A2216",
+      "#1D2124",
+      "#0E1011",
+      "#5B6266",
+      "#FFD970"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Dark room",
+        "colors": [
+          "#060807",
+          "#050605",
+          "#16120D"
+        ]
+      },
+      {
+        "role": "Felt",
+        "colors": [
+          "#145440",
+          "#0C3528",
+          "#061A13"
+        ]
+      },
+      {
+        "role": "Aged brass (single accent)",
+        "colors": [
+          "#B8964F",
+          "#D4B26A",
+          "#D9B56A",
+          "#E2C487"
+        ]
+      },
+      {
+        "role": "Ivory",
+        "colors": [
+          "#EFE6D2",
+          "#F1EAD9"
+        ]
+      },
+      {
+        "role": "Roulette red (slots and card backs only)",
+        "colors": [
+          "#7A1717"
+        ]
+      },
+      {
+        "role": "Leather",
+        "colors": [
+          "#3A2216"
+        ]
+      },
+      {
+        "role": "Bench graphite / steel",
+        "colors": [
+          "#1D2124",
+          "#0E1011",
+          "#5B6266"
+        ]
+      },
+      {
+        "role": "Active word",
+        "colors": [
+          "#FFD970"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#060807",
+      "accent": "#B8964F",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL): Playfair Display 900 and Italic (hook, turn line, CTA question, plate header: high-contrast noir serif, in the kit), Bebas Neue (captions, plates, labels, in the kit), JetBrains Mono (the specification and folder trees), Geist 700 for the handle (Bebas made it upper-case and low-contrast). Icons: Lucide (equal-not, link, folder, git-branch, ruler, search, check, pointer)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Dark room | #060807 / #050605, wall #16120d | | Felt | #145440 → #0c3528 → #061a13 | | Aged brass (single accent) | #b8964f / #d4b26a / #d9b56a / #e2c487 | | Ivory | #efe6d2 / #f1ead9 | | Roulette red (slots and card backs only) | #7a1717 | | Leather | #3a2216 | | Bench graphite / steel | #1d2124 → #0e1011 / #5b6266 | | Lamp cone | rgba(255,214,150,.2) | | Active word | black on light gold #ffd970 | Fonts (OFL): Playfair Display 900 and Italic (hook, turn line, CTA question, plate header: high-contrast noir serif, in the kit), Bebas Neue (captions, plates, labels, in the kit), JetBrains Mono (the specification and folder trees), Geist 700 for the handle (Bebas made it upper-case and low-contrast). Icons: Lucide (equal-not, link, folder, git-branch, ruler, search, check, pointer).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "instrument",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Frame 0",
+    "Lamp lights the croupier",
+    "Ball against the rotor",
+    "Statistics",
+    "Croupier's rake",
+    "Turn",
+    "Precision assembly",
+    "Typed specification",
+    "Engraved rule"
+  ],
+  "candidateEffects": [
+    "orbit-animation"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

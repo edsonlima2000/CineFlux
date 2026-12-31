@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "preferred_metadata_catalog": "Openverse",
+    "catalog_url": "https://api.openverse.org/v1/audio/",
+    "license_reference": "https://docs.openverse.org/terms_of_service.html",
+    "unknown_off_youtube": "youtube_only_if_confirmed",
+    "other_platforms": "explicit_right_required",
+    "import": "verified_cc0_public_domain_original_or_user_supplied_authorized_library_or_permitted_original_composition",
+    "register": "only_after_actual_use",
+    "deduplicate_by": "sha256",
+    "distribute_catalog_or_music_in_kit": false,
+    "music_query_filters": "license=cc0,pdm; category=music when populated; if empty, search keywords and verify original category",
+    "origin_check": "Verify creator, source, provider, foreign_landing_url, license_url and explicit original work/recording; never equate API filter with verified rights",
+    "fallback_metadata_catalog": "YouTube Audio Library, user-provided authorized MP3 only"
+  },
+  "required_track_fields": [
+    "sha256",
+    "title",
+    "artist",
+    "source_url",
+    "license",
+    "license_evidence",
+    "verified_date",
+    "mood",
+    "genre",
+    "duration_seconds",
+    "bpm_or_null",
+    "local_path",
+    "attribution",
+    "destinations_confirmed",
+    "restrictions",
+    "usage_jobs"
+  ],
+  "tracks": []
+}

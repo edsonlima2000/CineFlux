@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "impacto",
+  "taskId": "ST22",
+  "name": "Impacto",
+  "family": "fixed-style",
+  "bestFor": "opinionated explainers and arguments where one or two key words carry the whole point (a speaker who wants a \"punch\" without losing a calm, readable layout)",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/impacto.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#03090E",
+      "#0E283A",
+      "#163E56",
+      "#061724",
+      "#2A576F",
+      "#F3F9FC",
+      "#B9CBD6",
+      "#EDC580",
+      "#302515",
+      "#7DD3FC",
+      "#F2F5EF",
+      "#102836"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Background (near-black navy)",
+        "colors": [
+          "#03090E"
+        ]
+      },
+      {
+        "role": "Surface / cards",
+        "colors": [
+          "#0E283A"
+        ]
+      },
+      {
+        "role": "Surface highlight (iris centre)",
+        "colors": [
+          "#163E56"
+        ]
+      },
+      {
+        "role": "Window bar",
+        "colors": [
+          "#061724"
+        ]
+      },
+      {
+        "role": "Hairline border",
+        "colors": [
+          "#2A576F"
+        ]
+      },
+      {
+        "role": "Primary text",
+        "colors": [
+          "#F3F9FC"
+        ]
+      },
+      {
+        "role": "Secondary text",
+        "colors": [
+          "#B9CBD6"
+        ]
+      },
+      {
+        "role": "Gold: result, delivery, emphasis",
+        "colors": [
+          "#EDC580"
+        ]
+      },
+      {
+        "role": "Ink on gold buttons",
+        "colors": [
+          "#302515"
+        ]
+      },
+      {
+        "role": "Cyan: tools, actions, links",
+        "colors": [
+          "#7DD3FC"
+        ]
+      },
+      {
+        "role": "Paper document / ink",
+        "colors": [
+          "#F2F5EF",
+          "#102836"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#03090E",
+      "accent": "#163E56",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Font: Geist (google/fonts, OFL). Use only weights 300 and 700. 300 for set-up lines and labels, 700 for captions and key words. Set letter-spacing tight on large type: −2 px at 66 px, −4/−5 px at 100+ px."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Background (near-black navy) | #03090e | | Surface / cards | #0e283a | | Surface highlight (iris centre) | #163e56 | | Window bar | #061724 | | Hairline border | #2a576f | | Primary text | #f3f9fc | | Secondary text | #b9cbd6 | | Gold: result, delivery, emphasis | #edc580 | | Ink on gold buttons | #302515 | | Cyan: tools, actions, links | #7dd3fc | | Paper document / ink | #f2f5ef / #102836 | - Font: Geist (google/fonts, OFL). Use only weights 300 and 700. 300 for set-up lines and labels, 700 for captions and key words. Set letter-spacing tight on large type: −2 px at 66 px, −4/−5 px at 100+ px. - Scale: board headings 61–80 px (300), key titles 101–139 px (700), card rows 32–43 px, captions 64–78 px. - Icons: Lucide (ISC), stroke 1.45, 50–100 px, coloured cyan (tools) or gold (results). - Never more than two accent colours. Do not use gold and cyan on the same word.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "impact",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Board / seam / camera split.",
+    "Lens ladder on peak words.",
+    "Micro-jolt at the peak.",
+    "Ring + streak resolve.",
+    "Focal question card.",
+    "Semantic two-accent colour.",
+    "Riser → slam sound grammar.",
+    "Purposeful in-board transitions."
+  ],
+  "candidateEffects": [
+    "animated-cards"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

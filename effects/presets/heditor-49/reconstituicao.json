@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "reconstituicao",
+  "taskId": "ST38",
+  "name": "Reconstituição (illustrative reconstruction of a real event with live data)",
+  "family": "fixed-style",
+  "bestFor": "explaining a news event or an incident that happened (a crash, an outage, a launch, a leak, a market move) with public data: timeline, numbers, places, quotes; 45–90 s narrated, no presenter on screen",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/reconstituicao.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#FFD84D",
+      "#FF4D4F",
+      "#FF8A3D"
+    ],
+    "paletteRoles": [],
+    "paletteTokens": {
+      "surface": "#FF4D4F",
+      "accent": "#FF8A3D",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "values, targets, OVERSPEED), orange #ff8a3d (AI pill, CTA button), white text. Fonts (kit): Anton or Bebas Neue for"
+    ],
+    "identityExcerpt": "Storm greys and navy for the world; yellow #ffd84d (active word, route, title line 2), red #ff4d4f (critical values, targets, OVERSPEED), orange #ff8a3d (AI pill, CTA button), white text. Fonts (kit): Anton or Bebas Neue for the title, Geist 800 caps for captions (active word yellow), JetBrains Mono for labels, values and the reconstruction label.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Georgia"
+  },
+  "visualTreatment": "documentary",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Hook in 3 s",
+    "Data cards",
+    "The map",
+    "Quote cards",
+    "Instrument/gauge screens",
+    "Numbered causes",
+    "Production reveal"
+  ],
+  "candidateEffects": [
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

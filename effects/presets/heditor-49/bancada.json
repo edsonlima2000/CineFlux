@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bancada",
+  "taskId": "ST06",
+  "name": "Bancada (proof on the workbench)",
+  "family": "fixed-style",
+  "bestFor": "demonstrations with proof: \"look what this tool produced\", results shown on a real screen, tutorials where the screen matters more than the face; the user supplies screen footage or a screen recording",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/bancada.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#FFFFFF",
+      "#0B0B0F",
+      "#FF5A36"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Label sticker",
+        "colors": [
+          "#FFFFFF",
+          "#0B0B0F"
+        ]
+      },
+      {
+        "role": "Accent (circle, arrows, micro-card dot)",
+        "colors": [
+          "#FF5A36"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#0B0B0F",
+      "accent": "#FF5A36",
+      "paper": "#FFFFFF",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (kit): Geist 900 for the label and captions; Inter 600 for the micro-card. Icons: Lucide (mouse-pointer-2, circle, arrow-down-right, play, link)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Label sticker | #ffffff card, #0b0b0f text, radius 24, shadow 0 10px 30px rgba(0,0,0,.35) | | Captions | white, 6 px black stroke | | Accent (circle, arrows, micro-card dot) | the brand accent, default #ff5a36 | | Grade | keep the room; screens slightly cooler, a touch of contrast | Fonts (kit): Geist 900 for the label and captions; Inter 600 for the micro-card. Icons: Lucide (mouse-pointer-2, circle, arrow-down-right, play, link).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "proof",
+  "visualFamily": "card",
+  "signatureMoves": [
+    "Label sticker hook",
+    "Two-line caps headline",
+    "Punch-in on the reveal phrase",
+    "Whip pan to the bench",
+    "Pointing finger",
+    "Screen-in-screen punch-ins",
+    "Result inserts",
+    "Return to the speaker",
+    "Promo micro-card"
+  ],
+  "candidateEffects": [
+    "digital-punch-in",
+    "title-zoom",
+    "animated-cards",
+    "newspaper-headline",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

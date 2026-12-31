@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "laudo-de-sinistro",
+  "taskId": "ST25",
+  "name": "Laudo de sinistro (insurance claim forensic report)",
+  "family": "fixed-style",
+  "bestFor": "authority family (serious tone, the speaker as the expert); risk and prevention talks (backups, data loss, security, \"if it goes down you lose everything\") where the expert examines the case and concludes the report; organic Reels with a comment question and Follow",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/laudo-de-sinistro.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#111315",
+      "#191C1F",
+      "#24282C",
+      "#EBE6DB",
+      "#DDD6C8",
+      "#CFC7B7",
+      "#1A1D20",
+      "#4F545A",
+      "#8B9095",
+      "#F5C400",
+      "#FFD84D",
+      "#15181B"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Desk (graphite)",
+        "colors": [
+          "#111315",
+          "#191C1F",
+          "#24282C"
+        ]
+      },
+      {
+        "role": "Sheet (off-white) / shadow / ruling",
+        "colors": [
+          "#EBE6DB",
+          "#DDD6C8",
+          "#CFC7B7"
+        ]
+      },
+      {
+        "role": "Ink / secondary / faded",
+        "colors": [
+          "#1A1D20",
+          "#4F545A",
+          "#8B9095"
+        ]
+      },
+      {
+        "role": "Single accent: evidence-marker yellow",
+        "colors": [
+          "#F5C400",
+          "#FFD84D"
+        ]
+      },
+      {
+        "role": "Impact strip",
+        "colors": [
+          "#15181B"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#111418",
+      "accent": "#F5C400",
+      "paper": "#EBE6DB",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "No red, green or blue. State is never colour alone: always text + shape (X, strike, ✓). Fonts: Archivo variable (OFL, google/fonts, not in the kit: ship the OFL.txt): width 62 / weight 900 for titles and captions, width 88 / weight 600 letter-spaced small caps for form labels; IBM Plex Mono Bold (kit) only for commands and file names. Icons: Lucide (database, file-archive, lock, check, link, message-circle, x)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Desk (graphite) | #111315 / #191c1f / #24282c | | Sheet (off-white) / shadow / ruling | #ebe6db / #ddd6c8 / #cfc7b7 | | Ink / secondary / faded | #1a1d20 / #4f545a / #8b9095 | | Single accent: evidence-marker yellow | #f5c400; active word and highlighter #ffd84d | | Impact strip | graphite #15181b at 92 % with a yellow filament | No red, green or blue. State is never colour alone: always text + shape (X, strike, ✓). Fonts: Archivo variable (OFL, google/fonts, not in the kit: ship the OFL.txt): width 62 / weight 900 for titles and captions, width 88 / weight 600 letter-spaced small caps for form labels; IBM Plex Mono Bold (kit) only for commands and file names. Icons: Lucide (database, file-archive, lock, check, link, message-circle, x).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Cambria"
+  },
+  "visualTreatment": "casefile",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Frame 0 assembled",
+    "The incident",
+    "Cause",
+    "Thesis strip",
+    "Coverage clause",
+    "Route",
+    "Insured asset",
+    "Rule",
+    "Retest"
+  ],
+  "candidateEffects": [
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

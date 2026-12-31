@@ -1,0 +1,20 @@
+{
+  "name": "Three.js browser runtime copied from the existing Heditor proof",
+  "version": "0.181.2",
+  "license": "MIT",
+  "source": "work/heditor-capacidades/physics-multibody-20261202-first/composition/assets",
+  "files": {
+    "three.module.min.js": {
+      "bytes": 355035,
+      "sha256": "979c1ae4b0579c9901eacf797602c0b46df129d87102c6443d14be4a1f790b70"
+    },
+    "three.core.min.js": {
+      "bytes": 380264,
+      "sha256": "295a28f4a9786dd24a2a357a4ce90921eb041127e53a508335b9a0556c1e0875"
+    },
+    "three-LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    }
+  }
+}

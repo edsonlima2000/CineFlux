@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "duelo",
+  "taskId": "ST17",
+  "name": "Duelo (A/B comparison page)",
+  "family": "fixed-style",
+  "bestFor": "comparing two tools, two prices, two approaches or a before/after on the same take; \"which one is better?\" videos where the viewer decides",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/duelo.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#F4F4F6",
+      "#E9E9EE",
+      "#0B0B0F",
+      "#0D0D12",
+      "#FF6B4A",
+      "#2FE39A",
+      "#C6FF3D"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Page",
+        "colors": [
+          "#F4F4F6",
+          "#E9E9EE"
+        ]
+      },
+      {
+        "role": "Header text",
+        "colors": [
+          "#0B0B0F"
+        ]
+      },
+      {
+        "role": "Panels",
+        "colors": [
+          "#0D0D12"
+        ]
+      },
+      {
+        "role": "Contender A",
+        "colors": [
+          "#FF6B4A"
+        ]
+      },
+      {
+        "role": "Contender B",
+        "colors": [
+          "#2FE39A",
+          "#C6FF3D"
+        ]
+      },
+      {
+        "role": "VS badge",
+        "colors": [
+          "#0B0B0F"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#0D0D12",
+      "accent": "#2FE39A",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (kit): Geist 900 for the header and labels; Inter 700 for the panel subtitles; Bebas Neue for the giant titles inside panel B; JetBrains Mono for counters. Icons: Lucide (scissors, zoom-in, layers, sparkles, timer, coins, check, x)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Page | #f4f4f6 → #e9e9ee | | Header text | #0b0b0f | | Panels | #0d0d12 (letterbox fill), radius 24, shadow 0 18px 40px rgba(0,0,0,.18) | | Contender A | coral #ff6b4a | | Contender B | mint/lime #2fe39a / #c6ff3d | | VS badge | white on #0b0b0f, 2 px white ring | Fonts (kit): Geist 900 for the header and labels; Inter 700 for the panel subtitles; Bebas Neue for the giant titles inside panel B; JetBrains Mono for counters. Icons: Lucide (scissors, zoom-in, layers, sparkles, timer, coins, check, x).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "versus",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Static header",
+    "Label rows",
+    "Synchronised twin panels",
+    "Branch diagram",
+    "Contrasting answers to one instruction",
+    "Inset and strip morphs",
+    "Floating logo cards with a round VS badge",
+    "Hand-anchored objects",
+    "\"Who won?\" checklist",
+    "Vote card"
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout",
+    "svg-motion"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "mesa-de-risco",
+  "taskId": "ST29",
+  "name": "Mesa de risco (trading desk on a crash day)",
+  "family": "fixed-style",
+  "bestFor": "authority family (serious tone, the speaker as the expert); talks where a limited resource (credit, quota, budget, deadline, battery) is burned by a bad choice and saved by a strategy, told as risk management; organic Reels with a comment question and Follow",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/mesa-de-risco.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#050608",
+      "#0A0C0F",
+      "#232A33",
+      "#8D97A3",
+      "#E8ECF1",
+      "#D9DEE5",
+      "#FF3B4F",
+      "#C4122F",
+      "#2FD27A",
+      "#0A7A43"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Background / panels / borders",
+        "colors": [
+          "#050608",
+          "#0A0C0F",
+          "#232A33"
+        ]
+      },
+      {
+        "role": "Labels / text",
+        "colors": [
+          "#8D97A3",
+          "#E8ECF1",
+          "#D9DEE5"
+        ]
+      },
+      {
+        "role": "Crash",
+        "colors": [
+          "#FF3B4F",
+          "#C4122F"
+        ]
+      },
+      {
+        "role": "Recovery",
+        "colors": [
+          "#2FD27A",
+          "#0A7A43"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#050608",
+      "accent": "#0A7A43",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "No amber, no coloured gradients, no boxed HUD look. Fonts (OFL): IBM Plex Sans Condensed 700/600/500 (titles, data; google/fonts, not in the kit: ship its OFL.txt) and IBM Plex Mono (status, tabs; in the kit). Tabs in lower case. Icons: Lucide (triangle-alert, check, rewind, message-circle, pointer)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Background / panels / borders | #050608 / #0a0c0f / #232a33 | | Labels / text | #8d97a3 / #e8ecf1 (caption words #d9dee5) | | Crash | #ff3b4f / #c4122f | | Recovery | #2fd27a / #0a7a43 | No amber, no coloured gradients, no boxed HUD look. Fonts (OFL): IBM Plex Sans Condensed 700/600/500 (titles, data; google/fonts, not in the kit: ship its OFL.txt) and IBM Plex Mono (status, tabs; in the kit). Tabs in lower case. Icons: Lucide (triangle-alert, check, rewind, message-circle, pointer).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Cambria"
+  },
+  "visualTreatment": "casefile",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Cold-open crash",
+    "REPLAY",
+    "Order ticket",
+    "The same crash in context",
+    "Plan list",
+    "False safety",
+    "Circuit breaker",
+    "The rule becomes the title",
+    "Recommendation panel"
+  ],
+  "candidateEffects": [
+    "animated-cards"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

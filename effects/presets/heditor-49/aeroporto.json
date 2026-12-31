@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "aeroporto",
+  "taskId": "ST02",
+  "name": "Aeroporto (control tower)",
+  "family": "fixed-style",
+  "bestFor": "processes with a gate, approval or go/no-go decision (deploys, reviews, launches, checklists, risk calls)",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/aeroporto.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#010302",
+      "#020604",
+      "#07170E",
+      "#030A06",
+      "#06120C",
+      "#0B120E",
+      "#1E2B23",
+      "#24372B",
+      "#39FF6A",
+      "#9DFFB8",
+      "#CFE9D8",
+      "#FFB000",
+      "#FF2D2D",
+      "#FF5A5A",
+      "#C8102E",
+      "#0D7A3B",
+      "#4DFF88",
+      "#EFE6C8",
+      "#111",
+      "#B3001B",
+      "#1D1F1E",
+      "#000",
+      "#151716",
+      "#F4F1E6",
+      "#2A2F2C",
+      "#161A18",
+      "#3A413D"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Night background",
+        "colors": [
+          "#010302",
+          "#020604",
+          "#07170E",
+          "#030A06"
+        ]
+      },
+      {
+        "role": "Tower green panels",
+        "colors": [
+          "#06120C",
+          "#0B120E",
+          "#1E2B23",
+          "#24372B"
+        ]
+      },
+      {
+        "role": "Phosphor green (radar, live)",
+        "colors": [
+          "#39FF6A",
+          "#9DFFB8",
+          "#CFE9D8"
+        ]
+      },
+      {
+        "role": "Radio amber (headings, active word, tabs)",
+        "colors": [
+          "#FFB000"
+        ]
+      },
+      {
+        "role": "Stop-bar red / warning text",
+        "colors": [
+          "#FF2D2D",
+          "#FF5A5A"
+        ]
+      },
+      {
+        "role": "Mandatory sign red",
+        "colors": [
+          "#C8102E"
+        ]
+      },
+      {
+        "role": "Clearance green",
+        "colors": [
+          "#0D7A3B",
+          "#4DFF88"
+        ]
+      },
+      {
+        "role": "Flight-strip paper",
+        "colors": [
+          "#EFE6C8",
+          "#111",
+          "#B3001B"
+        ]
+      },
+      {
+        "role": "Split-flap tile",
+        "colors": [
+          "#1D1F1E",
+          "#000",
+          "#151716",
+          "#F4F1E6"
+        ]
+      },
+      {
+        "role": "CRT bezel",
+        "colors": [
+          "#2A2F2C",
+          "#161A18",
+          "#3A413D"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#010302",
+      "accent": "#06120C",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, SIL OFL 1.1; ship the OFL.txt next to the files):"
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Night background | #010302, #020604, radial #07170e → #030a06 | | Tower green panels | #06120c, #0b120e, borders #1e2b23 / #24372b | | Phosphor green (radar, live) | #39ff6a; soft text #9dffb8; pale text #cfe9d8 | | Radio amber (headings, active word, tabs) | #ffb000 | | Stop-bar red / warning text | #ff2d2d / #ff5a5a | | Mandatory sign red | #c8102e (white text, 4 px white border) | | Clearance green | #0d7a3b sign, #4dff88 text | | Flight-strip paper | #efe6c8 with dark ink #111, stamp red #b3001b | | Split-flap tile | gradient #1d1f1e / #000 hinge line / #151716, glyph #f4f1e6 | | CRT bezel | #2a2f2c → #161a18, edge #3a413d | Fonts (google/fonts, SIL OFL 1.1; ship the OFL.txt next to the files): - IBM Plex Mono Bold (ofl/ibmplexmono/IBMPlexMono-Bold.ttf) — radio captions and the CTA question. - B612 Mono Regular/Bold (ofl/b612mono/) — boards, radar labels, signs, strips, chin plate. B612 was designed for cockpit displays, which is why it reads \"aviation\" without any logo. - Lucide (ISC), sparingly: plane-takeoff, radio-tower, send, shield-check, triangle-alert, message-circle, check. Do not mix in a display sans (Anton etc.) — the style is all-monospace.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "monitor",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "CRT console monitor as the camera frame",
+    "Who acts sets the tint",
+    "Split-flap departure board",
+    "Radar world",
+    "Runway from above",
+    "Radio-transmission captions",
+    "Channel-change transitions",
+    "CRT power-off into the CTA"
+  ],
+  "candidateEffects": [
+    "kinetic-captions"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

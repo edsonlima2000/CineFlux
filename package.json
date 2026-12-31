@@ -1,0 +1,17 @@
+{
+  "name": "cineflux",
+  "version": "0.1.0-alpha.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Fluxo local experimental de composição e edição de vídeo do CineFlux",
+  "engines": {
+    "node": ">=22.19.0 <23"
+  },
+  "dependencies": {
+    "gsap": "3.14.2",
+    "hyperframes": "0.9.13"
+  },
+  "overrides": {
+    "undici": "7.30.1"
+  }
+}

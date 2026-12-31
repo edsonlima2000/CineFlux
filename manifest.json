@@ -1,0 +1,1139 @@
+{
+  "packageType": "essential-candidate-validation",
+  "createdAt": "2026-12-31T12:46:45.338095+00:00",
+  "releaseReady": false,
+  "openReleaseGates": [
+    "Validate setup and workflows on extracted package",
+    "Validate on a separate clean Windows",
+    "Review rights obligations and complete demonstration"
+  ],
+  "privacy": {
+    "originalSourceIncluded": false,
+    "sourceDerivedEvidenceIncluded": false,
+    "privateEvidenceOutsidePackage": true
+  },
+  "files": [
+    {
+      "path": ".agents/skills/cineflux-recursos/SKILL.md",
+      "sizeBytes": 8369,
+      "sha256": "ff277c25817a1b1357ccd43b6754583692c266060eb9cca31eab51da3ceef889",
+      "origin": "essential-allowlist: .agents/skills/cineflux-recursos/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/cineflux-recursos/references/catalogo-musical-modelo.json",
+      "sizeBytes": 1353,
+      "sha256": "995c5b149b2db987c34770e937163db3faab99bf6e5be43fbe3cc6246c93104e",
+      "origin": "essential-allowlist: .agents/skills/cineflux-recursos/references/catalogo-musical-modelo.json"
+    },
+    {
+      "path": ".agents/skills/cineflux-roteiro/SKILL.md",
+      "sizeBytes": 1839,
+      "sha256": "a62805a79b82bf83d87a0dea4e354620297ebac420507150df1dc2c1baec0533",
+      "origin": "essential-allowlist: .agents/skills/cineflux-roteiro/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/cineflux-roteiro/agents/openai.yaml",
+      "sizeBytes": 229,
+      "sha256": "6591b77305e85f46885bdd74715ed952ab838ffc9bb82162f371179265677dd5",
+      "origin": "essential-allowlist: .agents/skills/cineflux-roteiro/agents/openai.yaml"
+    },
+    {
+      "path": ".agents/skills/cineflux-roteiro/tom-de-voz-natural.md",
+      "sizeBytes": 1866,
+      "sha256": "19c8748d1a125a8d5eb4f56c5037ca685d63e7ae6567d47f1a10d58e236d150a",
+      "origin": "essential-allowlist: .agents/skills/cineflux-roteiro/tom-de-voz-natural.md"
+    },
+    {
+      "path": ".agents/skills/cineflux-validacao/SKILL.md",
+      "sizeBytes": 4468,
+      "sha256": "38ca5f78e7959b58af03c3245a8b48f25299562f4e653b86030f29e3f558af9e",
+      "origin": "essential-allowlist: .agents/skills/cineflux-validacao/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/cineflux/SKILL.md",
+      "sizeBytes": 6407,
+      "sha256": "971684cf4ae2eaa0f2c02ac0b24ff500dff58bd1e93a025618c0a9eedb9dd574",
+      "origin": "essential-allowlist: .agents/skills/cineflux/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/cineflux/agents/openai.yaml",
+      "sizeBytes": 216,
+      "sha256": "54d2802dd7144eb4663d4df697e4fd27b064f9b35e21b4c251dc181d39691145",
+      "origin": "essential-allowlist: .agents/skills/cineflux/agents/openai.yaml"
+    },
+    {
+      "path": ".agents/skills/cineflux/aprendizado-de-estilo.md",
+      "sizeBytes": 2478,
+      "sha256": "fa2d0590fa756f2fd47145e0cb6ccb507499884a8377627af2a00b4aabec654f",
+      "origin": "essential-allowlist: .agents/skills/cineflux/aprendizado-de-estilo.md"
+    },
+    {
+      "path": ".agents/skills/cineflux/meu-estilo.md",
+      "sizeBytes": 1398,
+      "sha256": "7e803bccfefaf5ec5a4180ed363b543f8de7776fef323673c1e07674ec3ad821",
+      "origin": "essential-allowlist: packaging/templates/meu-estilo.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "sizeBytes": 6007,
+      "sha256": "b9a70b48cc1723a575cd8df8df2978b8c949b7702aae8f3a70614ba2a9d5d6f9",
+      "origin": "essential-allowlist: packaging/essential/AGENTS.md"
+    },
+    {
+      "path": "INSTRUCOES.md",
+      "sizeBytes": 241,
+      "sha256": "0f256826220f3f87f0ee53106f80da1bec3063049c3a9ca0e3f03646ed106e30",
+      "origin": "essential-allowlist: packaging/essential/INSTRUCOES.md"
+    },
+    {
+      "path": "LICENSE",
+      "sizeBytes": 1590,
+      "sha256": "bbfe7925a73159fc25d9696599e92d0c6a30bc8dc07a58ab1c6159ba4a48a9d3",
+      "origin": "essential-allowlist: LICENSE"
+    },
+    {
+      "path": "README.md",
+      "sizeBytes": 8578,
+      "sha256": "6a307f68fa6493c2766a0836a0ce5ba453befd02c4a50f11c47a08acb972565b",
+      "origin": "essential-allowlist: README.md"
+    },
+    {
+      "path": "assets/asr/faster-whisper-small/MODEL.md",
+      "sizeBytes": 918,
+      "sha256": "db430467f5e7824f9aa75ce771947b60e32877b78f08107e2d9cfe035383f056",
+      "origin": "essential-allowlist: assets/asr/faster-whisper-small/MODEL.md"
+    },
+    {
+      "path": "assets/asr/faster-whisper-small/config.json",
+      "sizeBytes": 2370,
+      "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "origin": "essential-allowlist: assets/asr/faster-whisper-small/config.json"
+    },
+    {
+      "path": "assets/asr/faster-whisper-small/model.bin",
+      "sizeBytes": 483546902,
+      "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "origin": "essential-allowlist: assets/asr/faster-whisper-small/model.bin"
+    },
+    {
+      "path": "assets/asr/faster-whisper-small/tokenizer.json",
+      "sizeBytes": 2203239,
+      "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "origin": "essential-allowlist: assets/asr/faster-whisper-small/tokenizer.json"
+    },
+    {
+      "path": "assets/asr/faster-whisper-small/vocabulary.txt",
+      "sizeBytes": 459861,
+      "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "origin": "essential-allowlist: assets/asr/faster-whisper-small/vocabulary.txt"
+    },
+    {
+      "path": "assets/heditor-data/MODELS.md",
+      "sizeBytes": 1471,
+      "sha256": "4c45f8ad7e04b2448be9d34c217b1517692d474508e77941c35cd885743006d0",
+      "origin": "essential-allowlist: assets/heditor-data/MODELS.md"
+    },
+    {
+      "path": "assets/heditor-data/assets/models/depth_anything_v2_small.onnx",
+      "sizeBytes": 99060839,
+      "sha256": "afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c",
+      "origin": "essential-allowlist: assets/heditor-data/assets/models/depth_anything_v2_small.onnx"
+    },
+    {
+      "path": "assets/heditor-data/assets/models/hand_landmarker.task",
+      "sizeBytes": 7819105,
+      "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "origin": "essential-allowlist: assets/heditor-data/assets/models/hand_landmarker.task"
+    },
+    {
+      "path": "assets/heditor-data/assets/models/selfie_multiclass_256x256.tflite",
+      "sizeBytes": 16371837,
+      "sha256": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0",
+      "origin": "essential-allowlist: assets/heditor-data/assets/models/selfie_multiclass_256x256.tflite"
+    },
+    {
+      "path": "assets/test-fixture/README.md",
+      "sizeBytes": 1477,
+      "sha256": "d0832775daf625ec51dc85871ebcd54779781b458332e00a2e0ab12f7ec8b0b7",
+      "origin": "essential-allowlist: assets/test-fixture/README.md"
+    },
+    {
+      "path": "assets/test-fixture/cineflux-speech-fixture-en-v1.mp4",
+      "sizeBytes": 473290,
+      "sha256": "c10e131d14efdb2b87ee731e3fa407318b6c1be19375d55fd158477b58c9525a",
+      "origin": "essential-allowlist: assets/test-fixture/cineflux-speech-fixture-en-v1.mp4"
+    },
+    {
+      "path": "assets/tts/pt_BR-cadu-medium/MODEL_CARD",
+      "sizeBytes": 420,
+      "sha256": "ccd97b4369f50e6fba3a4fb730643ef2675f87b43c5d22298404c58f8204a375",
+      "origin": "essential-allowlist: assets/tts/pt_BR-cadu-medium/MODEL_CARD"
+    },
+    {
+      "path": "assets/tts/pt_BR-cadu-medium/PROVENIENCIA.md",
+      "sizeBytes": 1239,
+      "sha256": "1a1b6dd9e6821a773a06417e5440628545b493b892967bb5f848d98678d75284",
+      "origin": "essential-allowlist: assets/tts/pt_BR-cadu-medium/PROVENIENCIA.md"
+    },
+    {
+      "path": "assets/tts/pt_BR-cadu-medium/pt_BR-cadu-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "d5a662e3f606d5a49dd29ba9ce90c304ae45dd9543f8b0c773bcb0de282499de",
+      "origin": "essential-allowlist: assets/tts/pt_BR-cadu-medium/pt_BR-cadu-medium.onnx"
+    },
+    {
+      "path": "assets/tts/pt_BR-cadu-medium/pt_BR-cadu-medium.onnx.json",
+      "sizeBytes": 5465,
+      "sha256": "9fa837b7c1237ea5978bcd7be38c130798e8faa064f754873bb4ce5fc498bd88",
+      "origin": "essential-allowlist: assets/tts/pt_BR-cadu-medium/pt_BR-cadu-medium.onnx.json"
+    },
+    {
+      "path": "components.lock.json",
+      "sizeBytes": 2793,
+      "sha256": "b46ac5156c6947d4b82e7a846c9056820dbc75dc2ea2ac7bbc6ddbda694befe1",
+      "origin": "essential-allowlist: components.lock.json"
+    },
+    {
+      "path": "docs/dependency-license-inventory.md",
+      "sizeBytes": 88329,
+      "sha256": "85d5a9b573a287414d3042ab9849b5c58fdb7b4209d1c2f1742952068ceb413b",
+      "origin": "essential-allowlist: docs/dependency-license-inventory.md"
+    },
+    {
+      "path": "docs/fluxo-integrado-distribuicao.md",
+      "sizeBytes": 615,
+      "sha256": "8edb2f7224aee10d98e95ac30ee7532bb4027c497232ca9cfda5c41ebbf72e77",
+      "origin": "essential-allowlist: packaging/essential/fluxo-integrado-distribuicao.md"
+    },
+    {
+      "path": "docs/instalacao-windows.md",
+      "sizeBytes": 7192,
+      "sha256": "f6dd830255283b0e69abc58bf87de7543ee2e05d28aee3f0e7f058cbee5b951b",
+      "origin": "essential-allowlist: docs/instalacao-windows.md"
+    },
+    {
+      "path": "docs/manual-cineflux.html",
+      "sizeBytes": 386149,
+      "sha256": "57115b5da165c7ce221bc993e38ccbd965bf5312c5be22fafbdba80b9a586e0b",
+      "origin": "essential-allowlist: docs/manual-cineflux.html"
+    },
+    {
+      "path": "docs/manual-studio-real.jpg",
+      "sizeBytes": 59654,
+      "sha256": "9751241a1a3c032e6b073974dbb5836506cec03f8b687ca9eb2bf72691f22795",
+      "origin": "essential-allowlist: docs/manual-studio-real.jpg"
+    },
+    {
+      "path": "docs/uso.md",
+      "sizeBytes": 9013,
+      "sha256": "c3e5e1c34e1bd07f5cedf5d5b8a68ae26bd7413b7280c939859970883b7b6c00",
+      "origin": "essential-allowlist: docs/uso.md"
+    },
+    {
+      "path": "effects/README.md",
+      "sizeBytes": 2725,
+      "sha256": "4c76fd0ec93690128b01f153389385655ab22f8699578aba60e57a20346399a2",
+      "origin": "essential-allowlist: effects/README.md"
+    },
+    {
+      "path": "effects/catalog.json",
+      "sizeBytes": 60379,
+      "sha256": "93ad74f296953ce93041ca43549f4a453a10d0b308a2116ce987164d05376204",
+      "origin": "essential-allowlist: effects/catalog.json"
+    },
+    {
+      "path": "effects/physics-scene-runtime.js",
+      "sizeBytes": 4383,
+      "sha256": "3f86a40b30620abc40fabc71ccdcf5a0b79956c338cf0ca95f5a3f7f8d2c6321",
+      "origin": "essential-allowlist: effects/physics-scene-runtime.js"
+    },
+    {
+      "path": "effects/physics/multibody-9-body/assets/physics-multibody.js",
+      "sizeBytes": 64019,
+      "sha256": "465ebce67c249e846519aaa34a55f046f331f9ee7f85de1e9bd5f813bebe0234",
+      "origin": "essential-allowlist: effects/physics/multibody-9-body/assets/physics-multibody.js"
+    },
+    {
+      "path": "effects/physics/multibody-9-body/assets/physics_player.js",
+      "sizeBytes": 2098,
+      "sha256": "184b00c274b9d22e65a6422759246a0f7ee67d4653e7cfcbf4852ad0a517582c",
+      "origin": "essential-allowlist: effects/physics/multibody-9-body/assets/physics_player.js"
+    },
+    {
+      "path": "effects/physics/multibody-9-body/assets/three-LICENSE.txt",
+      "sizeBytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "origin": "essential-allowlist: effects/physics/multibody-9-body/assets/three-LICENSE.txt"
+    },
+    {
+      "path": "effects/physics/multibody-9-body/assets/three.core.min.js",
+      "sizeBytes": 380264,
+      "sha256": "295a28f4a9786dd24a2a357a4ce90921eb041127e53a508335b9a0556c1e0875",
+      "origin": "essential-allowlist: effects/physics/multibody-9-body/assets/three.core.min.js"
+    },
+    {
+      "path": "effects/physics/multibody-9-body/assets/three.module.min.js",
+      "sizeBytes": 355035,
+      "sha256": "979c1ae4b0579c9901eacf797602c0b46df129d87102c6443d14be4a1f790b70",
+      "origin": "essential-allowlist: effects/physics/multibody-9-body/assets/three.module.min.js"
+    },
+    {
+      "path": "effects/physics/multibody-9-body/scene-manifest.json",
+      "sizeBytes": 1148,
+      "sha256": "6d35c44e08d3f991084e3768fb1b7cc567c8854ad12afda8458821d5d99d6871",
+      "origin": "essential-allowlist: effects/physics/multibody-9-body/scene-manifest.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/aduana-de-dados.json",
+      "sizeBytes": 3651,
+      "sha256": "255981a31745d090544d0e757fd70ec8017acece29b194feae7a919dc1ad3065",
+      "origin": "essential-allowlist: effects/presets/heditor-49/aduana-de-dados.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/aeroporto.json",
+      "sizeBytes": 4548,
+      "sha256": "146a7055c4fc2a44d38fec3cc79e7795f2392f5e4063eb89532acf005f94ef07",
+      "origin": "essential-allowlist: effects/presets/heditor-49/aeroporto.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/album.json",
+      "sizeBytes": 4043,
+      "sha256": "cc66bc93006306d96c1b36587bf93e358f69f6de117a0cd16a6adc0dcff4e70b",
+      "origin": "essential-allowlist: effects/presets/heditor-49/album.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/arquivo-cofre.json",
+      "sizeBytes": 3727,
+      "sha256": "b372412c9efd80df95313adcff07d539716f1fb8fe2b963ae5838d9df8d5f1dd",
+      "origin": "essential-allowlist: effects/presets/heditor-49/arquivo-cofre.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/auditorio.json",
+      "sizeBytes": 3005,
+      "sha256": "726ca4ce3704f7a2f54c9f9f2fff1a26c653ccc577d6a44c4024f576c1769c73",
+      "origin": "essential-allowlist: effects/presets/heditor-49/auditorio.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/bancada.json",
+      "sizeBytes": 2545,
+      "sha256": "561957df9e040d9ac066e83a067400de5aef7099a72ed9883349aad10cbf2105",
+      "origin": "essential-allowlist: effects/presets/heditor-49/bancada.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/bilheteria.json",
+      "sizeBytes": 3450,
+      "sha256": "29e75a0ff2f1a94966c3fb600fdd1489a8d71739faea6731edccd160b2028d27",
+      "origin": "essential-allowlist: effects/presets/heditor-49/bilheteria.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/camadas.json",
+      "sizeBytes": 3120,
+      "sha256": "a5e5db8e20c8b21fa7bbddded555998934b3abc28afe5397fa5a047b49b691c8",
+      "origin": "essential-allowlist: effects/presets/heditor-49/camadas.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/carrinho.json",
+      "sizeBytes": 3316,
+      "sha256": "d69050fdf941e27298875e959c3429ae8858dd0257ae39362e1db4616eb2faba",
+      "origin": "essential-allowlist: effects/presets/heditor-49/carrinho.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/cassino-de-precisao.json",
+      "sizeBytes": 4064,
+      "sha256": "e57e4e2fcec7d4e304ae63965de7796dba8f6c10cb1e686eec58981fc26936b0",
+      "origin": "essential-allowlist: effects/presets/heditor-49/cassino-de-precisao.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/chat.json",
+      "sizeBytes": 4342,
+      "sha256": "d14a23d4f47c0e727544027f03f04465d5cfbc7064e0d2dc97cf20d301e473af",
+      "origin": "essential-allowlist: effects/presets/heditor-49/chat.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/cinema.json",
+      "sizeBytes": 4206,
+      "sha256": "390005cfb96e34f1b35cd53c15170202e69e529caee1309017e042c1f983c348",
+      "origin": "essential-allowlist: effects/presets/heditor-49/cinema.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/circuito.json",
+      "sizeBytes": 3392,
+      "sha256": "e7be38a2abda1647a5a37b32eedd1dbf3cd48c32d1028ef7ccbf87c0b9fe783e",
+      "origin": "essential-allowlist: effects/presets/heditor-49/circuito.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/copy-noir.json",
+      "sizeBytes": 4328,
+      "sha256": "fadee69cdcf4efc02f306504b5f10177f19da8e7e9bfebd097438e210921fe52",
+      "origin": "essential-allowlist: effects/presets/heditor-49/copy-noir.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/documentario-narrado.json",
+      "sizeBytes": 4601,
+      "sha256": "ed467b9a09a439fc97d7ea76f83de57fab8934d94c637ce4bd58efc62a5d4259",
+      "origin": "essential-allowlist: effects/presets/heditor-49/documentario-narrado.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/documentario.json",
+      "sizeBytes": 5040,
+      "sha256": "8c1c9a48eeb1b113656007bf3b3defa413427d1e1fd4b142721a5a1ccaf41b1d",
+      "origin": "essential-allowlist: effects/presets/heditor-49/documentario.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/duelo.json",
+      "sizeBytes": 3086,
+      "sha256": "497bb94e5934f489792f36f2da109d99a0e2d905a38366e1ab573f4a309c7e7b",
+      "origin": "essential-allowlist: effects/presets/heditor-49/duelo.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/entrega.json",
+      "sizeBytes": 3387,
+      "sha256": "e1d1e4fb17f7666d6e41c7393e3737815a480a7c9fd5799c01999120a944e0a9",
+      "origin": "essential-allowlist: effects/presets/heditor-49/entrega.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/game.json",
+      "sizeBytes": 4647,
+      "sha256": "2abcdfc31aeac738f656405ee32e5f06e220a6e87a360e2dc4d97affd957a157",
+      "origin": "essential-allowlist: effects/presets/heditor-49/game.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/gravidade.json",
+      "sizeBytes": 3230,
+      "sha256": "1712aeda79cfffc8b50ee75123dfc38a72172ae49c79131eb8a8d3a6a5ee25d7",
+      "origin": "essential-allowlist: effects/presets/heditor-49/gravidade.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/ide.json",
+      "sizeBytes": 3762,
+      "sha256": "51eb732cfed1e3a87200026cf8f922e03839645bea55791042d8d4331aa12180",
+      "origin": "essential-allowlist: effects/presets/heditor-49/ide.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/impacto.json",
+      "sizeBytes": 3936,
+      "sha256": "d29466fffa21b93c65edd50d52cf10bd9b4cb65fa7fac78f1fbf0517b6c07f87",
+      "origin": "essential-allowlist: effects/presets/heditor-49/impacto.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/keynote.json",
+      "sizeBytes": 3749,
+      "sha256": "13c99a845472066e75a63efd6f0287e0681603c4a2784adb418e0456d1e86a3c",
+      "origin": "essential-allowlist: effects/presets/heditor-49/keynote.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/lapidacao.json",
+      "sizeBytes": 2366,
+      "sha256": "3dc0a0112f444ac8255aaf18703b1f35558c4494b85ec3e7957ed8e0c407fd33",
+      "origin": "essential-allowlist: effects/presets/heditor-49/lapidacao.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/laudo-de-sinistro.json",
+      "sizeBytes": 3527,
+      "sha256": "c1d9e0674e17c1dc26e86c6e42aabdfbe0ca5793cc1382d7b600affe6c158c41",
+      "origin": "essential-allowlist: effects/presets/heditor-49/laudo-de-sinistro.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/lousa-de-aula.json",
+      "sizeBytes": 4407,
+      "sha256": "2ce934a83d3f07dc58b1389f3459ff0bb51543747c757a3c91ce6b7fe3e2faea",
+      "origin": "essential-allowlist: effects/presets/heditor-49/lousa-de-aula.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/manchete.json",
+      "sizeBytes": 2817,
+      "sha256": "79899818878c7275d7dfe81a7665608b1afb4a734518dd2be221b6ba6edc244e",
+      "origin": "essential-allowlist: effects/presets/heditor-49/manchete.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/manual-de-montagem.json",
+      "sizeBytes": 2923,
+      "sha256": "6a11163596a01aa153a9fd6db5fccb378a2aceae66153c3d2296612e92e0895e",
+      "origin": "essential-allowlist: effects/presets/heditor-49/manual-de-montagem.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/mesa-de-risco.json",
+      "sizeBytes": 2964,
+      "sha256": "851bd3f86aa7eba44e1074e5bbf83d89249bcc44726231e709927ad295ddc2ea",
+      "origin": "essential-allowlist: effects/presets/heditor-49/mesa-de-risco.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/missao.json",
+      "sizeBytes": 6317,
+      "sha256": "4b9fb04fc4bd143c4b6f6a1b25e4fb193b58497330bf9a72a4084e6599ea1671",
+      "origin": "essential-allowlist: effects/presets/heditor-49/missao.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/nativo.json",
+      "sizeBytes": 1155,
+      "sha256": "7f2e72018b535426e67706c673a67647fe035d2be42ae73497770014d464f037",
+      "origin": "essential-allowlist: effects/presets/heditor-49/nativo.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/planta-de-acesso.json",
+      "sizeBytes": 4110,
+      "sha256": "4c4e763ca8f3e4270fe326eb4b8a1e1cfc876b3d58d8bf15d3a844ca442c6f13",
+      "origin": "essential-allowlist: effects/presets/heditor-49/planta-de-acesso.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/podcast.json",
+      "sizeBytes": 4111,
+      "sha256": "3ae783ba96d2ebf27a7d3a8ca3d62e57fc19bb4d4346178c328e2c76b76d9902",
+      "origin": "essential-allowlist: effects/presets/heditor-49/podcast.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/porta-de-aco.json",
+      "sizeBytes": 3394,
+      "sha256": "a35f6d42e138b62647c9d8b7cf35699f998847aa1ddbec542859ecfc6bb3dcd7",
+      "origin": "essential-allowlist: effects/presets/heditor-49/porta-de-aco.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/predio-24h.json",
+      "sizeBytes": 3625,
+      "sha256": "375d0330ca352072060a5fe4609a9c8bef72dbb790b787bf03f8fa1e3593c810",
+      "origin": "essential-allowlist: effects/presets/heditor-49/predio-24h.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/raio-x.json",
+      "sizeBytes": 3168,
+      "sha256": "a18f6918f05e1a15ca14753f068094132340f0532f749cdb90dd9145c573f2fc",
+      "origin": "essential-allowlist: effects/presets/heditor-49/raio-x.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/reacao.json",
+      "sizeBytes": 2935,
+      "sha256": "956c292360c17f52f324d7ac0c67f0b17c30311c0d2058d44df4e4b3e4207f55",
+      "origin": "essential-allowlist: effects/presets/heditor-49/reacao.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/reconstituicao.json",
+      "sizeBytes": 1838,
+      "sha256": "3c219d7249eabd19cd14085b90860e48aedfd4e1f1c91acec19915605482f617",
+      "origin": "essential-allowlist: effects/presets/heditor-49/reconstituicao.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/revelacao-ia.json",
+      "sizeBytes": 1635,
+      "sha256": "0899f5867d63f296edecc3045ae2627588c3aafd673d440bc854609dbe01e7a8",
+      "origin": "essential-allowlist: effects/presets/heditor-49/revelacao-ia.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/revista.json",
+      "sizeBytes": 3003,
+      "sha256": "15983b6c6ae1ffbe43c70244308d0127eafa918fddc7c4312f2707f9b4357a06",
+      "origin": "essential-allowlist: effects/presets/heditor-49/revista.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/ruptura.json",
+      "sizeBytes": 3592,
+      "sha256": "f38f6c42ea0cab950c2c6af0190fb9694f3581a4d22071bcba698d80be3c139d",
+      "origin": "essential-allowlist: effects/presets/heditor-49/ruptura.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/stories.json",
+      "sizeBytes": 3701,
+      "sha256": "911d006ae96c89ec0840935a50efe4e27e8427bcf2b5dc4488b94b97ed96403c",
+      "origin": "essential-allowlist: effects/presets/heditor-49/stories.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/teletransporte.json",
+      "sizeBytes": 2016,
+      "sha256": "9f403729b79e395b45fdd723a0ee9df15563f52f8ac8269d04f033418fab240b",
+      "origin": "essential-allowlist: effects/presets/heditor-49/teletransporte.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/thriller.json",
+      "sizeBytes": 3737,
+      "sha256": "9fa06d6455bdc06cee46c2b215ae6c7b6539de599aeb9e82d8daa8b9cdb06748",
+      "origin": "essential-allowlist: effects/presets/heditor-49/thriller.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/trailer.json",
+      "sizeBytes": 2682,
+      "sha256": "a41c7f981bf63d45e8b36c6d71a21cd89c8c55637e10fffec5be52b5fdeeccc7",
+      "origin": "essential-allowlist: effects/presets/heditor-49/trailer.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/tribunal.json",
+      "sizeBytes": 4021,
+      "sha256": "c178cfbc501d242ed2be2939b2fdabf68d66b3139861a09e324bb821ec69509e",
+      "origin": "essential-allowlist: effects/presets/heditor-49/tribunal.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/turno-da-madrugada.json",
+      "sizeBytes": 3628,
+      "sha256": "1f00a3e4cff1d96662cd6d352c93e72f40f5218d29c850db024e012c072023a9",
+      "origin": "essential-allowlist: effects/presets/heditor-49/turno-da-madrugada.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/tutorial-ilustrado.json",
+      "sizeBytes": 1782,
+      "sha256": "126005e340bc891c484208fc72e4ed728bbc76087c437cf80c911d433809309e",
+      "origin": "essential-allowlist: effects/presets/heditor-49/tutorial-ilustrado.json"
+    },
+    {
+      "path": "effects/presets/heditor-49/vox.json",
+      "sizeBytes": 3068,
+      "sha256": "18113612fae6f2052b21fdba7891cbc556908da8bed0f606162d12070d81317f",
+      "origin": "essential-allowlist: effects/presets/heditor-49/vox.json"
+    },
+    {
+      "path": "effects/presets/heditor-camadas.json",
+      "sizeBytes": 1345,
+      "sha256": "e52b6aa766c83b96ba81eda67a6e5202a43cbc92a45a9b9bb983556777f868be",
+      "origin": "essential-allowlist: effects/presets/heditor-camadas.json"
+    },
+    {
+      "path": "effects/runtime.js",
+      "sizeBytes": 156155,
+      "sha256": "4dcab97905249173728df0b5447e1f3f31fc0ea9ef09603fc8c9cc75fbe791e6",
+      "origin": "essential-allowlist: effects/runtime.js"
+    },
+    {
+      "path": "effects/templates/cineflux-flow-DESIGN.md",
+      "sizeBytes": 1505,
+      "sha256": "982bc22187e87e41197ab4e3cd29b1dab72520e20eff31012b8427a9e6de18f2",
+      "origin": "essential-allowlist: effects/templates/cineflux-flow-DESIGN.md"
+    },
+    {
+      "path": "effects/templates/cineflux-flow.html",
+      "sizeBytes": 89347,
+      "sha256": "bc676aacd9211a3baccfcc5674659439cab8db707802236b2f6a7ac9858731c3",
+      "origin": "essential-allowlist: effects/templates/cineflux-flow.html"
+    },
+    {
+      "path": "effects/threejs-product-scene-runtime.js",
+      "sizeBytes": 6228,
+      "sha256": "01dcf8c6ed0b9140ac5fc4b2362aa5fc416ae941357b98dff9a604ab3b0594c6",
+      "origin": "essential-allowlist: effects/threejs-product-scene-runtime.js"
+    },
+    {
+      "path": "inbox/README.md",
+      "sizeBytes": 395,
+      "sha256": "e76bf4cc3c5574210404f90ff2a6bd93f1073de873dac96961a848a5def91b12",
+      "origin": "essential-allowlist: inbox/README.md"
+    },
+    {
+      "path": "outbox/README.md",
+      "sizeBytes": 287,
+      "sha256": "2242736992fd85b8768daa3efb1dc308a646ea069b10e3a60a2314f549d6d630",
+      "origin": "essential-allowlist: outbox/README.md"
+    },
+    {
+      "path": "package-lock.json",
+      "sizeBytes": 64793,
+      "sha256": "4c76cc5d05b810c4a932a45d32e1e6d58aebfc8c9a0ce00a814bac6e406191f8",
+      "origin": "essential-allowlist: package-lock.json"
+    },
+    {
+      "path": "package.json",
+      "sizeBytes": 373,
+      "sha256": "433a7dc77c2e350b1748bc06b0c53da74c8e3b2455eeafdad5bc0900f3e69734",
+      "origin": "essential-allowlist: package.json"
+    },
+    {
+      "path": "referencias/README.md",
+      "sizeBytes": 553,
+      "sha256": "76c760d136327e6b95777f2bac30118977302d6e81bc5ec375a46b480addf15b",
+      "origin": "essential-allowlist: referencias/README.md"
+    },
+    {
+      "path": "runtime/node-v22.23.5-NOTICE.md",
+      "sizeBytes": 645,
+      "sha256": "f526c7290df92e0436ce11c86b93c1a90c92e16a2d71770531826f05c04120e5",
+      "origin": "essential-allowlist: runtime/node-v22.23.5-NOTICE.md"
+    },
+    {
+      "path": "runtime/node-v22.23.5-win-x64.zip",
+      "sizeBytes": 35630346,
+      "sha256": "4a191082e9706866830379d577d2cc8a50c776fcd9436a8d061b063ed0d9a0e3",
+      "origin": "essential-allowlist: runtime/node-v22.23.5-win-x64.zip"
+    },
+    {
+      "path": "scripts/cineflux-assets.py",
+      "sizeBytes": 7158,
+      "sha256": "65c80a76deacb3881fbb2f1194c953ee54682ccd9a6fe78dd1852c41c8eba4bc",
+      "origin": "essential-allowlist: scripts/cineflux-assets.py"
+    },
+    {
+      "path": "scripts/cineflux-depth-look.py",
+      "sizeBytes": 6197,
+      "sha256": "36df627afb7d3b2ed8b08223b1c932a884239dc741ee67b7817273f59aef4570",
+      "origin": "essential-allowlist: scripts/cineflux-depth-look.py"
+    },
+    {
+      "path": "scripts/cineflux-depth-map.py",
+      "sizeBytes": 14428,
+      "sha256": "a3516c14a554a7e49f4fe2facdc0111b2fa7a8232a38c48b97dfcea7e2d32f2b",
+      "origin": "essential-allowlist: scripts/cineflux-depth-map.py"
+    },
+    {
+      "path": "scripts/cineflux-depth-photo-parallax.py",
+      "sizeBytes": 5700,
+      "sha256": "96bf9d8e9a9216c24c8912674130121f88410d88e190db2bb29a66230f2573a7",
+      "origin": "essential-allowlist: scripts/cineflux-depth-photo-parallax.py"
+    },
+    {
+      "path": "scripts/cineflux-depth-sequence.py",
+      "sizeBytes": 15122,
+      "sha256": "9464b8c3520c7475043f42ab90843f2ee7f3243a80c74e2b0eb6f1cb8cff8ab0",
+      "origin": "essential-allowlist: scripts/cineflux-depth-sequence.py"
+    },
+    {
+      "path": "scripts/cineflux-doctor.ps1",
+      "sizeBytes": 7915,
+      "sha256": "4df33267ec16319d03c4df851c33aab3a7d3f7de65b616f424a651449883632a",
+      "origin": "essential-allowlist: scripts/cineflux-doctor.ps1"
+    },
+    {
+      "path": "scripts/cineflux-env.ps1",
+      "sizeBytes": 4188,
+      "sha256": "18a374d91552156415fb9e7c7700a4b0f4fb805580301b816b0cc65ee8f8c395",
+      "origin": "essential-allowlist: scripts/cineflux-env.ps1"
+    },
+    {
+      "path": "scripts/cineflux-flow.py",
+      "sizeBytes": 500925,
+      "sha256": "28368f7c5248196b5cfb4f86cc79c89e132847c6e8c83b71f08737331a611bbb",
+      "origin": "essential-allowlist: scripts/cineflux-flow.py"
+    },
+    {
+      "path": "scripts/cineflux-rgb-edge.py",
+      "sizeBytes": 7697,
+      "sha256": "047a2b46a3fff14ac0a491b3d07ae1e6425f9220bd41f3c47cad8418ff9fd8aa",
+      "origin": "essential-allowlist: scripts/cineflux-rgb-edge.py"
+    },
+    {
+      "path": "scripts/cineflux-studio.py",
+      "sizeBytes": 5349,
+      "sha256": "052b9f6f634ba0fde21dac78c1c416b5983b602d7eb6dcb5d78dcf337e7d4638",
+      "origin": "essential-allowlist: scripts/cineflux-studio.py"
+    },
+    {
+      "path": "scripts/cineflux-track.py",
+      "sizeBytes": 7341,
+      "sha256": "252494f7bbb7a8d7e09470ca436dd02ef6e989a09b776711c1d7020964f6f8c3",
+      "origin": "essential-allowlist: scripts/cineflux-track.py"
+    },
+    {
+      "path": "scripts/cineflux-tts.py",
+      "sizeBytes": 3470,
+      "sha256": "9ffdd1d12782c21a21499b375249ae10a1b86e881a0ba246fa94778dda8f581a",
+      "origin": "essential-allowlist: scripts/cineflux-tts.py"
+    },
+    {
+      "path": "scripts/cineflux-validar-relatorio.py",
+      "sizeBytes": 2293,
+      "sha256": "ff9ab3bca75ab351ecf6f768393ac5cdc8979b048a087e207fb9a2b7dcccc192",
+      "origin": "essential-allowlist: scripts/cineflux-validar-relatorio.py"
+    },
+    {
+      "path": "scripts/cineflux_edl.py",
+      "sizeBytes": 9301,
+      "sha256": "51f882f039aab9dbcf98ef7c5a4cb675cac3b5288eb5c85f15b12b666ff5e2a9",
+      "origin": "essential-allowlist: scripts/cineflux_edl.py"
+    },
+    {
+      "path": "scripts/cineflux_edl_commands.py",
+      "sizeBytes": 26088,
+      "sha256": "dc3c1182d09b0015eb01a3bdcce4925643bd12b1987be12f0a0f5a8ecc480d94",
+      "origin": "essential-allowlist: scripts/cineflux_edl_commands.py"
+    },
+    {
+      "path": "scripts/heditor-matte.ps1",
+      "sizeBytes": 2966,
+      "sha256": "1a687f18d3496c68ecc5780d2af81c70677c39e344aa55a625c1f6cd11dcca05",
+      "origin": "essential-allowlist: scripts/heditor-matte.ps1"
+    },
+    {
+      "path": "scripts/locks/windows-runtime-python.txt",
+      "sizeBytes": 876,
+      "sha256": "c951bb855c15c23c7e9b17dc70a3446ef24b07fe5a167e08f984500655e78ea0",
+      "origin": "essential-allowlist: scripts/locks/windows-runtime-python.txt"
+    },
+    {
+      "path": "scripts/setup-cineflux.ps1",
+      "sizeBytes": 6609,
+      "sha256": "fd254243d18e0d4c4101cf20b733cb4050841c40f5550cd7054a20583602ecc1",
+      "origin": "essential-allowlist: scripts/setup-cineflux.ps1"
+    },
+    {
+      "path": "vendor/heditor/LICENSE",
+      "sizeBytes": 1300,
+      "sha256": "804a00a755550216b8574a4a73dcd73a290c6ebfb1a0de1437d3cf9b1fce892b",
+      "origin": "essential-allowlist: vendor/heditor/LICENSE"
+    },
+    {
+      "path": "vendor/heditor/README.md",
+      "sizeBytes": 684,
+      "sha256": "cff9d88bc1de6f910a9a7331aef8499dfaee749bf926fe6dfc2f58797ac23e6d",
+      "origin": "essential-allowlist: vendor/heditor/README.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/aduana-de-dados.md",
+      "sizeBytes": 17417,
+      "sha256": "395712e1c6465b4a9487e8dadd24746367ba0a4eea3d10cd4e7a2ebf081b6728",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/aduana-de-dados.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/aeroporto.md",
+      "sizeBytes": 27900,
+      "sha256": "6fa4bf2c655de5d9b5366d0a983dc7a2e1a2140e9063376e1bd653e375b53ab1",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/aeroporto.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/album.md",
+      "sizeBytes": 12067,
+      "sha256": "a559128ee5ef0a0fc094777cedeca61efc41f3a1f882a630e6b98299eedf31b2",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/album.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/arquivo-cofre.md",
+      "sizeBytes": 18603,
+      "sha256": "3692064e3ecebba50b43418d28b9486cfabe648a166bc5dbe07c88409bcf155d",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/arquivo-cofre.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/auditorio.md",
+      "sizeBytes": 11501,
+      "sha256": "c9debe5d9a7e75209f2468fdb23967c2025a338b5779876e561f861afd428448",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/auditorio.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/bancada.md",
+      "sizeBytes": 7893,
+      "sha256": "155d170a19e533b8bea79a24772b1302c0608938c2567698eb9d2d72c14d6f40",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/bancada.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/bilheteria.md",
+      "sizeBytes": 13992,
+      "sha256": "070d077839e222a22ad1ad99dbec8e30c369460df50a1c910581ed6fa1ac3c3a",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/bilheteria.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/camadas.md",
+      "sizeBytes": 11355,
+      "sha256": "e77c6518cf9478027de10e49c8ef492fdbfdd03bc3190382e6d7200552b0e41e",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/camadas.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/carrinho.md",
+      "sizeBytes": 12317,
+      "sha256": "d229f99131985a20aa8690fa5fe18cb4967b95998f58dde94be37033b17377c1",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/carrinho.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/cassino-de-precisao.md",
+      "sizeBytes": 15231,
+      "sha256": "722353c03c05a06346bd520017ffd57b042f352d90e1821f84b29969b7af0148",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/cassino-de-precisao.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/chat.md",
+      "sizeBytes": 23893,
+      "sha256": "c4a0d52655bd58ecacf0d4a0f568ad3df3e229c90704a84272f7aa6a1e9f233d",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/chat.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/cinema.md",
+      "sizeBytes": 27405,
+      "sha256": "50ddeb45b8c1f9c740051b20d9d6358c77d9684ca4ee62aa86019bbbaed41329",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/cinema.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/circuito.md",
+      "sizeBytes": 11208,
+      "sha256": "d9d295e07f2dd6800d95a2252816e155253ae1552ff25d712fb1125a354b72b4",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/circuito.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/copy-noir.md",
+      "sizeBytes": 22789,
+      "sha256": "218deb12f7ef974b0cbcdfc510828e1dda680221955ff1ad29dd53d93bd7d99e",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/copy-noir.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/documentario-narrado.md",
+      "sizeBytes": 39394,
+      "sha256": "97c5e8451eb20ffe1eec0bcc5eefb8478c42e24106973486b750ed8247b4d50f",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/documentario-narrado.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/documentario.md",
+      "sizeBytes": 24764,
+      "sha256": "0171bb208a06c2ade333c8347562f53e31aa96be2727d922f37086080d437aa9",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/documentario.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/duelo.md",
+      "sizeBytes": 8961,
+      "sha256": "773c086b1dff634a3220120c107051357872a3185ef4bf3ccb389255b3950848",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/duelo.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/entrega.md",
+      "sizeBytes": 11232,
+      "sha256": "db1d7551928ac517b6b9dd41dc5436f8b8eeb30de38a609874b476c8196c998f",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/entrega.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/game.md",
+      "sizeBytes": 26346,
+      "sha256": "ad8de70e9c29a34d5607882067495e6324c19677f43ade002cf22717bb48c3dd",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/game.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/gravidade.md",
+      "sizeBytes": 10426,
+      "sha256": "6a8e9186e14fa1875c12d6a8463fea78408f9cfef40bb94fe03504ea29cbe116",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/gravidade.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/ide.md",
+      "sizeBytes": 27103,
+      "sha256": "16de04a9b728f88765f0fd29932f1ffc0fe4e0f3e63ed8b175aac461efec1c29",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/ide.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/impacto.md",
+      "sizeBytes": 23777,
+      "sha256": "0e4dd1354736bda4fa0bdd953b815dc8f1a816f92f84a89ef69494a9f180a207",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/impacto.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/keynote.md",
+      "sizeBytes": 15444,
+      "sha256": "cb70c7e74815ad056e329894f65b95bdb1da2bf8a017fe575a1eb502451fa227",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/keynote.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/lapidacao.md",
+      "sizeBytes": 14695,
+      "sha256": "6d9bbbd876eb42c25f99db3483699c739f66371020cd63a71fc912d15ab39e14",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/lapidacao.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/laudo-de-sinistro.md",
+      "sizeBytes": 18110,
+      "sha256": "f1e7ba4e6c353ea6be9f8ab924b0d79565bc768687a746af87aff12891e33e43",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/laudo-de-sinistro.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/lousa-de-aula.md",
+      "sizeBytes": 27413,
+      "sha256": "781db3b3fb7a1422a37d31b3d1dd75e8c2a85b7297aafe8351427579804d82f3",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/lousa-de-aula.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/manchete.md",
+      "sizeBytes": 7483,
+      "sha256": "88fc40b676d29acf6b7a2e2945dbd24b3e65cce7a9101d9f84053772ed45bb09",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/manchete.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/manual-de-montagem.md",
+      "sizeBytes": 12853,
+      "sha256": "a1c115204429ff91b0fe2855c5de1716eadb8c33c313a3124c809ff969a39f4c",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/manual-de-montagem.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/mesa-de-risco.md",
+      "sizeBytes": 14478,
+      "sha256": "99d96f2fa7310b1969bad1d6273832852c3ea3b6560bc3029b10f361f3fca4b8",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/mesa-de-risco.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/missao.md",
+      "sizeBytes": 31281,
+      "sha256": "9aa60b100d2b7fd56417690ad175545e96d9cb6c5226d300b146c29fa61ce18f",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/missao.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/nativo.md",
+      "sizeBytes": 5899,
+      "sha256": "fa66edde1ad7843d7bb179000b6533285f42acc49fd74de4442847ea88df3c57",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/nativo.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/planta-de-acesso.md",
+      "sizeBytes": 16467,
+      "sha256": "29770ce62fbb9297cb921c1421af45d367a216736d3cacf785066eab9d4031aa",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/planta-de-acesso.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/podcast.md",
+      "sizeBytes": 28244,
+      "sha256": "f4e1146602fa62ac60d9a85a5cbd2699f52d108f35b9653ea8cd8d146753e8c3",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/podcast.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/porta-de-aco.md",
+      "sizeBytes": 13400,
+      "sha256": "bcce3f2028aee997de2223f470a3ff4b2150bd20442681a8714961b2c24adc15",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/porta-de-aco.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/predio-24h.md",
+      "sizeBytes": 14433,
+      "sha256": "271bfaec72303045899eebe510c2636b3c2e37cd96879b950df5f5ea0ba26c3d",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/predio-24h.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/raio-x.md",
+      "sizeBytes": 9935,
+      "sha256": "ccc2f135bfe3b763c36e9c397b891d16fc0eacf1c600118f1be9dd8f8531022a",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/raio-x.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/reacao.md",
+      "sizeBytes": 15238,
+      "sha256": "60c0455db7597b23f528d29c9f54fb54b63ca1a27bface1198d290f3ac7e02b9",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/reacao.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/reconstituicao.md",
+      "sizeBytes": 6277,
+      "sha256": "e60aaf0be331ed2ab4b1032d694b083d5ee0bac3bc4c8b9b9fb1493fc55a4712",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/reconstituicao.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/revelacao-ia.md",
+      "sizeBytes": 3877,
+      "sha256": "f95d6214addd01af2ff3c7d1e748af61060536044705698baa772ff3bab1ae89",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/revelacao-ia.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/revista.md",
+      "sizeBytes": 7627,
+      "sha256": "b58b23beedf8197fc09afe1a86782432263a7f498ee065230d71eff64106019e",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/revista.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/ruptura.md",
+      "sizeBytes": 23930,
+      "sha256": "a10b14a2b57f9a65b0f8fd74c2b15e970ad65d06506082dc04eef6c9ea079741",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/ruptura.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/stories.md",
+      "sizeBytes": 14731,
+      "sha256": "c39d66f3e9bf0f6c32416f01b1cf6b93b0939a7d3c115fc50e016530d8160904",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/stories.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/teletransporte.md",
+      "sizeBytes": 7397,
+      "sha256": "ac3fdac06132fb09df39495bb4b6f3f69d474ef0aadbe5105cb7fd72135e4487",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/teletransporte.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/thriller.md",
+      "sizeBytes": 26672,
+      "sha256": "69f1c87e6c2716fe9e99bebe6dbf783565c40408b063ba21da9d81b2bb62fff0",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/thriller.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/trailer.md",
+      "sizeBytes": 12646,
+      "sha256": "f108b48865ba5a58473adb28f88a15e472497fa9d90cbb2bd28945f9c0d85db6",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/trailer.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/tribunal.md",
+      "sizeBytes": 15251,
+      "sha256": "4cce50c695a4865391ecb23cc806502f21d4eff651209d930abb6f49f7a2678e",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/tribunal.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/turno-da-madrugada.md",
+      "sizeBytes": 16047,
+      "sha256": "9c37d2d9c7b7861a7ddcaab8262c9beef544a0316c1da78e8e52e37703ef65dc",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/turno-da-madrugada.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/tutorial-ilustrado.md",
+      "sizeBytes": 5177,
+      "sha256": "e36a42990292ca1b30bb377f07f879cac818922e5edd4fd3f18b5aba7807683a",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/tutorial-ilustrado.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/references/styles/vox.md",
+      "sizeBytes": 16076,
+      "sha256": "387a20728c1a6c3724fd5257c2e310a3cc5d983ea8602e98ef2480068f744e5a",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/references/styles/vox.md"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/scripts/reelkit/depthkit.py",
+      "sizeBytes": 27872,
+      "sha256": "8c9dd00a655de41121965ae5ac82d7a8a68bcf6db3bce2c31dbabc53425d757d",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/scripts/reelkit/depthkit.py"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/scripts/reelkit/layers.py",
+      "sizeBytes": 2446,
+      "sha256": "88c206cb629c6b8e8fcd681a51a8a621d6db1c489d69af5dd52c4b5575d366c3",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/scripts/reelkit/layers.py"
+    },
+    {
+      "path": "vendor/heditor/skills/heditor/scripts/reelkit/reelkit.py",
+      "sizeBytes": 526,
+      "sha256": "278df03f24e9b57cb5d10dd00297e14f72a6b62cdc24845e4dd7905233c23744",
+      "origin": "essential-allowlist: vendor/heditor/skills/heditor/scripts/reelkit/reelkit.py"
+    },
+    {
+      "path": "vendor/herk/LICENSE",
+      "sizeBytes": 1520,
+      "sha256": "263623d3ac61f5b09eeceec5af2395bb15e566d0507558f5b6c405f2ba132bd1",
+      "origin": "essential-allowlist: vendor/herk/LICENSE"
+    },
+    {
+      "path": "vendor/herk/NOTICE.md",
+      "sizeBytes": 626,
+      "sha256": "d15b11eac21c492c32c493604cad00c84e27eb9697cdf5e1900bf15eb1870228",
+      "origin": "essential-allowlist: vendor/herk/NOTICE.md"
+    },
+    {
+      "path": "vendor/herk/cut-silences.mjs",
+      "sizeBytes": 11779,
+      "sha256": "3166c987f715c460d91825dbda4a355a9a9c04a098de5a7fff0496c4fcdffbfd",
+      "origin": "essential-allowlist: vendor/herk/cut-silences.mjs"
+    },
+    {
+      "path": "vendor/licenses/LICENSE-APACHE-2.0.txt",
+      "sizeBytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "origin": "essential-allowlist: vendor/licenses/LICENSE-APACHE-2.0.txt"
+    },
+    {
+      "path": "vendor/licenses/NOTICE.md",
+      "sizeBytes": 2801,
+      "sha256": "5e88d9a3f23dcbc8623895500a3c7b0ef293f61caaeae9d698a2612485168461",
+      "origin": "essential-allowlist: vendor/licenses/NOTICE.md"
+    },
+    {
+      "path": "vendor/threejs-r181/runtime-manifest.json",
+      "sizeBytes": 673,
+      "sha256": "bda38647ecb91bea8ef82206b0fe84e05e04073a0d6fbd9f598345e7703c4370",
+      "origin": "essential-allowlist: vendor/threejs-r181/runtime-manifest.json"
+    },
+    {
+      "path": "vendor/threejs-r181/three-LICENSE.txt",
+      "sizeBytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "origin": "essential-allowlist: vendor/threejs-r181/three-LICENSE.txt"
+    },
+    {
+      "path": "vendor/threejs-r181/three.core.min.js",
+      "sizeBytes": 380264,
+      "sha256": "295a28f4a9786dd24a2a357a4ce90921eb041127e53a508335b9a0556c1e0875",
+      "origin": "essential-allowlist: vendor/threejs-r181/three.core.min.js"
+    },
+    {
+      "path": "vendor/threejs-r181/three.module.min.js",
+      "sizeBytes": 355035,
+      "sha256": "979c1ae4b0579c9901eacf797602c0b46df129d87102c6443d14be4a1f790b70",
+      "origin": "essential-allowlist: vendor/threejs-r181/three.module.min.js"
+    }
+  ]
+}

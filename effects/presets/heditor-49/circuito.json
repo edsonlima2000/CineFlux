@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "circuito",
+  "taskId": "ST13",
+  "name": "Circuito (the explanation is a circuit board)",
+  "family": "fixed-style",
+  "bestFor": "didactic explanations of where things run and how data travels (local vs cloud, client → server → database, tool → model → provider, what leaves your machine), architecture talks, integrations, pipelines; any speech that names components and the paths between them",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/circuito.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#08261C",
+      "#051710",
+      "#020A07",
+      "#0F3A2B",
+      "#164A37",
+      "#0A110E",
+      "#3B6A57",
+      "#E6F1EA",
+      "#8FB7A5",
+      "#D9A441",
+      "#7DFFB0",
+      "#FF5C6C",
+      "#9FD2EE",
+      "#C9A14A"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Solder mask (background gradient)",
+        "colors": [
+          "#08261C",
+          "#051710",
+          "#020A07",
+          "#0F3A2B"
+        ]
+      },
+      {
+        "role": "Decorative traces",
+        "colors": [
+          "#164A37"
+        ]
+      },
+      {
+        "role": "Component body / outline",
+        "colors": [
+          "#0A110E",
+          "#3B6A57"
+        ]
+      },
+      {
+        "role": "Silkscreen text and icons",
+        "colors": [
+          "#E6F1EA",
+          "#8FB7A5"
+        ]
+      },
+      {
+        "role": "Copper (traces, trace labels)",
+        "colors": [
+          "#D9A441"
+        ]
+      },
+      {
+        "role": "OK / risk / neutral",
+        "colors": [
+          "#7DFFB0",
+          "#FF5C6C",
+          "#9FD2EE"
+        ]
+      },
+      {
+        "role": "Pins",
+        "colors": [
+          "#C9A14A"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#08261C",
+      "accent": "#0A110E",
+      "paper": "#E6F1EA",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Typeface: JetBrains Mono (kit) everywhere: silkscreen 22–27 px with letter spacing, titles 50 px 800,"
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Solder mask (background gradient) | #08261c → #051710 → #020a07, via grid #0f3a2b | | Decorative traces | #164a37 | | Component body / outline | #0a110e / #3b6a57 | | Silkscreen text and icons | #e6f1ea (reference designators #8fb7a5) | | Copper (traces, trace labels) | #d9a441 with a soft glow | | OK / risk / neutral | #7dffb0 / #ff5c6c / #9fd2ee | | Pins | #c9a14a | Typeface: JetBrains Mono (kit) everywhere: silkscreen 22–27 px with letter spacing, titles 50 px 800, captions 66 px 800 upper case. Icons: Lucide merged into one path per icon (svgkit.singlepath), stroke 2 px.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "technical",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "The chip",
+    "Zones",
+    "Components on their words",
+    "Traces on the verbs",
+    "Pulses",
+    "Morph",
+    "LED + flag",
+    "Silkscreen titles",
+    "Push-button CTA"
+  ],
+  "candidateEffects": [
+    "svg-motion"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E3",
+      "need": "pacote/plugin opcional"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

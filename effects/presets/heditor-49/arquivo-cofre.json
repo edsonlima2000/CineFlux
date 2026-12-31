@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "arquivo-cofre",
+  "taskId": "ST04",
+  "name": "Arquivo-cofre (archive reading table at night)",
+  "family": "fixed-style",
+  "bestFor": "authority family (serious tone, the speaker as the expert); talks about backups, versions, history, audit trails, rollback, \"keep every state and be able to go back\", records and compliance; organic Reels with a comment question and Follow",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/arquivo-cofre.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#090B0D",
+      "#111418",
+      "#171B1F",
+      "#262C32",
+      "#8B9299",
+      "#EEF0F2",
+      "#E7E1D2",
+      "#16181B",
+      "#3D4247",
+      "#2F5BFF",
+      "#2343D6",
+      "#DFE8F0"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Room / wall and shelves",
+        "colors": [
+          "#090B0D",
+          "#111418"
+        ]
+      },
+      {
+        "role": "Steel / borders",
+        "colors": [
+          "#171B1F",
+          "#262C32"
+        ]
+      },
+      {
+        "role": "Secondary text / text",
+        "colors": [
+          "#8B9299",
+          "#EEF0F2"
+        ]
+      },
+      {
+        "role": "Card paper (under the reader light) / ink / typing",
+        "colors": [
+          "#E7E1D2",
+          "#16181B",
+          "#3D4247"
+        ]
+      },
+      {
+        "role": "Single accent: protocol-ink cobalt",
+        "colors": [
+          "#2F5BFF",
+          "#2343D6"
+        ]
+      },
+      {
+        "role": "Reader light (light, not accent)",
+        "colors": [
+          "#DFE8F0"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#090B0D",
+      "accent": "#2F5BFF",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Corruption has no colour: graphite scribble, tear, desaturated image. Fonts (OFL, google/fonts, not in the kit: ship each OFL.txt): Archivo variable (width 62–125, weight 100–900): ExtraCondensed 900 for titles and stamps, Condensed ExtraBold for captions, SemiCondensed Medium for labels; Courier Prime Regular/Bold for typed fields and file names. Icons: Lucide (lock, moon, rotate-ccw, check, clock, message-circle)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Room / wall and shelves | #090b0d / #111418 | | Steel / borders | #171b1f / #262c32 | | Secondary text / text | #8b9299 / #eef0f2 | | Card paper (under the reader light) / ink / typing | #e7e1d2 / #16181b / #3d4247 | | Single accent: protocol-ink cobalt | #2f5bff; active word block #2343d6 | | Reader light (light, not accent) | cold white #dfe8f0 | Corruption has no colour: graphite scribble, tear, desaturated image. Fonts (OFL, google/fonts, not in the kit: ship each OFL.txt): Archivo variable (width 62–125, weight 100–900): ExtraCondensed 900 for titles and stamps, Condensed ExtraBold for captions, SemiCondensed Medium for labels; Courier Prime Regular/Bold for typed fields and file names. Icons: Lucide (lock, moon, rotate-ccw, check, clock, message-circle).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Cambria"
+  },
+  "visualTreatment": "archive",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Frame 0",
+    "Typed annotations",
+    "Steel drawer",
+    "Microfilming",
+    "Accession entry",
+    "Thesis plate",
+    "Restricted-access protocol",
+    "Time-stamp clock",
+    "The bad day returns",
+    "Rewind",
+    "Restored"
+  ],
+  "candidateEffects": [
+    "animated-cards"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "documentario-narrado",
+  "taskId": "ST15",
+  "name": "Documentário narrado (atlas · large-scale narrated documentary)",
+  "family": "fixed-style",
+  "bestFor": "stories with dates and an arc (rise → euphoria → turn → fall → lesson) told by the speaker; history of a technology, a market, a company or an idea; \"this already happened before\" lessons; 60–100 s Reels with maxduration, and history chapters in long form",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/documentario-narrado.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#041117",
+      "#07191F",
+      "#0C3039",
+      "#1A4D5A",
+      "#33473B",
+      "#22322B",
+      "#141F1B",
+      "#F2CF60",
+      "#E5AB42",
+      "#CA995C",
+      "#FFF3C8",
+      "#C2661B",
+      "#F3EAD7",
+      "#952E2F",
+      "#C4423A",
+      "#FF6B5B",
+      "#E9DFC9",
+      "#1B1712"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Ocean / cold background",
+        "colors": [
+          "#041117",
+          "#07191F",
+          "#0C3039",
+          "#1A4D5A"
+        ]
+      },
+      {
+        "role": "Land on the globe",
+        "colors": [
+          "#33473B",
+          "#22322B",
+          "#141F1B"
+        ]
+      },
+      {
+        "role": "Lights and gold (rings, routes, numerals)",
+        "colors": [
+          "#F2CF60",
+          "#E5AB42",
+          "#CA995C"
+        ]
+      },
+      {
+        "role": "Amber flash",
+        "colors": [
+          "#FFF3C8",
+          "#F2CF60",
+          "#E5AB42",
+          "#C2661B"
+        ]
+      },
+      {
+        "role": "Ivory (titles, captions)",
+        "colors": [
+          "#F3EAD7"
+        ]
+      },
+      {
+        "role": "Conflict (stamps, retracted routes, crash)",
+        "colors": [
+          "#952E2F",
+          "#C4423A",
+          "#FF6B5B"
+        ]
+      },
+      {
+        "role": "Paper and ink (era objects)",
+        "colors": [
+          "#E9DFC9",
+          "#1B1712"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#041117",
+      "accent": "#F2CF60",
+      "paper": "#F2CF60",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, google/fonts; not in the kit: download the TTFs with their OFL.txt into the cut and copy them to composition/assets/):"
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Ocean / cold background | #041117, #07191f, #0c3039, highlight #1a4d5a | | Land on the globe | #33473b → #22322b → #141f1b; coast rgba(200,236,240,.42); atmosphere rgba(90,190,205,.38) | | Lights and gold (rings, routes, numerals) | #f2cf60, #e5ab42, #ca995c | | Amber flash | #fff3c8 → #f2cf60 → #e5ab42 → #c2661b | | Ivory (titles, captions) | #f3ead7 | | Conflict (stamps, retracted routes, crash) | #952e2f, #c4423a, #ff6b5b | | Paper and ink (era objects) | #e9dfc9 / #1b1712 | The colour signature is warm past against cold map: amber oil paintings and paper against the petrol-blue globe. Grade the paintings by mood with a tint layer (warm, cool, storm, cold), never by changing the painting style. Fonts (OFL, google/fonts; not in the kit: download the TTFs with their OFL.txt into the cut and copy them to composition/assets/): - Cinzel 700: years, roman numerals, main title, gold labels (engraved Roman capitals); - Cormorant Garamond Italic 600: card titles, the CTA question, poetic labels (\"economic\"); - Barlow Condensed 600/800: captions (600), map labels in upper case and fact notes (800); - an era display face for period objects only (e.g. Abril Fatface for newspaper headlines) and IBM Plex Mono (kit) for typed documents. No Playfair Display and no Fraunces (they belong to documentario).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Georgia"
+  },
+  "visualTreatment": "documentary",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Frame 0 in a burst",
+    "The reveal spoken dry",
+    "The main title",
+    "Dated cards",
+    "Whip into the globe",
+    "Lights at the word",
+    "Routes that act out the verb",
+    "Paintings in parallax",
+    "Documentary notes",
+    "Silence → impact → reveal",
+    "The payoff on the planet",
+    "The lesson",
+    "The loop"
+  ],
+  "candidateEffects": [
+    "parallax-2p5d"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E4",
+      "need": "modelo/mapa de profundidade"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

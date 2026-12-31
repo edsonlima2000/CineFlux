@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "documentario",
+  "taskId": "ST16",
+  "name": "Documentário (cinematic mini-documentary)",
+  "family": "fixed-style",
+  "bestFor": "personal stories, career or company journeys, \"how I got here\" testimonies and calm, reflective advice with a turn and a caveat",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/documentario.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#000000",
+      "#E2B866",
+      "#F7D993",
+      "#F0CF87",
+      "#F3D58E",
+      "#F6EFE1",
+      "#FBF6EC",
+      "#EFE6D2",
+      "#C9BEA8",
+      "#7C3026",
+      "#2A1712",
+      "#CDC6B9",
+      "#E8E2D6",
+      "#FFFFFF",
+      "#FFF3DC",
+      "#F3DCAA",
+      "#D9D2C5"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Bars, stage",
+        "colors": [
+          "#000000"
+        ]
+      },
+      {
+        "role": "Aged gold (rules, underlines, labels, outline)",
+        "colors": [
+          "#E2B866"
+        ]
+      },
+      {
+        "role": "Pale gold (map label, arc, button fill, dot)",
+        "colors": [
+          "#F7D993",
+          "#F0CF87",
+          "#F3D58E"
+        ]
+      },
+      {
+        "role": "Ivory (titles, date, quote)",
+        "colors": [
+          "#F6EFE1",
+          "#FBF6EC"
+        ]
+      },
+      {
+        "role": "Paper",
+        "colors": [
+          "#EFE6D2",
+          "#C9BEA8",
+          "#7C3026",
+          "#2A1712"
+        ]
+      },
+      {
+        "role": "Subtitle: upcoming / spoken / active",
+        "colors": [
+          "#CDC6B9",
+          "#E8E2D6",
+          "#FFFFFF"
+        ]
+      },
+      {
+        "role": "Light points",
+        "colors": [
+          "#FFF3DC",
+          "#F3DCAA"
+        ]
+      },
+      {
+        "role": "Credits sub-line",
+        "colors": [
+          "#D9D2C5"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#000000",
+      "accent": "#E2B866",
+      "paper": "#E2B866",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, from the google/fonts repository; copy into composition/assets/ with their OFL.txt):",
+      "@font-face{font-family:Playfair;src:url('assets/PlayfairDisplay-VF.ttf');font-weight:400 900;font-display:block}",
+      "@font-face{font-family:Playfair;src:url('assets/PlayfairDisplay-Italic-VF.ttf');font-weight:400 900;font-style:italic;font-display:block}",
+      "@font-face{font-family:Fraunces;src:url('assets/Fraunces-VF.ttf');font-weight:100 900;font-display:block}",
+      ".cn{font:500 30px/1 Fraunces,serif;letter-spacing:.32em;text-transform:uppercase;color:#e2b866}",
+      ".ct{font:italic 500 70px/1.12 Playfair,serif;color:#f6efe1;margin-top:12px}"
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Bars, stage | #000000 | | Aged gold (rules, underlines, labels, outline) | #e2b866 | | Pale gold (map label, arc, button fill, dot) | #f7d993, #f0cf87, #f3d58e | | Ivory (titles, date, quote) | #f6efe1, map labels #fbf6ec | | Paper | #efe6d2, grid #c9bea8, header strip oxblood #7c3026, rings #2a1712 | | Subtitle: upcoming / spoken / active | #cdc6b9 / #e8e2d6 / #ffffff | | Light points | core #fff3dc, glow rgba(255,196,110,.42); links #f3dcaa at 55 % | | Credits sub-line | #d9d2c5 | Fonts (OFL, from the google/fonts repository; copy into composition/assets/ with their OFL.txt): - Playfair Display: ofl/playfairdisplay/PlayfairDisplay-VF.ttf and PlayfairDisplay-Italic-VF.ttf. Italic 500 for chapter titles, the big date, map labels, the quote and the credits question. - Fraunces: ofl/fraunces/Fraunces-VF.ttf (+ Italic). Subtitles (430, opsz 72, SOFT 30), chapter labels (500, uppercase, letter-spacing:.32em), button text and credit sub-lines. css @font-face{font-family:Playfair;src:url('assets/PlayfairDisplay-VF.ttf');font-weight:400 900;font-display:block} @font-face{font-family:Playfair;src:url('assets/PlayfairDisplay-Italic-VF.ttf');font-weight:400 900;font-style:italic;font-display:block} @font-face{font-family:Fraunces;src:url('assets/Fraunces-VF.ttf');font-weight:100 900;font-display:block} .cn{font:500 30px/1 Fraunces,serif;letter-spacing:.32em;text-transform:uppercase;color:#e2b866} .ct{font:italic 500 70px/1.12 Playfair,serif;color:#f6efe1;margin-top:12px} .chap{position:absolute;left:0;top:318px;width:1080px;text-align:center;opacity:0}",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Georgia"
+  },
+  "visualTreatment": "documentary",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Letterbox frame",
+    "Chapter system",
+    "Documentary subtitles",
+    "Two-camera grammar",
+    "Thin overlays on the image",
+    "Film texture",
+    "Pull-quote card",
+    "Rolling end credits as CTA",
+    "Organic sound"
+  ],
+  "candidateEffects": [
+    "kinetic-captions",
+    "animated-cards"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

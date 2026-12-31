@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "vox",
+  "taskId": "ST49",
+  "name": "Vox (explainer documentary in monochrome)",
+  "family": "fixed-style",
+  "bestFor": "a short story with a reveal or a fact that sounds surprising (a date, an origin, \"it all runs on the same thing\"); history of a technology or an idea told in 25–60 s; explanations where the speaker narrates and the picture illustrates every sentence",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/vox.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#F4F1EA",
+      "#171512",
+      "#E8E5DF",
+      "#F3EFE6",
+      "#F1EBDF",
+      "#EFE4D0"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Light ink (captions and line art on stills)",
+        "colors": [
+          "#F4F1EA"
+        ]
+      },
+      {
+        "role": "Dark ink (captions and line art on paper)",
+        "colors": [
+          "#171512"
+        ]
+      },
+      {
+        "role": "Paper",
+        "colors": [
+          "#E8E5DF",
+          "#F3EFE6",
+          "#F1EBDF"
+        ]
+      },
+      {
+        "role": "Warm tone over stills",
+        "colors": [
+          "#EFE4D0"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#171512",
+      "accent": "#F4F1EA",
+      "paper": "#F4F1EA",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL): Instrument Serif Italic (captions and key words; regular for the card numbers and the label date), installed by setup.sh; Geist 600 for the Follow pill only. Small words 66 px, key word 120–230 px fitted to 860 px with the real TTF."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Light ink (captions and line art on stills) | #f4f1ea with 0 2px 16px rgba(0,0,0,.75) | | Dark ink (captions and line art on paper) | #171512 | | Paper | #e8e5df (generated texture), card #f3efe6, photo border #f1ebdf | | Warm tone over stills | #efe4d0, multiply, opacity 0.5 (bridges grey stills and cream paper) | | The only colour | the gilded frame of the CTA (saturate(.7)) | Fonts (OFL): Instrument Serif Italic (captions and key words; regular for the card numbers and the label date), installed by setup.sh; Geist 600 for the Follow pill only. Small words 66 px, key word 120–230 px fitted to 860 px with the real TTF.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Georgia"
+  },
+  "visualTreatment": "collage",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Frame 0 is already a still in push-in",
+    "Captions revealed word by word",
+    "Blur dissolve between scenes",
+    "White line art drawn on its word",
+    "The hand-drawn ellipse",
+    "Paper collage",
+    "The speaker as a taped photograph",
+    "Museum label CTA"
+  ],
+  "candidateEffects": [
+    "kinetic-captions",
+    "digital-punch-in",
+    "title-zoom",
+    "animated-cards",
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "auditorio",
+  "taskId": "ST05",
+  "name": "Auditório (TV quiz show)",
+  "family": "fixed-style",
+  "bestFor": "remarketing ads with a \"Learn more\" CTA whose speech answers the most common objections or questions one by one (\"three questions people ask about…\", \"first… second… third…\"); each answer is a round of a TV quiz show with a scoreboard",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/auditorio.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#3A0610",
+      "#7C1022",
+      "#FFC53D",
+      "#FFF1B8",
+      "#E0A83A",
+      "#0B22C9",
+      "#2F5BFF",
+      "#6FD7FF",
+      "#18D26A",
+      "#0A0407"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Velvet",
+        "colors": [
+          "#3A0610",
+          "#7C1022"
+        ]
+      },
+      {
+        "role": "Gold / bulbs",
+        "colors": [
+          "#FFC53D",
+          "#FFF1B8",
+          "#E0A83A"
+        ]
+      },
+      {
+        "role": "Question panels",
+        "colors": [
+          "#0B22C9",
+          "#2F5BFF",
+          "#6FD7FF"
+        ]
+      },
+      {
+        "role": "Correct",
+        "colors": [
+          "#18D26A"
+        ]
+      },
+      {
+        "role": "Disc behind host",
+        "colors": [
+          "#0A0407"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#0B22C9",
+      "accent": "#FFC53D",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): Bebas Neue (marquee, cards, chips), Anton (captions), Inter (micro text). Icons: Lucide (bell, check, x, play, code, bot, folder, pointer, door-open)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Velvet | #3a0610 → #7c1022 | | Gold / bulbs | #ffc53d / #fff1b8, trims #e0a83a | | Question panels | electric blue #0b22c9 → #2f5bff, border #6fd7ff | | Correct | green #18d26a | | Disc behind host | #0a0407 | | Caption box | rgba(22,4,10,.95) with gold top rule | Fonts (OFL, in the kit): Bebas Neue (marquee, cards, chips), Anton (captions), Inter (micro text). Icons: Lucide (bell, check, x, play, code, bot, folder, pointer, door-open).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "stage",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Frame 0",
+    "Round change",
+    "Question card",
+    "A/B options",
+    "Proof screen",
+    "✓ chips and a growing \"YOU TAKE\" checklist",
+    "Doors open for the CTA",
+    "Dark disc with a bulb ring"
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "manual-de-montagem",
+  "taskId": "ST28",
+  "name": "Manual de montagem (assembly manual, blueprint)",
+  "family": "fixed-style",
+  "bestFor": "paid-traffic ads with a \"Learn more\" CTA (cold audiences) about systems, products or methods made of reusable parts (\"every project needs the same pieces\", \"this one already has all of them\"); the product becomes a numbered kit on a technical blueprint sheet",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/manual-de-montagem.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#0F3F95",
+      "#0A2C6E",
+      "#1B5CC0",
+      "#FFD84D",
+      "#4ADE80"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Blueprint paper",
+        "colors": [
+          "#0F3F95",
+          "#0A2C6E",
+          "#1B5CC0"
+        ]
+      },
+      {
+        "role": "Highlight",
+        "colors": [
+          "#FFD84D"
+        ]
+      },
+      {
+        "role": "Real-time dot",
+        "colors": [
+          "#4ADE80"
+        ]
+      },
+      {
+        "role": "Caption tag",
+        "colors": [
+          "#0A2C6E"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#0F3F95",
+      "accent": "#0F3F95",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): Anton for titles and part labels, B612 Mono for technical annotations (cockpit-legible mono), Inter for supporting text. Icons: Lucide (user-plus, shield, kanban, layout-dashboard, file-bar-chart, bot, lock, database, ruler, package, check, copy)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Blueprint paper | #0f3f95 → #0a2c6e, central glow #1b5cc0 | | Fine grid | white 6 %, every 30 px | | Major grid | white 14 %, every 150 px | | Lines, outlines, dimension arrows | white | | Highlight | yellow #ffd84d | | Real-time dot | green #4ade80 | | Caption tag | #0a2c6e, white border, yellow corner ticks | Fonts (OFL, in the kit): Anton for titles and part labels, B612 Mono for technical annotations (cockpit-legible mono), Inter for supporting text. Icons: Lucide (user-plus, shield, kanban, layout-dashboard, file-bar-chart, bot, lock, database, ruler, package, check, copy).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "diagram",
+  "visualFamily": "diagram",
+  "signatureMoves": [
+    "Exploded parts at frame 0",
+    "Parts list with snap",
+    "Same parts, three projects",
+    "Rulers being consumed",
+    "Assembly",
+    "Title block stamp",
+    "Diagrams in white line work",
+    "Specification sheet",
+    "Kit box"
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

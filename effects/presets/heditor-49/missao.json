@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "missao",
+  "taskId": "ST30",
+  "name": "Missão (open-world game homage)",
+  "family": "fixed-style",
+  "bestFor": "life/career talks with a journey, a \"what it is vs what people think it is\" turn and a list of earned attributes (goals, routines, priorities, definitions of success)",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/missao.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#07031A",
+      "#0D0526",
+      "#1D0A3E",
+      "#4A1262",
+      "#9C1F6E",
+      "#E8365F",
+      "#FF6A45",
+      "#FFA24A",
+      "#FFD27A",
+      "#2BB7B0",
+      "#13808D",
+      "#0A4D63",
+      "#062A3D",
+      "#04121F",
+      "#FFF2B0",
+      "#FFC35A",
+      "#FF7A3D",
+      "#12051F",
+      "#1B0A2F",
+      "#FF8FB8",
+      "#FF2BD6",
+      "#FF8AE6",
+      "#0B1430",
+      "#1D2B55",
+      "#FFC94A",
+      "#FFD24A",
+      "#FFF6C8",
+      "#FF9A2E",
+      "#39FF88",
+      "#9FFFC4",
+      "#FF2747",
+      "#5FF7EA",
+      "#D4002F",
+      "#0B0B12",
+      "#C2006B",
+      "#5C0033"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Sky gradient (top → horizon)",
+        "colors": [
+          "#07031A",
+          "#0D0526",
+          "#1D0A3E",
+          "#4A1262",
+          "#9C1F6E",
+          "#E8365F",
+          "#FF6A45",
+          "#FFA24A",
+          "#FFD27A"
+        ]
+      },
+      {
+        "role": "Sea",
+        "colors": [
+          "#2BB7B0",
+          "#13808D",
+          "#0A4D63",
+          "#062A3D",
+          "#04121F"
+        ]
+      },
+      {
+        "role": "Sun core",
+        "colors": [
+          "#FFF2B0",
+          "#FFC35A",
+          "#FF7A3D"
+        ]
+      },
+      {
+        "role": "Silhouettes (palms, skyline, birds)",
+        "colors": [
+          "#12051F",
+          "#1B0A2F",
+          "#FF8FB8"
+        ]
+      },
+      {
+        "role": "Route / accents",
+        "colors": [
+          "#FF2BD6",
+          "#FF8AE6",
+          "#0B1430",
+          "#1D2B55"
+        ]
+      },
+      {
+        "role": "Gold (mission, chips, banner)",
+        "colors": [
+          "#FFC94A",
+          "#FFD24A",
+          "#FFF6C8",
+          "#FF9A2E"
+        ]
+      },
+      {
+        "role": "Money HUD",
+        "colors": [
+          "#39FF88",
+          "#9FFFC4",
+          "#FF2747"
+        ]
+      },
+      {
+        "role": "Cyan nickname / icons",
+        "colors": [
+          "#5FF7EA"
+        ]
+      },
+      {
+        "role": "Breaking-news tag",
+        "colors": [
+          "#D4002F",
+          "#0B0B12",
+          "#C2006B"
+        ]
+      },
+      {
+        "role": "Caption active block",
+        "colors": [
+          "#C2006B",
+          "#5C0033"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#07031A",
+      "accent": "#12051F",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, SIL OFL 1.1):",
+      "Anton (Anton-Regular.ttf, in the kit) — names, mission titles, chips, drop title, banner. Condensed and heavy = \"trailer title\" without any game typeface.",
+      "Pacifico — script for the nickname, app name, radio station and banner subtitle. Not in the kit: download Pacifico-Regular.ttf from google/fonts ofl/pacifico into composition/assets and ship its OFL.txt. Fallback already in the kit: Caveat (Caveat-VF.ttf, weight 700), less neon-sign but acceptable."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Sky gradient (top → horizon) | #07031a 0 · #0d0526 220 · #1d0a3e 300 · #4a1262 520 · #9c1f6e 760 · #e8365f 930 · #ff6a45 1060 · #ffa24a 1180 · #ffd27a 1290 | | Sea | #2bb7b0 → #13808d → #0a4d63 → #062a3d → #04121f | | Sun core | #fff2b0 → #ffc35a → #ff7a3d (banded by a stripe mask) | | Silhouettes (palms, skyline, birds) | #12051f, #1b0a2f; lit windows #ff8fb8 at .55 | | HUD glass | linear-gradient(160deg, rgba(18,8,46,.96), rgba(8,4,26,.95)), 2 px border rgba(255,255,255,.22), radius 26 | | Route / accents | magenta #ff2bd6, ghost route #ff8ae6, map ground #0b1430, roads #1d2b55 | | Gold (mission, chips, banner) | #ffc94a, #ffd24a, banner text gradient #fff6c8 → #ffd24a → #ff9a2e | | Money HUD | #39ff88, label #9fffc4; turn state #ff2747 | | Cyan nickname / icons | #5ff7ea | | Breaking-news tag | #d4002f on white band, ink #0b0b12, sub-line #c2006b | | Caption active block | #c2006b with 0 6px 0 #5c0033 shadow | Fonts (google/fonts, SIL OFL 1.1): - Anton (Anton-Regular.ttf, in the kit) — names, mission titles, chips, drop title, banner. Condensed and heavy = \"trailer title\" without any game typeface. - Inter (Inter-VF.ttf, in the kit) weight 800 — captions, HUD labels, phone UI. - Pacifico — script for the nickname, app name, radio station and banner subtitle. Not in the kit: download Pacifico-Regular.ttf from google/fonts ofl/pacifico into composition/assets and ship its OFL.txt. Fallback already in the kit: Caveat (Caveat-VF.ttf, weight 700), less neon-sign but acceptable. - Bebas Neue (BebasNeue-Regular.ttf) is a valid alternative for chips if Anton feels too heavy. - Lucide (ISC): target, check, flag, navigation, message-circle, briefcase, banknote, scissors, radio, heart-pulse, sun, heart, presentation, cpu, star, flame, send, bookmark, signal, wifi, battery-full, chevron-left, pointer, sparkles. Check glyphs before relying on them: Anton has no ≠ (it renders as =), so draw it (snippet below).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "game",
+  "visualFamily": "card",
+  "signatureMoves": [
+    "Viral clip in an in-world phone",
+    "Zoom slam → freeze-frame character intro",
+    "Mission card + GPS minimap",
+    "Money / inventory HUD that is never a number",
+    "Drop title \"X ≠ Y\"",
+    "Stats screen",
+    "Radio-station card",
+    "Mission-complete banner",
+    "Sunset world that moves on its own"
+  ],
+  "candidateEffects": [
+    "digital-punch-in",
+    "title-zoom",
+    "animated-cards"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "CineFlux Roteiro"
+  short_description: "Escreva falas naturais para vídeo"
+  default_prompt: "Use $cineflux-roteiro para criar ou revisar um roteiro falado."
+policy:
+  allow_implicit_invocation: true

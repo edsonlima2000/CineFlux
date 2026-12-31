@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "cinema",
+  "taskId": "ST12",
+  "name": "Cinema",
+  "family": "fixed-style",
+  "bestFor": "argument-driven talking heads (myth vs. reality, then vs. now, problem → shift) that need one visual metaphor per beat",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/cinema.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#050A14",
+      "#081626",
+      "#10304A",
+      "#EDC580",
+      "#F5C66B",
+      "#FFD84D",
+      "#000000",
+      "#7DD3FC",
+      "#F4F8FB",
+      "#9FB3C8",
+      "#FF3D57",
+      "#FF4D5E",
+      "#34D399",
+      "#7DFFB0"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Base / deep",
+        "colors": [
+          "#050A14",
+          "#081626"
+        ]
+      },
+      {
+        "role": "Background glow",
+        "colors": [
+          "#10304A"
+        ]
+      },
+      {
+        "role": "Brand gold (border, accents)",
+        "colors": [
+          "#EDC580"
+        ]
+      },
+      {
+        "role": "Caption active (text mode)",
+        "colors": [
+          "#F5C66B"
+        ]
+      },
+      {
+        "role": "Caption active (pill mode)",
+        "colors": [
+          "#FFD84D",
+          "#000000"
+        ]
+      },
+      {
+        "role": "Cyan accent",
+        "colors": [
+          "#7DD3FC"
+        ]
+      },
+      {
+        "role": "Text / muted",
+        "colors": [
+          "#F4F8FB",
+          "#9FB3C8"
+        ]
+      },
+      {
+        "role": "Negative / stamp",
+        "colors": [
+          "#FF3D57",
+          "#FF4D5E"
+        ]
+      },
+      {
+        "role": "Positive",
+        "colors": [
+          "#34D399",
+          "#7DFFB0"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#10304A",
+      "accent": "#EDC580",
+      "paper": "#F5C66B",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, OFL): Anton for headlines, captions, stamps and badges; Geist 300/700 for UI text inside panels, chats and the profile card; VT323 only inside the flashback (OSD, terminal checklist, year counter). Icons: Lucide (ISC) through rk.ensureicons([...]), for example user-round, heart, check, x, database, workflow, layers, bot, message-circle, thumbs-up, equal-not, pointer, trophy, crown, flag."
+    ],
+    "identityExcerpt": "| Role | Present world | Flashback world | |---|---|---| | Base / deep | #050a14, #081626 | #0b0610, #1d0b22 | | Background glow | #10304a (radial at 50 % 32 %) | #3a1236 | | Grid lines | rgba(125,211,252,.20) 2 px, 120 px cells | rgba(255,120,200,.30) / rgba(255,170,90,.30) 3 px | | Brand gold (border, accents) | #edc580 | #ffb35c amber | | Caption active (text mode) | #f5c66b | same | | Caption active (pill mode) | pill #ffd84d, text #000000 | same | | Cyan accent | #7dd3fc | #2ee6ff (chromatic offset) | | Text / muted | #f4f8fb / #9fb3c8 | #ffe3b8 CRT text, #ffd08a years | | Negative / stamp | #ff3d57, #ff4d5e | same | | Positive | #34d399, #7dffb0 | #7dffb0 | Fonts (google/fonts, OFL): Anton for headlines, captions, stamps and badges; Geist 300/700 for UI text inside panels, chats and the profile card; VT323 only inside the flashback (OSD, terminal checklist, year counter). Icons: Lucide (ISC) through rk.ensureicons([...]), for example user-round, heart, check, x, database, workflow, layers, bot, message-circle, thumbs-up, equal-not, pointer, trophy, crown, flag.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "cinematic",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Frame-0 hook.",
+    "Live camera card with two states.",
+    "One metaphor per beat, with an action.",
+    "World switch on a change of era or thesis.",
+    "Freeze before the key question.",
+    "Kinetic captions.",
+    "Living background.",
+    "Hits on the stressed words only.",
+    "Social CTA as a mini-scene."
+  ],
+  "candidateEffects": [
+    "kinetic-captions",
+    "animated-cards"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

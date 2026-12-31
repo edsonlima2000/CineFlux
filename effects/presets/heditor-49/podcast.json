@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "podcast",
+  "taskId": "ST33",
+  "name": "Podcast (talk show with karaoke captions)",
+  "family": "fixed-style",
+  "bestFor": "opinion, advice and soft-skill clips where one speaker talks straight to camera and the speech has 2–4 listable points",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/podcast.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#FF5B35",
+      "#7A2FF0",
+      "#E8287F",
+      "#FF9A1F",
+      "#2A0838",
+      "#111111",
+      "#000000",
+      "#FFE14D",
+      "#5FF3FF",
+      "#FF9BE6",
+      "#3DFF8F",
+      "#FF2D3D",
+      "#E1001F",
+      "#F4EAD7"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Home set (coral)",
+        "colors": [
+          "#FF5B35"
+        ]
+      },
+      {
+        "role": "Segment 1 / CTA (purple)",
+        "colors": [
+          "#7A2FF0"
+        ]
+      },
+      {
+        "role": "Segment 2 (magenta)",
+        "colors": [
+          "#E8287F"
+        ]
+      },
+      {
+        "role": "Segment 3 (amber)",
+        "colors": [
+          "#FF9A1F"
+        ]
+      },
+      {
+        "role": "Plum (shadows, ceiling, bars, halftone)",
+        "colors": [
+          "#2A0838"
+        ]
+      },
+      {
+        "role": "Ink",
+        "colors": [
+          "#111111",
+          "#000000"
+        ]
+      },
+      {
+        "role": "Phrase colours (karaoke, stickers)",
+        "colors": [
+          "#FFE14D",
+          "#5FF3FF",
+          "#FF9BE6"
+        ]
+      },
+      {
+        "role": "Mint (positive)",
+        "colors": [
+          "#3DFF8F"
+        ]
+      },
+      {
+        "role": "ON AIR red / pen red",
+        "colors": [
+          "#FF2D3D",
+          "#E1001F"
+        ]
+      },
+      {
+        "role": "Paper",
+        "colors": [
+          "#F4EAD7"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#2A0838",
+      "accent": "#FF5B35",
+      "paper": "#F4EAD7",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, OFL; download them, keep the OFL text next to each file, and check that the speech's glyphs exist, e.g. accents and ?; none of these has →):"
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Home set (coral) | #ff5b35 | | Segment 1 / CTA (purple) | #7a2ff0 | | Segment 2 (magenta) | #e8287f | | Segment 3 (amber) | #ff9a1f | | Plum (shadows, ceiling, bars, halftone) | #2a0838 | | Ink | #111111, pure black #000000 for text on light blocks | | Phrase colours (karaoke, stickers) | yellow #ffe14d, cyan #5ff3ff, pink #ff9be6 | | Mint (positive) | #3dff8f | | ON AIR red / pen red | #ff2d3d / #e1001f | | Paper | #f4ead7 | Set texture: a slowly rotating sunburst (repeating-conic-gradient, cream #fff4d6 rays at 16% opacity, +42° over the whole clip) and plum halftone dots (2.3 px every 22 px, 22% opacity, masked to the top and bottom thirds). Fonts (google/fonts, OFL; download them, keep the OFL text next to each file, and check that the speech's glyphs exist, e.g. accents and ?; none of these has →): - Bebas Neue (ofl/bebasneue/BebasNeue-Regular.ttf): karaoke. - Anton (kit): signs, slot cards, stickers, CTA. - DM Serif Display (ofl/dmserifdisplay/DMSerifDisplay-Regular.ttf): magazine letters. - Caveat (ofl/caveat/Caveat-VF.ttf): handwritten pen note. - Geist (kit): small UI text (handle, \"answer in the comments\").",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "broadcast",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Tilted camera print",
+    "ON AIR sign",
+    "Real-voice waveform",
+    "Drawn podcast mic",
+    "Giant karaoke",
+    "Segment bumpers",
+    "Magazine cut-out turn",
+    "Guest two-shot",
+    "\"Next episode\" CTA"
+  ],
+  "candidateEffects": [
+    "kinetic-captions",
+    "newspaper-headline",
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

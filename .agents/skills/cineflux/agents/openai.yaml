@@ -1,0 +1,6 @@
+interface:
+  display_name: "CineFlux"
+  short_description: "Edite vídeos com o fluxo local CineFlux"
+  default_prompt: "Use $cineflux para editar um vídeo no meu estilo."
+policy:
+  allow_implicit_invocation: true

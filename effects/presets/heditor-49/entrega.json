@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "entrega",
+  "taskId": "ST18",
+  "name": "Entrega (order tracking, delivered right now)",
+  "family": "fixed-style",
+  "bestFor": "remarketing ads with a \"Learn more\" CTA whose speech is about instant access (\"what happens when you sign up?\", \"you get access right away\", \"everything is unlocked\") followed by a list of what is included; the sign-up becomes an order tracked in a delivery app",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/entrega.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#0C2A2C",
+      "#071618",
+      "#11393B",
+      "#0B1416",
+      "#10201F",
+      "#D8F44A",
+      "#F6F4EE",
+      "#5B6A67",
+      "#1A7F5A",
+      "#C9955B",
+      "#FF5F57",
+      "#FEBC2E",
+      "#FFB547"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Night map",
+        "colors": [
+          "#0C2A2C",
+          "#071618",
+          "#11393B",
+          "#0B1416",
+          "#10201F"
+        ]
+      },
+      {
+        "role": "Highlight (delivered, active word, seals, route)",
+        "colors": [
+          "#D8F44A"
+        ]
+      },
+      {
+        "role": "App cards",
+        "colors": [
+          "#F6F4EE",
+          "#5B6A67"
+        ]
+      },
+      {
+        "role": "Delivered green (stage dots)",
+        "colors": [
+          "#1A7F5A"
+        ]
+      },
+      {
+        "role": "Kraft box",
+        "colors": [
+          "#C9955B"
+        ]
+      },
+      {
+        "role": "Window bars",
+        "colors": [
+          "#FF5F57",
+          "#FEBC2E",
+          "#FFB547"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#0C2A2C",
+      "accent": "#D8F44A",
+      "paper": "#D8F44A",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): Anton (titles, captions), Geist (app UI), JetBrains Mono (window bars). Icons: Lucide (truck, map-pin, package, package-open, check, play, code, workflow, file-text, pointer)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Night map | petrol #0c2a2c → #071618, streets #11393b, panels #0b1416 / #10201f | | Highlight (delivered, active word, seals, route) | lime #d8f44a | | App cards | #f6f4ee, labels #5b6a67 | | Delivered green (stage dots) | #1a7f5a | | Kraft box | #c9955b | | Window bars | traffic lights #ff5f57 #febc2e, accent #ffb547 | Fonts (OFL, in the kit): Anton (titles, captions), Geist (app UI), JetBrains Mono (window bars). Icons: Lucide (truck, map-pin, package, package-open, check, play, code, workflow, file-text, pointer).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "tracking",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Tracking card at frame 0",
+    "Stages tick on spoken words",
+    "Jump to delivered",
+    "Proof windows",
+    "Unboxing",
+    "Close shot blocks",
+    "Route that advances"
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout",
+    "svg-motion"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

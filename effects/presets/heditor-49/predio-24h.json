@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "predio-24h",
+  "taskId": "ST35",
+  "name": "Prédio 24h (isometric company, day and night)",
+  "family": "fixed-style",
+  "bestFor": "paid-traffic ads with a \"Learn more\" CTA about automation, AI agents or infrastructure that runs a whole operation around the clock (departments, servers, shared data, \"24 hours\"); the company becomes an isometric scale model with a day/night cycle",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/predio-24h.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#2A9D8F",
+      "#7FD6C4",
+      "#FFF1D6",
+      "#17635B",
+      "#F7E6C4",
+      "#A6E3CF",
+      "#E9D2A8",
+      "#FF7A5C",
+      "#1D1B4F"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Building left / right / top",
+        "colors": [
+          "#2A9D8F",
+          "#7FD6C4",
+          "#FFF1D6"
+        ]
+      },
+      {
+        "role": "Edges",
+        "colors": [
+          "#17635B"
+        ]
+      },
+      {
+        "role": "Base, lawn, road",
+        "colors": [
+          "#F7E6C4",
+          "#A6E3CF",
+          "#E9D2A8"
+        ]
+      },
+      {
+        "role": "Roof, accent trees",
+        "colors": [
+          "#FF7A5C"
+        ]
+      },
+      {
+        "role": "Data lines / agent pulse",
+        "colors": [
+          "#7FD6C4"
+        ]
+      },
+      {
+        "role": "Seals",
+        "colors": [
+          "#FF7A5C"
+        ]
+      },
+      {
+        "role": "Desk / caption border",
+        "colors": [
+          "#1D1B4F"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#2A9D8F",
+      "accent": "#FF7A5C",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (OFL, in the kit): Fredoka 700 for plaques, chips and captions (toy-model friendliness), Geist for the phone UI, JetBrains Mono for technical tags (VPS, DB). Icons: Lucide (headset, clapperboard, pen-line, lightbulb, megaphone, server, database, bot, clock, sun, moon, door-open, check)."
+    ],
+    "identityExcerpt": "| Role | Day | Night | |---|---|---| | Building left / right / top | #2a9d8f / #7fd6c4 / #fff1d6 | #2c2e7c / #3f43a6 / #565bc8 | | Edges | #17635b | #17184a | | Base, lawn, road | #f7e6c4, #a6e3cf, #e9d2a8 | #2f3180, #2b5f7a, #3a3c8c | | Roof, accent trees | #ff7a5c | #c9496a | | Lit windows | — | #ffd84d with glow | | Data lines / agent pulse | mint #7fd6c4 | mint | | Seals | coral #ff7a5c | coral | | Desk / caption border | indigo #1d1b4f | | Fonts (OFL, in the kit): Fredoka 700 for plaques, chips and captions (toy-model friendliness), Geist for the phone UI, JetBrains Mono for technical tags (VPS, DB). Icons: Lucide (headset, clapperboard, pen-line, lightbulb, megaphone, server, database, bot, clock, sun, moon, door-open, check).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Courier New"
+  },
+  "visualTreatment": "architecture",
+  "visualFamily": "screen",
+  "signatureMoves": [
+    "Frame-0 night proof",
+    "Phone flies into the building",
+    "End-to-end spine",
+    "Floor by floor",
+    "24-hour orbit",
+    "Cutaway to the server room",
+    "Shared data",
+    "Payoff plaque",
+    "Blueprint → neighbourhood",
+    "Second tower"
+  ],
+  "candidateEffects": [
+    "orbit-animation",
+    "animated-cards"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

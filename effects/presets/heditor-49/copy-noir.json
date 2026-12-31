@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "copy-noir",
+  "taskId": "ST14",
+  "name": "Copy noir (faceless direct-response ad in noir)",
+  "family": "fixed-style",
+  "bestFor": "paid-ad scripts with a contrarian hook and an argument that can be told in pictures (an excuse reframed, \"the problem was never X\", a new mechanism with a name, an analogy or a parable with a concrete object, three examples in a row), remarketing with a spoken reason to act now, offers with a \"Learn more\" button; 45–110 s of dense speech (≥ 38 words in the first 15 s)",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/copy-noir.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#050505",
+      "#F5F5F2",
+      "#FF2B2B",
+      "#19E36B",
+      "#FF3D9A",
+      "#38B6FF",
+      "#F2F2F2",
+      "#BDBDBD",
+      "#0A0A0A"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Ground",
+        "colors": [
+          "#050505"
+        ]
+      },
+      {
+        "role": "Ink",
+        "colors": [
+          "#F5F5F2"
+        ]
+      },
+      {
+        "role": "Accent: pain, claim",
+        "colors": [
+          "#FF2B2B"
+        ]
+      },
+      {
+        "role": "Accent: money (spoken and approved only)",
+        "colors": [
+          "#19E36B"
+        ]
+      },
+      {
+        "role": "Accent: the pivot (\"the reason\", \"the secret\")",
+        "colors": [
+          "#FF3D9A"
+        ]
+      },
+      {
+        "role": "Accent: desire, the client's world",
+        "colors": [
+          "#38B6FF"
+        ]
+      },
+      {
+        "role": "Inverted card",
+        "colors": [
+          "#F2F2F2",
+          "#BDBDBD",
+          "#0A0A0A"
+        ]
+      },
+      {
+        "role": "Overlay",
+        "colors": [
+          "#FF2B2B"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#050505",
+      "accent": "#FF2B2B",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts: Anton (cards, captions, numbers; caps), Geist 300 caps with letter-spacing: .14em (the thin wide label line), Geist 800 for the CTA button. Card words 120–170 px fitted to 900 px with the real TTF; captions on stills 84–100 px; label line 52–64 px."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Ground | #050505 (cards), stills graded to crushed blacks | | Ink | #f5f5f2, shadow 0 4px 18px rgba(0,0,0,.85) on stills | | Accent: pain, claim | red #ff2b2b (5.3:1 on black) | | Accent: money (spoken and approved only) | green #19e36b | | Accent: the pivot (\"the reason\", \"the secret\") | magenta #ff3d9a | | Accent: desire, the client's world | cyan #38b6ff | | Inverted card | radial #f2f2f2 → #bdbdbd, ink #0a0a0a | | Overlay | REC red #ff2b2b, scanlines white 3 %, grain 0.16, vignette 0.45 | One accent per card and at most two accents in a video (e.g. red + green, or red + cyan when a \"client's world\" section exists). Fonts: Anton (cards, captions, numbers; caps), Geist 300 caps with letter-spacing: .14em (the thin wide label line), Geist 800 for the CTA button. Card words 120–170 px fitted to 900 px with the real TTF; captions on stills 84–100 px; label line 52–64 px. Grades for the stills (in the generation prompt, finished in CSS): surveillance sepia-olive (sepia(.45) saturate(.7) contrast(1.18) brightness(.88)), comic-noir teal and orange, red-and-black monochrome, black and white for a flashback or \"the other timeline\". Keep one grade family per video; the change of grade is a meaning (present ↔ another timeline).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Georgia"
+  },
+  "visualTreatment": "noir",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Frame 0 already moves.",
+    "One image per clause.",
+    "Black type cards.",
+    "The two-weight pair.",
+    "Split frame.",
+    "The mascot.",
+    "Number cards.",
+    "The inverted card.",
+    "Audio vacuum.",
+    "CTA card.",
+    "The plot-twist tail."
+  ],
+  "candidateEffects": [
+    "animated-cards",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

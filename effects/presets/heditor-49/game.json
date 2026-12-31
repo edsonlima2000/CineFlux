@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "id": "game",
+  "taskId": "ST19",
+  "name": "Game (retro RPG)",
+  "family": "fixed-style",
+  "bestFor": "explainers about a process, a tool or a habit that can be told as quests, items, level-ups and combos",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/game.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#0B0B23",
+      "#1D2B53",
+      "#2038EC",
+      "#4F8BFF",
+      "#7EE7FF",
+      "#FFFFFF",
+      "#C2C3C7",
+      "#5F574F",
+      "#FF004D",
+      "#FF77A8",
+      "#FFA300",
+      "#FFD84D",
+      "#00E436",
+      "#008751",
+      "#7E2553",
+      "#AB5236"
+    ],
+    "paletteRoles": [
+      {
+        "role": "K",
+        "colors": [
+          "#0B0B23"
+        ]
+      },
+      {
+        "role": "U",
+        "colors": [
+          "#1D2B53"
+        ]
+      },
+      {
+        "role": "B",
+        "colors": [
+          "#2038EC"
+        ]
+      },
+      {
+        "role": "L",
+        "colors": [
+          "#4F8BFF"
+        ]
+      },
+      {
+        "role": "C",
+        "colors": [
+          "#7EE7FF"
+        ]
+      },
+      {
+        "role": "W",
+        "colors": [
+          "#FFFFFF"
+        ]
+      },
+      {
+        "role": "S",
+        "colors": [
+          "#C2C3C7"
+        ]
+      },
+      {
+        "role": "M",
+        "colors": [
+          "#5F574F"
+        ]
+      },
+      {
+        "role": "R",
+        "colors": [
+          "#FF004D"
+        ]
+      },
+      {
+        "role": "P",
+        "colors": [
+          "#FF77A8"
+        ]
+      },
+      {
+        "role": "O",
+        "colors": [
+          "#FFA300"
+        ]
+      },
+      {
+        "role": "Y",
+        "colors": [
+          "#FFD84D"
+        ]
+      },
+      {
+        "role": "G",
+        "colors": [
+          "#00E436"
+        ]
+      },
+      {
+        "role": "D",
+        "colors": [
+          "#008751"
+        ]
+      },
+      {
+        "role": "V",
+        "colors": [
+          "#7E2553"
+        ]
+      },
+      {
+        "role": "N",
+        "colors": [
+          "#AB5236"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#0B0B23",
+      "accent": "#AB5236",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (google/fonts, OFL): Press Start 2P (ofl/pressstart2p/PressStart2P-Regular.ttf) for titles, HUD,"
+    ],
+    "identityExcerpt": "16-colour, SNES/PICO-like palette (single letters are used in sprite strings): | Key | Hex | Role | |---|---|---| | K | #0b0b23 | night, outlines, hard shadows | | U | #1d2b53 | navy, wipe blocks, dungeon walls | | B | #2038ec | royal blue, camera frame ring | | L | #4f8bff | blue, slot borders | | C | #7ee7ff | cyan, MP, lit slots (never for small text on blue) | | W | #ffffff | text, window borders | | S | #c2c3c7 | silver, controller and padlock sprites | | M | #5f574f | grey, inactive slots | | R | #ff004d | red, stamps, title shadows | | P | #ff77a8 | pink | | O | #ffa300 | orange, XP stripes | | Y | #ffd84d | yellow, active word, headings, Follow button | | G | #00e436 | green, HP, success, \"Following\" check | | D | #008751 | dark green, bar stripes | | V | #7e2553 | purple, dusk sky, spellbook | | N | #ab5236 | brown, paths, shelves | Window fill: linear-gradient(180deg,#2a44ff 0%,#1d34d8 45%,#1424a8 100%). Fonts (google/fonts, OFL): Press Start 2P (ofl/pressstart2p/PressStart2P-Regular.ttf) for titles, HUD, pop-ups, buttons, CTA; VT323 (ofl/vt323/VT323-Regular.ttf) for dialog text and descriptions. No other families. Press Start 2P is roughly 1 em per glyph: at 26 px a 24-character label is 620 px — keep strip labels ≤ 28 characters at 22–30 px and check overflow in the browser. Headings get stacked hard shadows (text-shadow:6px 6px 0 #ff004d,12px 12px 0 #0b0b23), never blur.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "game",
+  "visualFamily": "card",
+  "signatureMoves": [
+    "Character window:",
+    "Party HUD:",
+    "Dialog-box captions:",
+    "Achievement pop-up:",
+    "Choice window:",
+    "Inventory grid:",
+    "Combo counter:",
+    "Block wipe + phase banner:",
+    "CONTINUE? / PLAYER II"
+  ],
+  "candidateEffects": [
+    "kinetic-captions",
+    "floating-notification",
+    "video-inset-morph",
+    "proof-window-layout",
+    "proof-fullscreen-layout"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}

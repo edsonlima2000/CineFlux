@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "trailer",
+  "taskId": "ST45",
+  "name": "Trailer (movie trailer)",
+  "family": "fixed-style",
+  "bestFor": "launches, events, campaigns and announcements with a date to reveal; superlatives the speaker says himself (\"the biggest\", \"historic\"), lists of what is coming, a promise to reveal everything on a given day; paid-traffic ads with a \"Learn more\" CTA",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/trailer.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#ECEAF2",
+      "#E2DBFF"
+    ],
+    "paletteRoles": [],
+    "paletteTokens": {
+      "surface": "#111418",
+      "accent": "#E2DBFF",
+      "paper": "#F3F0E8",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "One geometric sans (Geist, kit font) in caps, tracking 0.3–0.42 em, off-white #ECEAF2 with a purple LED glow"
+    ],
+    "identityExcerpt": "- One geometric sans (Geist, kit font) in caps, tracking 0.3–0.42 em, off-white #ECEAF2 with a purple LED glow (text-shadow: 0 0 30px rgba(150,110,255,.55)); small secondary lines at 35–45 % size, 0.5–0.6 em tracking. No serif titles, no boxes or plates behind titles, no drop shadows, no glitch as the main device. - Wall text: mix-blend-mode: screen, lavender #E2DBFF, 0.4 px blur, glow; the main word on one line with a small label inline before it (≥ 0.46 em). - Letter-by-letter: one inline-block span per letter with the tracking as margin-right on each span and letter-spacing: 0 on the parent (CSS letter-spacing is applied inside and between inline-blocks: double tracking, the line overflows); text-indent equal to the tracking keeps it centred. - Fit by measuring in the browser: Chrome renders Geist 25 % wider than a Pillow estimate. After writing the page, measure every title with Playwright (Range.getClientRects of its contents) and scale down anything wider than 860 px (900 for wall bands); repeat once.",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bebas Neue"
+  },
+  "visualTreatment": "cinematic",
+  "visualFamily": "stage",
+  "signatureMoves": [
+    "Frame 0 on the face",
+    "Smash to black",
+    "Title after 1.0–1.2 s of near-silence",
+    "Facts on the wall",
+    "Montage",
+    "The turn",
+    "Lights on",
+    "A real object of the set as the hero device",
+    "Climax",
+    "Poster"
+  ],
+  "candidateEffects": [
+    "letter-by-letter-title"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

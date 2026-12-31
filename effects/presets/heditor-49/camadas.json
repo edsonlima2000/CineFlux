@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "camadas",
+  "taskId": "ST08",
+  "name": "Camadas (concept layers behind the speaker)",
+  "family": "fixed-style",
+  "bestFor": "explanations where almost every sentence has a concept that can be drawn (a tool, a number, a comparison, a property such as depth or speed); dark studio talking heads with some room visible behind the speaker",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/camadas.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#07060C",
+      "#FF7A59",
+      "#B9A6FF",
+      "#7C5CFF",
+      "#FF9A3C",
+      "#6EF0FF",
+      "#FFFFFF"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Night set (plate graded)",
+        "colors": [
+          "#07060C"
+        ]
+      },
+      {
+        "role": "Primary accent (keyword, bars)",
+        "colors": [
+          "#FF7A59"
+        ]
+      },
+      {
+        "role": "Secondary accent",
+        "colors": [
+          "#B9A6FF",
+          "#7C5CFF"
+        ]
+      },
+      {
+        "role": "Guide lines",
+        "colors": [
+          "#FF9A3C"
+        ]
+      },
+      {
+        "role": "Corner brackets / pills",
+        "colors": [
+          "#6EF0FF"
+        ]
+      },
+      {
+        "role": "Text",
+        "colors": [
+          "#FFFFFF"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#07060C",
+      "accent": "#FF7A59",
+      "paper": "#FFFFFF",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Fonts (kit): Anton or Bebas Neue for the giant words; Geist 800 for captions and cards; JetBrains Mono for tiny labels and counters. Icons: Lucide (bar-chart-3, map, image, box, eye, scan, layers, sparkles)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Night set (plate graded) | room as shot, far parts darkened; vignette #07060c | | Primary accent (keyword, bars) | coral #ff7a59 | | Secondary accent | lavender #b9a6ff / violet outline #7c5cff | | Guide lines | orange #ff9a3c at 70 % | | Corner brackets / pills | cyan #6ef0ff | | Text | white #ffffff, shadow rgba(0,0,0,.55) | Fonts (kit): Anton or Bebas Neue for the giant words; Geist 800 for captions and cards; JetBrains Mono for tiny labels and counters. Icons: Lucide (bar-chart-3, map, image, box, eye, scan, layers, sparkles).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Bahnschrift"
+  },
+  "visualTreatment": "layered",
+  "visualFamily": "layered",
+  "signatureMoves": [
+    "Raw → edited hook",
+    "Giant word behind the head",
+    "Giant \"?\"",
+    "Concept cards around the head",
+    "Scoreboard",
+    "Guide lines on the set",
+    "Glass phone slab",
+    "Floating perspective cards",
+    "Big stat behind the hair",
+    "Comment-to-DM CTA"
+  ],
+  "candidateEffects": [
+    "text-behind-subject",
+    "css-3d-card"
+  ],
+  "advancedRequirements": [
+    {
+      "stage": "E2",
+      "need": "recorte/segmentação da pessoa"
+    }
+  ],
+  "status": "triaged-e1-pending"
+}

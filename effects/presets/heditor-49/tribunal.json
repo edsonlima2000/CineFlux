@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "tribunal",
+  "taskId": "ST46",
+  "name": "Tribunal (courtroom sketch)",
+  "family": "fixed-style",
+  "bestFor": "talks whose argument already has the shape of a trial (something is \"blamed\", a defence explains it, two pieces of evidence are compared, a verdict closes it), e.g. \"it is not the tool, it is how you use it\"; organic Reels with a comment question and Follow",
+  "source": {
+    "path": "vendor/heditor/skills/heditor/references/styles/tribunal.md",
+    "heditorRevision": "4f19f560a5a26f3b32a3ea4114fa8b42b84c51f8"
+  },
+  "identity": {
+    "paletteHex": [
+      "#E9DCC3",
+      "#DCCBAA",
+      "#C9B48C",
+      "#2B2522",
+      "#5B2C1A",
+      "#3F1D10",
+      "#8A5536",
+      "#7A1F2B",
+      "#EDC580",
+      "#8FB8D6",
+      "#F4D35E",
+      "#5F9E6E",
+      "#C0322B",
+      "#FFD84D"
+    ],
+    "paletteRoles": [
+      {
+        "role": "Paper",
+        "colors": [
+          "#E9DCC3",
+          "#DCCBAA",
+          "#C9B48C"
+        ]
+      },
+      {
+        "role": "Charcoal ink",
+        "colors": [
+          "#2B2522"
+        ]
+      },
+      {
+        "role": "Mahogany",
+        "colors": [
+          "#5B2C1A",
+          "#3F1D10",
+          "#8A5536"
+        ]
+      },
+      {
+        "role": "Burgundy curtain",
+        "colors": [
+          "#7A1F2B"
+        ]
+      },
+      {
+        "role": "Plaque gold",
+        "colors": [
+          "#EDC580"
+        ]
+      },
+      {
+        "role": "Defence blue (exhibit B tag)",
+        "colors": [
+          "#8FB8D6"
+        ]
+      },
+      {
+        "role": "Exhibit yellow (A tag)",
+        "colors": [
+          "#F4D35E"
+        ]
+      },
+      {
+        "role": "Acquitted green",
+        "colors": [
+          "#5F9E6E"
+        ]
+      },
+      {
+        "role": "Stamp red",
+        "colors": [
+          "#C0322B"
+        ]
+      },
+      {
+        "role": "Highlighter (active word)",
+        "colors": [
+          "#FFD84D"
+        ]
+      }
+    ],
+    "paletteTokens": {
+      "surface": "#2B2522",
+      "accent": "#EDC580",
+      "paper": "#E9DCC3",
+      "ink": "#FFFFFF"
+    },
+    "typographyNotes": [
+      "Exhibit-tag colours follow real court practice (prosecution/plaintiff yellow, defence blue). Fonts (OFL, in the kit): DM Serif Display (plaques, case file, sentence), IBM Plex Mono Regular/Bold (testimony record), Caveat (sketch artist's handwritten notes), Bebas Neue (stamps and tags), Geist (monitor labels, CTA). Icons: Lucide (gavel, scale, bot, flag, ban, paperclip, user, message-circle, mail, check, pointer)."
+    ],
+    "identityExcerpt": "| Role | Hex | |---|---| | Paper | #e9dcc3, variation #dccbaa, shadow #c9b48c | | Charcoal ink | #2b2522 | | Mahogany | #5b2c1a / #3f1d10, trims #8a5536 | | Burgundy curtain | #7a1f2b | | Plaque gold | #edc580 | | Defence blue (exhibit B tag) | #8fb8d6 | | Exhibit yellow (A tag) | #f4d35e | | Acquitted green | #5f9e6e | | Stamp red | #c0322b | | Highlighter (active word) | #ffd84d | Exhibit-tag colours follow real court practice (prosecution/plaintiff yellow, defence blue). Fonts (OFL, in the kit): DM Serif Display (plaques, case file, sentence), IBM Plex Mono Regular/Bold (testimony record), Caveat (sketch artist's handwritten notes), Bebas Neue (stamps and tags), Geist (monitor labels, CTA). Icons: Lucide (gavel, scale, bot, flag, ban, paperclip, user, message-circle, mail, check, pointer).",
+    "sourceHasDedicatedIdentitySection": true,
+    "testFontStack": "Cambria"
+  },
+  "visualTreatment": "casefile",
+  "visualFamily": "paper",
+  "signatureMoves": [
+    "Session open at frame 0",
+    "Drawing → video",
+    "Red pen strike",
+    "Open loop",
+    "Defence in pencil",
+    "Clipped case note",
+    "Exhibit A / B",
+    "Sentence",
+    "Jury as the audience"
+  ],
+  "candidateEffects": [
+    "svg-motion"
+  ],
+  "advancedRequirements": [],
+  "status": "triaged-e1-pending"
+}
