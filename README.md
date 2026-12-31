@@ -4,7 +4,7 @@
 
 ## Instalação
 
-Abra o [Manual de referência ilustrado](docs/manual-cineflux.html) no navegador.
+Abra o [Manual de referência ilustrado](docs/manual-cineflux.pdf) em PDF.
 
 1. Baixe o ZIP completo do CineFlux na [página de releases](https://github.com/edsonlima2000/CineFlux/releases) e extraia em uma pasta nova no Windows x64.
 2. Instale o [ChatGPT para Windows](https://chatgpt.com/pt-BR/download/), entre na sua conta e abra a pasta do CineFlux no Codex em modo Local. O manual também descreve a opção VS Code.
@@ -72,7 +72,7 @@ O render produz uma prévia. Aprove a revisão antes da exportação final. Quan
 
 ## Documentação
 
-- [Manual ilustrado](docs/manual-cineflux.html)
+- [Manual ilustrado](docs/manual-cineflux.pdf)
 - [Instalação no Windows](docs/instalacao-windows.md)
 - [Procedimento de uso](docs/uso.md)
 - [Integração com outros projetos](AGENTS.md)
