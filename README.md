@@ -9,15 +9,15 @@ Você vai precisar de Windows 10 ou 11 (64 bits), uma conta no ChatGPT com acess
 1. Baixe o ZIP completo na [página de releases](https://github.com/edsonlima2000/CineFlux/releases).
 2. No Explorador de Arquivos, clique com o botão direito no ZIP e escolha **Extrair tudo**. Abra a pasta que contém `AGENTS.md`, `README.md`, `scripts/` e `assets/`.
 3. Instale o [ChatGPT para Windows](https://chatgpt.com/pt-BR/download/) e entre na sua conta.
-4. No menu de produto do aplicativo, onde aparece ChatGPT, escolha **Codex**. É a área do aplicativo que trabalha com arquivos e executa comandos.
-5. Abra **Projetos** ou pressione **Ctrl+O** e adicione a pasta extraída do CineFlux. Inicie uma nova conversa no projeto e selecione **Este computador (This computer)** ou **Local**.
+4. No aplicativo ChatGPT, abra **Projetos** e crie um projeto local (ou abra diretamente uma pasta). Selecione a pasta extraída do CineFlux.
+5. Abra uma nova conversa nesse projeto e escolha trabalhar em **Este computador (This computer)** ou **Local**, quando o seletor estiver disponível. Se sua versão mostrar os modos Chat e Work, use Work.
 6. Copie o pedido abaixo na conversa:
 
 > Quero instalar o CineFlux nesta pasta. Leia AGENTS.md e docs/instalacao-windows.md, verifique o que falta, prepare o ambiente e execute a checagem final. Informe se já posso editar meu primeiro vídeo.
 
 O agente verifica Python, FFmpeg e FFprobe e prepara as dependências. Acompanhe e autorize as etapas que forem necessárias. Quando a checagem final confirmar o ambiente pronto, siga para o primeiro vídeo.
 
-Para acompanhar cada etapa com ilustrações, consulte o [manual em PDF](docs/manual-cineflux.pdf). Ele também explica o caminho pelo VS Code e como resolver problemas de instalação. A [instalação pelo PowerShell](docs/instalacao-windows.md) é uma alternativa.
+Se preferir a interface técnica, escolha **Codex** no seletor de produto do mesmo aplicativo, abra a pasta CineFlux e selecione **Local**. O pedido de instalação é o mesmo. O [manual em PDF](docs/manual-cineflux.pdf) detalha os dois caminhos, a extensão Codex no VS Code, o Codex no terminal e a solução de problemas. Também há a [instalação pelo PowerShell](docs/instalacao-windows.md).
 
 ## Primeiro vídeo
 
@@ -36,7 +36,7 @@ Para acompanhar cada etapa com ilustrações, consulte o [manual em PDF](docs/ma
 | Faster Whisper | Transcrição e marcação de tempo | Instalado pelo setup; modelo incluído |
 | HyperFrames + GSAP | Composição, animação, revisão e renderização | Instalados pelo setup |
 | Piper | Locução em português | Instalado pelo setup; voz Cadu incluída |
-| ChatGPT para Windows (Codex) | Agente que interpreta os pedidos e usa o CineFlux | Instale o aplicativo |
+| ChatGPT para Windows / Codex | Agente que interpreta os pedidos e usa o CineFlux | Instale o aplicativo; há alternativas VS Code e terminal |
 | Python 3.12, FFmpeg e FFprobe | Ambiente Python, edição e inspeção de mídia | Instale no Windows quando necessário |
 | OBS Studio | Gravar tela, câmera e microfone | Instalação separada, apenas para gravação |
 | Openverse / Wikimedia Commons | Pesquisa de imagens, efeitos sonoros e trilhas | Serviços online consultados pelo CineFlux |

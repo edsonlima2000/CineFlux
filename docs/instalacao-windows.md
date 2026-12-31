@@ -3,18 +3,18 @@
 ## Pré-requisitos
 
 - Windows 10/11 x64.
-- App ChatGPT desktop no Windows com acesso ao Codex local (ou extensão oficial Codex em VS Code); conta e plano compatíveis. OBS só para quem precisar gravar.
+- App ChatGPT para Windows com acesso a trabalho local, ou Codex no aplicativo, no VS Code ou no terminal; conta e plano compatíveis. OBS só para quem precisar gravar.
 - Nenhum Node global é necessário: o ZIP traz o arquivo oficial Node.js 22.23.5 com npm e os avisos incluídos. O setup verifica hashes e extrai o runtime dentro de `runtime/`; não altera Node do sistema.
 - Python 3.12 x64.
 - FFmpeg e FFprobe disponíveis no `PATH`.
 - Acesso à internet durante a instalação para npm, PyPI e navegador headless do HyperFrames.
-- Espaço livre suficiente para dependências, modelos e vídeos. O candidato essencial não contém acervo privado; consulte o manual v4 aprovado para o pré-setup e a margem inicial sugerida.
+- Espaço livre suficiente para dependências, modelos e vídeos. Consulte o manual para a margem inicial sugerida.
 
 O arquivo `scripts/locks/windows-runtime-python.txt` fixa o runtime integrado, incluindo faster-whisper/PyAV para transcrição local. A pasta `assets/asr/faster-whisper-small/` contém o modelo small (~486 MB), então a transcrição não precisa baixar pesos na primeira execução. O lock também inclui CTranslate2 e módulos usados por matte, depth-map e tracking; não inclui ferramentas de laboratório; o candidato essencial inclui Piper 1.9.2 e modelo Cadu PT-BR.
 
 ## Preparar o ambiente
 
-Caminho recomendado: instale o [app ChatGPT para Windows](https://chatgpt.com/pt-BR/download/), no menu do aplicativo escolha Codex, adicione a pasta extraída como projeto (Ctrl+O) e inicie uma conversa em Este computador / Local. Copie o pedido guiado do [manual ilustrado](manual-cineflux.pdf); deixe o agente verificar os pré-requisitos, executar setup/env/doctor e mostrar o resultado real. O manual mostra também a rota VS Code (mesma elegibilidade de conta), a raiz correta, o cartão de doctor e como agir diante de aprovações do Codex, UAC ou bloqueios corporativos. Os comandos abaixo são alternativa técnica, não uma segunda instalação.
+Caminho recomendado: instale o [app ChatGPT para Windows](https://chatgpt.com/pt-BR/download/), abra Projetos, adicione a pasta extraída como projeto local e inicie uma conversa com acesso a Este computador / Local. Caso apareçam Chat e Work, use Work. Como alternativa, escolha Codex no seletor do mesmo app, abra a pasta e selecione Local; ou use a extensão oficial no VS Code ou o Codex CLI. Copie o pedido guiado do [manual ilustrado](manual-cineflux.pdf) e deixe o agente verificar os pré-requisitos, executar setup/env/doctor e mostrar o resultado real. Os comandos abaixo são uma alternativa para executar a preparação manualmente.
 
 Siga o [manual ilustrado](manual-cineflux.pdf) para instalar pré-requisitos, garantir a pasta raiz e verificar o doctor. Se o Windows bloquear o script, procure orientação compatível com a política da máquina; não enfraqueça proteções.
 
