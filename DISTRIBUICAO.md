@@ -4,4 +4,4 @@ Instale pelo ZIP completo disponível nas [releases](https://github.com/edsonlim
 
 Siga o [README](README.md) e o [manual ilustrado](docs/manual-cineflux.pdf).
 
-O `manifest.json` e o arquivo SHA256 da release v19-candidate permitem verificar a integridade do pacote.
+O `manifest.json` e o arquivo SHA256 da release v20-candidate permitem verificar a integridade do pacote.

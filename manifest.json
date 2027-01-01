@@ -1,6 +1,6 @@
 {
   "packageType": "essential-candidate-validation",
-  "createdAt": "2026-12-31T12:46:45.338095+00:00",
+  "createdAt": "2026-12-31T23:20:53.3235851+00:00",
   "releaseReady": false,
   "openReleaseGates": [
     "Validate setup and workflows on extracted package",
@@ -14,28 +14,28 @@
   },
   "files": [
     {
-      "path": ".agents/skills/cineflux-recursos/SKILL.md",
-      "sizeBytes": 8369,
-      "sha256": "ff277c25817a1b1357ccd43b6754583692c266060eb9cca31eab51da3ceef889",
-      "origin": "essential-allowlist: .agents/skills/cineflux-recursos/SKILL.md"
-    },
-    {
       "path": ".agents/skills/cineflux-recursos/references/catalogo-musical-modelo.json",
       "sizeBytes": 1353,
       "sha256": "995c5b149b2db987c34770e937163db3faab99bf6e5be43fbe3cc6246c93104e",
       "origin": "essential-allowlist: .agents/skills/cineflux-recursos/references/catalogo-musical-modelo.json"
     },
     {
-      "path": ".agents/skills/cineflux-roteiro/SKILL.md",
-      "sizeBytes": 1839,
-      "sha256": "a62805a79b82bf83d87a0dea4e354620297ebac420507150df1dc2c1baec0533",
-      "origin": "essential-allowlist: .agents/skills/cineflux-roteiro/SKILL.md"
+      "path": ".agents/skills/cineflux-recursos/SKILL.md",
+      "sizeBytes": 8369,
+      "sha256": "ff277c25817a1b1357ccd43b6754583692c266060eb9cca31eab51da3ceef889",
+      "origin": "essential-allowlist: .agents/skills/cineflux-recursos/SKILL.md"
     },
     {
       "path": ".agents/skills/cineflux-roteiro/agents/openai.yaml",
       "sizeBytes": 229,
       "sha256": "6591b77305e85f46885bdd74715ed952ab838ffc9bb82162f371179265677dd5",
       "origin": "essential-allowlist: .agents/skills/cineflux-roteiro/agents/openai.yaml"
+    },
+    {
+      "path": ".agents/skills/cineflux-roteiro/SKILL.md",
+      "sizeBytes": 1839,
+      "sha256": "a62805a79b82bf83d87a0dea4e354620297ebac420507150df1dc2c1baec0533",
+      "origin": "essential-allowlist: .agents/skills/cineflux-roteiro/SKILL.md"
     },
     {
       "path": ".agents/skills/cineflux-roteiro/tom-de-voz-natural.md",
@@ -48,12 +48,6 @@
       "sizeBytes": 4468,
       "sha256": "38ca5f78e7959b58af03c3245a8b48f25299562f4e653b86030f29e3f558af9e",
       "origin": "essential-allowlist: .agents/skills/cineflux-validacao/SKILL.md"
-    },
-    {
-      "path": ".agents/skills/cineflux/SKILL.md",
-      "sizeBytes": 6407,
-      "sha256": "971684cf4ae2eaa0f2c02ac0b24ff500dff58bd1e93a025618c0a9eedb9dd574",
-      "origin": "essential-allowlist: .agents/skills/cineflux/SKILL.md"
     },
     {
       "path": ".agents/skills/cineflux/agents/openai.yaml",
@@ -74,34 +68,16 @@
       "origin": "essential-allowlist: packaging/templates/meu-estilo.md"
     },
     {
+      "path": ".agents/skills/cineflux/SKILL.md",
+      "sizeBytes": 6407,
+      "sha256": "971684cf4ae2eaa0f2c02ac0b24ff500dff58bd1e93a025618c0a9eedb9dd574",
+      "origin": "essential-allowlist: .agents/skills/cineflux/SKILL.md"
+    },
+    {
       "path": "AGENTS.md",
       "sizeBytes": 6007,
       "sha256": "b9a70b48cc1723a575cd8df8df2978b8c949b7702aae8f3a70614ba2a9d5d6f9",
       "origin": "essential-allowlist: packaging/essential/AGENTS.md"
-    },
-    {
-      "path": "INSTRUCOES.md",
-      "sizeBytes": 241,
-      "sha256": "0f256826220f3f87f0ee53106f80da1bec3063049c3a9ca0e3f03646ed106e30",
-      "origin": "essential-allowlist: packaging/essential/INSTRUCOES.md"
-    },
-    {
-      "path": "LICENSE",
-      "sizeBytes": 1590,
-      "sha256": "bbfe7925a73159fc25d9696599e92d0c6a30bc8dc07a58ab1c6159ba4a48a9d3",
-      "origin": "essential-allowlist: LICENSE"
-    },
-    {
-      "path": "README.md",
-      "sizeBytes": 8578,
-      "sha256": "6a307f68fa6493c2766a0836a0ce5ba453befd02c4a50f11c47a08acb972565b",
-      "origin": "essential-allowlist: README.md"
-    },
-    {
-      "path": "assets/asr/faster-whisper-small/MODEL.md",
-      "sizeBytes": 918,
-      "sha256": "db430467f5e7824f9aa75ce771947b60e32877b78f08107e2d9cfe035383f056",
-      "origin": "essential-allowlist: assets/asr/faster-whisper-small/MODEL.md"
     },
     {
       "path": "assets/asr/faster-whisper-small/config.json",
@@ -116,6 +92,12 @@
       "origin": "essential-allowlist: assets/asr/faster-whisper-small/model.bin"
     },
     {
+      "path": "assets/asr/faster-whisper-small/MODEL.md",
+      "sizeBytes": 918,
+      "sha256": "db430467f5e7824f9aa75ce771947b60e32877b78f08107e2d9cfe035383f056",
+      "origin": "essential-allowlist: assets/asr/faster-whisper-small/MODEL.md"
+    },
+    {
       "path": "assets/asr/faster-whisper-small/tokenizer.json",
       "sizeBytes": 2203239,
       "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
@@ -126,12 +108,6 @@
       "sizeBytes": 459861,
       "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
       "origin": "essential-allowlist: assets/asr/faster-whisper-small/vocabulary.txt"
-    },
-    {
-      "path": "assets/heditor-data/MODELS.md",
-      "sizeBytes": 1471,
-      "sha256": "4c45f8ad7e04b2448be9d34c217b1517692d474508e77941c35cd885743006d0",
-      "origin": "essential-allowlist: assets/heditor-data/MODELS.md"
     },
     {
       "path": "assets/heditor-data/assets/models/depth_anything_v2_small.onnx",
@@ -152,16 +128,22 @@
       "origin": "essential-allowlist: assets/heditor-data/assets/models/selfie_multiclass_256x256.tflite"
     },
     {
-      "path": "assets/test-fixture/README.md",
-      "sizeBytes": 1477,
-      "sha256": "d0832775daf625ec51dc85871ebcd54779781b458332e00a2e0ab12f7ec8b0b7",
-      "origin": "essential-allowlist: assets/test-fixture/README.md"
+      "path": "assets/heditor-data/MODELS.md",
+      "sizeBytes": 1471,
+      "sha256": "4c45f8ad7e04b2448be9d34c217b1517692d474508e77941c35cd885743006d0",
+      "origin": "essential-allowlist: assets/heditor-data/MODELS.md"
     },
     {
       "path": "assets/test-fixture/cineflux-speech-fixture-en-v1.mp4",
       "sizeBytes": 473290,
       "sha256": "c10e131d14efdb2b87ee731e3fa407318b6c1be19375d55fd158477b58c9525a",
       "origin": "essential-allowlist: assets/test-fixture/cineflux-speech-fixture-en-v1.mp4"
+    },
+    {
+      "path": "assets/test-fixture/README.md",
+      "sizeBytes": 1477,
+      "sha256": "d0832775daf625ec51dc85871ebcd54779781b458332e00a2e0ab12f7ec8b0b7",
+      "origin": "essential-allowlist: assets/test-fixture/README.md"
     },
     {
       "path": "assets/tts/pt_BR-cadu-medium/MODEL_CARD",
@@ -207,15 +189,21 @@
     },
     {
       "path": "docs/instalacao-windows.md",
-      "sizeBytes": 7192,
-      "sha256": "f6dd830255283b0e69abc58bf87de7543ee2e05d28aee3f0e7f058cbee5b951b",
-      "origin": "essential-allowlist: docs/instalacao-windows.md"
+      "sizeBytes": 7165,
+      "sha256": "6df91484f3804b039716edf8d568d8d3aeac2553cc539c691e54822d66c39c5f",
+      "origin": "approved-distribution-docs: 2fc6f248204f58582e37751c89dd0ec04d6e895f"
     },
     {
       "path": "docs/manual-cineflux.html",
-      "sizeBytes": 386149,
-      "sha256": "57115b5da165c7ce221bc993e38ccbd965bf5312c5be22fafbdba80b9a586e0b",
-      "origin": "essential-allowlist: docs/manual-cineflux.html"
+      "sizeBytes": 387110,
+      "sha256": "685af9ae22565f5ad8b479a65937827b423c65e97fb0af0153d32d191f27657d",
+      "origin": "approved-distribution-docs: 2fc6f248204f58582e37751c89dd0ec04d6e895f"
+    },
+    {
+      "path": "docs/manual-cineflux.pdf",
+      "sizeBytes": 900735,
+      "sha256": "604990492bff93ab399fa089f2832bb89503b39c04455aa2312f18b1b0f15089",
+      "origin": "approved-distribution-docs: 2fc6f248204f58582e37751c89dd0ec04d6e895f"
     },
     {
       "path": "docs/manual-studio-real.jpg",
@@ -225,15 +213,9 @@
     },
     {
       "path": "docs/uso.md",
-      "sizeBytes": 9013,
-      "sha256": "c3e5e1c34e1bd07f5cedf5d5b8a68ae26bd7413b7280c939859970883b7b6c00",
-      "origin": "essential-allowlist: docs/uso.md"
-    },
-    {
-      "path": "effects/README.md",
-      "sizeBytes": 2725,
-      "sha256": "4c76fd0ec93690128b01f153389385655ab22f8699578aba60e57a20346399a2",
-      "origin": "essential-allowlist: effects/README.md"
+      "sizeBytes": 9641,
+      "sha256": "7d067f38a44d7d053f746f5c2785f361ca5b28dc7fac07c381c5f4d81fcdb0a6",
+      "origin": "approved-distribution-docs: 2fc6f248204f58582e37751c89dd0ec04d6e895f"
     },
     {
       "path": "effects/catalog.json",
@@ -248,16 +230,16 @@
       "origin": "essential-allowlist: effects/physics-scene-runtime.js"
     },
     {
-      "path": "effects/physics/multibody-9-body/assets/physics-multibody.js",
-      "sizeBytes": 64019,
-      "sha256": "465ebce67c249e846519aaa34a55f046f331f9ee7f85de1e9bd5f813bebe0234",
-      "origin": "essential-allowlist: effects/physics/multibody-9-body/assets/physics-multibody.js"
-    },
-    {
       "path": "effects/physics/multibody-9-body/assets/physics_player.js",
       "sizeBytes": 2098,
       "sha256": "184b00c274b9d22e65a6422759246a0f7ee67d4653e7cfcbf4852ad0a517582c",
       "origin": "essential-allowlist: effects/physics/multibody-9-body/assets/physics_player.js"
+    },
+    {
+      "path": "effects/physics/multibody-9-body/assets/physics-multibody.js",
+      "sizeBytes": 64019,
+      "sha256": "465ebce67c249e846519aaa34a55f046f331f9ee7f85de1e9bd5f813bebe0234",
+      "origin": "essential-allowlist: effects/physics/multibody-9-body/assets/physics-multibody.js"
     },
     {
       "path": "effects/physics/multibody-9-body/assets/three-LICENSE.txt",
@@ -584,6 +566,12 @@
       "origin": "essential-allowlist: effects/presets/heditor-camadas.json"
     },
     {
+      "path": "effects/README.md",
+      "sizeBytes": 2725,
+      "sha256": "4c76fd0ec93690128b01f153389385655ab22f8699578aba60e57a20346399a2",
+      "origin": "essential-allowlist: effects/README.md"
+    },
+    {
       "path": "effects/runtime.js",
       "sizeBytes": 156155,
       "sha256": "4dcab97905249173728df0b5447e1f3f31fc0ea9ef09603fc8c9cc75fbe791e6",
@@ -614,6 +602,18 @@
       "origin": "essential-allowlist: inbox/README.md"
     },
     {
+      "path": "INSTRUCOES.md",
+      "sizeBytes": 241,
+      "sha256": "0f256826220f3f87f0ee53106f80da1bec3063049c3a9ca0e3f03646ed106e30",
+      "origin": "essential-allowlist: packaging/essential/INSTRUCOES.md"
+    },
+    {
+      "path": "LICENSE",
+      "sizeBytes": 1590,
+      "sha256": "bbfe7925a73159fc25d9696599e92d0c6a30bc8dc07a58ab1c6159ba4a48a9d3",
+      "origin": "essential-allowlist: LICENSE"
+    },
+    {
       "path": "outbox/README.md",
       "sizeBytes": 287,
       "sha256": "2242736992fd85b8768daa3efb1dc308a646ea069b10e3a60a2314f549d6d630",
@@ -632,6 +632,12 @@
       "origin": "essential-allowlist: package.json"
     },
     {
+      "path": "README.md",
+      "sizeBytes": 6143,
+      "sha256": "e6ebae083946b00d235259b7aece98c14aa59da982d14f8dded2f579657d9b94",
+      "origin": "approved-distribution-docs: 2fc6f248204f58582e37751c89dd0ec04d6e895f"
+    },
+    {
       "path": "referencias/README.md",
       "sizeBytes": 553,
       "sha256": "76c760d136327e6b95777f2bac30118977302d6e81bc5ec375a46b480addf15b",
@@ -648,6 +654,18 @@
       "sizeBytes": 35630346,
       "sha256": "4a191082e9706866830379d577d2cc8a50c776fcd9436a8d061b063ed0d9a0e3",
       "origin": "essential-allowlist: runtime/node-v22.23.5-win-x64.zip"
+    },
+    {
+      "path": "scripts/cineflux_edl_commands.py",
+      "sizeBytes": 26088,
+      "sha256": "dc3c1182d09b0015eb01a3bdcce4925643bd12b1987be12f0a0f5a8ecc480d94",
+      "origin": "essential-allowlist: scripts/cineflux_edl_commands.py"
+    },
+    {
+      "path": "scripts/cineflux_edl.py",
+      "sizeBytes": 9301,
+      "sha256": "51f882f039aab9dbcf98ef7c5a4cb675cac3b5288eb5c85f15b12b666ff5e2a9",
+      "origin": "essential-allowlist: scripts/cineflux_edl.py"
     },
     {
       "path": "scripts/cineflux-assets.py",
@@ -726,18 +744,6 @@
       "sizeBytes": 2293,
       "sha256": "ff9ab3bca75ab351ecf6f768393ac5cdc8979b048a087e207fb9a2b7dcccc192",
       "origin": "essential-allowlist: scripts/cineflux-validar-relatorio.py"
-    },
-    {
-      "path": "scripts/cineflux_edl.py",
-      "sizeBytes": 9301,
-      "sha256": "51f882f039aab9dbcf98ef7c5a4cb675cac3b5288eb5c85f15b12b666ff5e2a9",
-      "origin": "essential-allowlist: scripts/cineflux_edl.py"
-    },
-    {
-      "path": "scripts/cineflux_edl_commands.py",
-      "sizeBytes": 26088,
-      "sha256": "dc3c1182d09b0015eb01a3bdcce4925643bd12b1987be12f0a0f5a8ecc480d94",
-      "origin": "essential-allowlist: scripts/cineflux_edl_commands.py"
     },
     {
       "path": "scripts/heditor-matte.ps1",
@@ -1082,6 +1088,12 @@
       "origin": "essential-allowlist: vendor/heditor/skills/heditor/scripts/reelkit/reelkit.py"
     },
     {
+      "path": "vendor/herk/cut-silences.mjs",
+      "sizeBytes": 11779,
+      "sha256": "3166c987f715c460d91825dbda4a355a9a9c04a098de5a7fff0496c4fcdffbfd",
+      "origin": "essential-allowlist: vendor/herk/cut-silences.mjs"
+    },
+    {
       "path": "vendor/herk/LICENSE",
       "sizeBytes": 1520,
       "sha256": "263623d3ac61f5b09eeceec5af2395bb15e566d0507558f5b6c405f2ba132bd1",
@@ -1092,12 +1104,6 @@
       "sizeBytes": 626,
       "sha256": "d15b11eac21c492c32c493604cad00c84e27eb9697cdf5e1900bf15eb1870228",
       "origin": "essential-allowlist: vendor/herk/NOTICE.md"
-    },
-    {
-      "path": "vendor/herk/cut-silences.mjs",
-      "sizeBytes": 11779,
-      "sha256": "3166c987f715c460d91825dbda4a355a9a9c04a098de5a7fff0496c4fcdffbfd",
-      "origin": "essential-allowlist: vendor/herk/cut-silences.mjs"
     },
     {
       "path": "vendor/licenses/LICENSE-APACHE-2.0.txt",
